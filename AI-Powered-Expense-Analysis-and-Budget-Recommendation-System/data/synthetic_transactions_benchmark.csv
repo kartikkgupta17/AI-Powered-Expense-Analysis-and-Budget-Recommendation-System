@@ -1,0 +1,1801 @@
+date,description,amount,category,merchant_group,is_synthetic
+2024-06-06,broadband internet bill,1931.42,Utilities,util_broadband,True
+2024-05-01,AUTOPAY ACH Croma retail appliance store REF#3887,6205.11,Shopping,shop_electronics,True
+2024-01-13,medplus meds store,1234.98,Health,health_medplus,True
+2024-06-22,Steam game purchase,3141.38,Entertainment,ent_gaming,True
+2024-10-28,UPI/209843019/BPCL PETROL REFILL@oksbi,392.4,Travel,travel_fuel,True
+2024-06-26,AUTOPAY ACH Nintendo eShop digital game REF#5393,2431.5,Entertainment,ent_gaming,True
+2024-10-06,UPI/343835894/SONYLIV STREAMING SUBSCRIPTION@okhdfcbank,1086.59,Entertainment,ent_ott_books,True
+2024-05-11,Zomato lunch order,471.76,Food,food_zomato,True
+2024-05-25,JioFiber broadband plan,2087.4,Utilities,util_broadband,True
+2024-01-17,D-Mart household shopping,1306.67,Shopping,shop_retail_mart,True
+2024-10-12,AUTOPAY ACH Indane cooking gas booking REF#1319,1409.95,Utilities,util_water_gas,True
+2024-03-31,UPI/277005543/SHOPPERS STOP DEPARTMENT STORE@okhdfcbank,3904.09,Shopping,shop_retail_mart,True
+2024-03-05,Uber moto trip,619.88,Travel,travel_uber,True
+2024-07-05,POS XXXX8141 FLIPKART FASHION FOOTWEAR 13/03,5256.4,Shopping,shop_flipkart,True
+2024-02-24,Restaurant dinner dining - TxnID 451562690,1261.75,Food,food_dominos,True
+2024-10-07,UPI/369691680/UBER RIDE TRIP@ybl,1089.13,Travel,travel_uber,True
+2024-07-04,UPI/977050802/BIG BAZAAR SUPERMARKET GROCERY@ybl,1674.63,Food,food_bigbazaar,True
+2025-02-17,UPI/974418511/FLIPKART ORDER SHOPPING@ybl,1882.53,Shopping,shop_flipkart,True
+2024-02-07,dmart ready grocery basket,1257.54,Food,food_quickcommerce,True
+2024-12-17,JioFiber broadband plan,976.29,Utilities,util_broadband,True
+2024-07-18,POS XXXX9457 NETMEDS PRESCRIPTION MEDICINE 11/12,1980.98,Health,health_medplus,True
+2024-05-16,UPI/746257999/POS BIG BAZAAR FRESH VEGETABLES@ybl,646.31,Food,food_bigbazaar,True
+2025-01-06,POS XXXX1196 SWIGGY LUNCH ORDER 02/03,182.34,Food,food_swiggy,True
+2024-01-16,POS XXXX1635 SHELL FUEL PUMP PETROL 24/12,3114.32,Travel,travel_fuel,True
+2024-11-27,AUTOPAY ACH Haldirams restaurant lunch REF#5059,1620.46,Food,food_mess_dining,True
+2024-10-02,Gym membership renewal,3887.36,Health,health_gym,True
+2024-12-08,Eye hospital consultation,4161.41,Health,health_clinic,True
+2024-04-02,South Indian breakfast dining,1463.18,Food,food_mess_dining,True
+2024-02-03,POS XXXX9758 VI POSTPAID TELECOM BILL 22/09,507.24,Utilities,util_telecom,True
+2024-01-19,POS XXXX3245 MAHANAGAR PIPED GAS BILL 19/10,886.74,Utilities,util_water_gas,True
+2024-12-15,UPI/893844595/BROADBAND INTERNET BILL@okicici,1184.54,Utilities,util_broadband,True
+2024-05-04,UPI/419420833/VISTARA AIRLINE FLIGHT BOOKING@okhdfcbank,6703.9,Travel,travel_air,True
+2024-04-04,AUTOPAY ACH Starbucks coffee beverage REF#4588,636.11,Food,food_cafe,True
+2024-01-15,UPI/OLA/AUTO RIDE,108.3,Travel,travel_ola,True
+2024-11-13,PVR Cinemas movie show - TxnID 278725296,596.17,Entertainment,ent_cinema,True
+2024-09-01,UPI/906363322/AIRTEL POSTPAID PHONE BILL@ybl,1350.35,Utilities,util_telecom,True
+2024-12-14,POS XXXX1474 JIO PREPAID MOBILE PLAN 24/01,1172.46,Utilities,util_telecom,True
+2025-01-16,UPI/317504766/DOCTOR CONSULTATION CLINIC@ybl,2855.2,Health,health_clinic,True
+2024-02-13,UPI/525417999/BPCL PETROL REFILL@okicici,1931.72,Travel,travel_fuel,True
+2024-01-13,POS XXXX8393 APOLLO CLINIC DOCTOR VISIT 02/09,123.06,Health,health_apollo,True
+2025-02-04,UPI/360819505/METRO CARD RECHARGE@ybl,342.92,Travel,travel_metro,True
+2024-07-11,UPI/373224254/SHELL FUEL PUMP PETROL@oksbi,1188.19,Travel,travel_fuel,True
+2024-12-28,UPI/719333020/TATA POWER ELECTRICITY BILL@okhdfcbank,2162.93,Utilities,util_electricity,True
+2024-07-02,AUTOPAY ACH Cafe Coffee Day espresso REF#6283,574.09,Food,food_cafe,True
+2024-05-20,UPI/245682424/HALDIRAMS RESTAURANT LUNCH@ybl,1041.31,Food,food_mess_dining,True
+2024-03-12,Cinepolis weekend film ticket,1543.25,Entertainment,ent_cinema,True
+2024-02-18,DMRC metro commute pass - TxnID 261707458,1115.58,Travel,travel_metro,True
+2024-05-23,UPI/322052547/LOCAL CAFE BREAKFAST@ybl,214.43,Food,food_cafe,True
+2025-01-07,Ikea home decor purchase,4170.59,Shopping,shop_retail_mart,True
+2024-09-21,Hathway wifi internet bill,1434.09,Utilities,util_broadband,True
+2025-01-27,POS XXXX8623 AUDIBLE AUDIOBOOK SUBSCRIPTION 11/02,206.39,Entertainment,ent_ott_books,True
+2024-12-10,UPI/162751839/IRCTC TRAIN TICKET@okicici,2353.45,Travel,travel_rail,True
+2024-01-12,POS XXXX3617 GYM MEMBERSHIP RENEWAL 06/08,3389.71,Health,health_gym,True
+2024-06-09,Akasa Air travel ticket - TxnID 126191861,7633.2,Travel,travel_air,True
+2025-01-11,CultFit fitness membership,2021.09,Health,health_gym,True
+2024-12-14,Namma Metro smartcard topup,953.94,Travel,travel_metro,True
+2024-04-19,Uber auto commute - TxnID 151987612,613.82,Travel,travel_uber,True
+2024-10-10,POS XXXX9064 LIVE CONCERT EVENT TICKET 16/02,369.83,Entertainment,ent_cinema,True
+2025-02-25,POS XXXX6414 FLIPKART FASHION FOOTWEAR 16/01,4339.12,Shopping,shop_flipkart,True
+2024-11-13,Airtel postpaid phone bill,646.84,Utilities,util_telecom,True
+2024-01-01,SonyLIV streaming subscription,1598.78,Entertainment,ent_ott_books,True
+2025-01-08,Dr Lal PathLabs diagnostic test - TxnID 571081462,2645.75,Health,health_clinic,True
+2024-10-25,BSNL landline utility bill,1147.04,Utilities,util_telecom,True
+2024-05-04,UPI/682075984/APOLLO MEDICAL PRESCRIPTION@okhdfcbank,2581.25,Health,health_apollo,True
+2024-04-04,UPI/707844846/TANGEDCO ELECTRICITY BOARD BILL@okicici,2972.28,Utilities,util_electricity,True
+2024-01-10,Akasa Air travel ticket - TxnID 390701655,8194.7,Travel,travel_air,True
+2024-04-13,BPCL petrol refill - TxnID 671356196,1780.25,Travel,travel_fuel,True
+2024-09-12,UPI/558700728/AKASA AIR TRAVEL TICKET@okhdfcbank,2782.3,Travel,travel_air,True
+2024-10-02,UPI/376543811/THIRD WAVE COFFEE DINING@ybl,728.82,Food,food_cafe,True
+2025-02-11,JioFiber broadband plan,1523.39,Utilities,util_broadband,True
+2024-02-29,UPI/706775672/DMART READY GROCERY BASKET@okicici,2004.13,Food,food_quickcommerce,True
+2024-04-20,INOX multiplex movie,884.46,Entertainment,ent_cinema,True
+2024-08-17,UPI/814998468/CINEPOLIS WEEKEND FILM TICKET@ybl,687.07,Entertainment,ent_cinema,True
+2024-04-28,KFC food takeaway,874.75,Food,food_dominos,True
+2024-08-14,POS XXXX8618 RESTAURANT DINNER DINING 03/07,601.55,Food,food_dominos,True
+2024-11-03,BESCOM power utility bill - TxnID 672108422,2393.42,Utilities,util_electricity,True
+2024-12-15,Ajio fashion apparel,4886.77,Shopping,shop_fashion,True
+2025-01-02,UPI/889684370/APOLLO MEDICAL PRESCRIPTION@okicici,1448.14,Health,health_apollo,True
+2024-03-28,SonyLIV streaming subscription - TxnID 338326459,1687.4,Entertainment,ent_ott_books,True
+2024-12-26,UPI/918597018/KINDLE EBOOK PURCHASE@oksbi,997.61,Entertainment,ent_ott_books,True
+2024-10-19,UPI/868234317/TANGEDCO ELECTRICITY BOARD BILL@okhdfcbank,3285.56,Utilities,util_electricity,True
+2024-02-04,Decathlon sports gear shopping - TxnID 663473061,2762.57,Shopping,shop_electronics,True
+2024-02-18,POS XXXX3148 BIG BAZAAR MONTHLY GROCERIES 07/03,3044.17,Food,food_bigbazaar,True
+2025-01-07,Local chemist pharmacy bill - TxnID 524549335,586.69,Health,health_medplus,True
+2024-09-05,POS XXXX3777 AUDIBLE AUDIOBOOK SUBSCRIPTION 18/02,334.2,Entertainment,ent_ott_books,True
+2024-01-15,UPI/856871731/ACT FIBERNET MONTHLY BILL@okicici,1137.95,Utilities,util_broadband,True
+2024-08-21,POS XXXX4779 AIRTEL MOBILE RECHARGE 12/10,604.66,Utilities,util_telecom,True
+2024-12-28,Uber moto trip,974.19,Travel,travel_uber,True
+2024-03-13,POS XXXX3799 ZOMATO PIZZA ORDER 07/05,1462.19,Food,food_zomato,True
+2024-03-20,Starbucks coffee beverage,344.71,Food,food_cafe,True
+2024-04-26,Gym membership renewal - TxnID 744161278,2066.4,Health,health_gym,True
+2024-06-01,third wave coffee dining,123.58,Food,food_cafe,True
+2024-03-01,Spotify premium music,989.31,Entertainment,ent_streaming,True
+2024-01-13,Airtel mobile recharge,1116.09,Utilities,util_telecom,True
+2024-12-24,UPI/560324783/SARAVANA BHAVAN TIFFIN MEAL@okhdfcbank,869.93,Food,food_mess_dining,True
+2025-02-17,AUTOPAY ACH Blinkit grocery delivery REF#3475,1657.46,Food,food_quickcommerce,True
+2024-11-07,AUTOPAY ACH Hathway wifi internet bill REF#8650,1251.05,Utilities,util_broadband,True
+2024-12-05,UPI/784857680/THIRD WAVE COFFEE DINING@okicici,450.9,Food,food_cafe,True
+2024-05-01,POS XXXX3603 NINTENDO ESHOP DIGITAL GAME 09/04,1582.44,Entertainment,ent_gaming,True
+2024-03-12,AUTOPAY ACH Disney Hotstar annual plan REF#4749,830.18,Entertainment,ent_streaming,True
+2024-08-20,SonyLIV streaming subscription,1066.87,Entertainment,ent_ott_books,True
+2024-01-17,AUTOPAY ACH Saravana Bhavan tiffin meal REF#6457,192.53,Food,food_mess_dining,True
+2024-03-25,Society maintenance utility fee,2023.46,Utilities,util_broadband,True
+2024-12-29,POS XXXX9366 AIRTEL MOBILE RECHARGE 09/06,711.56,Utilities,util_telecom,True
+2024-09-11,Airtel mobile recharge,545.19,Utilities,util_telecom,True
+2024-05-13,big bazaar monthly groc,1940.38,Food,food_bigbazaar,True
+2024-01-28,UPI/736761319/AIRTEL MOBILE RECHARGE@okicici,543.25,Utilities,util_telecom,True
+2024-04-18,Zomato lunch order - TxnID 490820693,1269.27,Food,food_zomato,True
+2024-05-08,Uber ride trip,608.05,Travel,travel_uber,True
+2024-07-04,AUTOPAY ACH Gym membership renewal REF#2603,3892.91,Health,health_gym,True
+2024-03-02,South Indian breakfast dining,1041.67,Food,food_mess_dining,True
+2024-03-11,KFC food takeaway,772.04,Food,food_dominos,True
+2024-08-30,Nykaa cosmetics shopping,2196.8,Shopping,shop_retail_mart,True
+2025-01-20,Vijay Sales electronics,2034.61,Shopping,shop_electronics,True
+2024-08-29,Dental checkup clinic fee,1036.65,Health,health_clinic,True
+2024-02-11,UPI/597122722/SWIMMING CLUB HEALTH PASS@okhdfcbank,1234.67,Health,health_gym,True
+2025-01-09,AUTOPAY ACH Bakery snacks & tea REF#1975,663.99,Food,food_cafe,True
+2024-03-21,Doctor consultation clinic,1117.03,Health,health_clinic,True
+2025-01-17,UPI/661868132/PIZZA HUT DINNER MEAL@okicici,326.18,Food,food_dominos,True
+2025-02-22,POS XXXX6703 AUDIBLE AUDIOBOOK SUBSCRIPTION 20/12,963.49,Entertainment,ent_ott_books,True
+2024-11-05,AUTOPAY ACH Starbucks coffee beverage REF#8455,528.62,Food,food_cafe,True
+2024-09-06,POS XXXX3207 OFFICE CANTEEN LUNCH 22/03,510.69,Food,food_mess_dining,True
+2024-07-23,zomato food delivery,816.23,Food,food_zomato,True
+2024-03-01,UPI/360902504/UBER RIDE TRIP@oksbi,1087.07,Travel,travel_uber,True
+2024-10-27,POS XXXX9811 VI POSTPAID TELECOM BILL 11/04,678.25,Utilities,util_telecom,True
+2024-05-14,Broadband internet bill,1196.12,Utilities,util_broadband,True
+2024-12-22,POS XXXX7712 AMAZON HOME APPLIANCES 15/04,1732.14,Shopping,shop_amazon,True
+2024-11-05,Uber moto trip,752.98,Travel,travel_uber,True
+2024-08-27,sonyliv streaming subs,577.41,Entertainment,ent_ott_books,True
+2024-08-29,Big Bazaar monthly groceries,2262.29,Food,food_bigbazaar,True
+2024-02-13,AUTOPAY ACH TANGEDCO electricity board bill REF#8851,4827.26,Utilities,util_electricity,True
+2024-05-28,FASTag highway toll recharge,624.86,Travel,travel_metro,True
+2024-12-28,Gym membership renewal - TxnID 993022485,3501.98,Health,health_gym,True
+2024-10-18,UPI/779719747/SWIGGY FOOD ORDER@oksbi,1047.79,Food,food_swiggy,True
+2024-07-16,Flipkart gadget purchase - TxnID 418825078,1425.16,Shopping,shop_flipkart,True
+2024-05-04,UPI/293618095/SWIGGY LUNCH ORDER@ybl,803.73,Food,food_swiggy,True
+2024-04-22,Swimming club health pass,2454.64,Health,health_gym,True
+2024-05-06,AUTOPAY ACH KFC food takeaway REF#3318,1176.56,Food,food_dominos,True
+2024-10-17,UPI/820339327/AMAZON HOME APPLIANCES@okicici,4807.76,Shopping,shop_amazon,True
+2024-12-30,Disney Hotstar annual plan,586.43,Entertainment,ent_streaming,True
+2024-08-19,AUTOPAY ACH BigBasket daily vegetables REF#4345,1227.86,Food,food_quickcommerce,True
+2025-02-21,D-Mart household shopping,3078.74,Shopping,shop_retail_mart,True
+2024-02-14,Live concert event ticket,1040.32,Entertainment,ent_cinema,True
+2024-04-16,UPI/864885195/INDIANOIL PETROL PUMP FUEL@okicici,2003.69,Travel,travel_fuel,True
+2024-02-19,Swiggy lunch order,181.08,Food,food_swiggy,True
+2024-01-25,Apollo medical prescription,2917.7,Health,health_apollo,True
+2024-06-20,Amazon India purchase,2758.86,Shopping,shop_amazon,True
+2024-06-20,BSNL landline utility bill - TxnID 733990231,259.32,Utilities,util_telecom,True
+2025-02-02,UPI/509292362/UPI/APOLLO/PHARMACY BILL@ybl,2617.57,Health,health_apollo,True
+2024-08-31,D-Mart household shopping,673.47,Shopping,shop_retail_mart,True
+2024-07-13,POS XXXX2973 ACT FIBERNET MONTHLY BILL 08/09,1356.33,Utilities,util_broadband,True
+2025-01-06,JioFiber broadband plan,581.26,Utilities,util_broadband,True
+2024-02-29,akasa air travel ticket,3314.66,Travel,travel_air,True
+2024-02-16,BSNL landline utility bill,1166.14,Utilities,util_telecom,True
+2024-07-10,UPI/605100760/LIVE CONCERT EVENT TICKET@okhdfcbank,654.35,Entertainment,ent_cinema,True
+2024-04-30,PlayStation Store game - TxnID 997331190,595.86,Entertainment,ent_gaming,True
+2025-02-02,POS XXXX9878 NETMEDS PRESCRIPTION MEDICINE 11/08,840.21,Health,health_medplus,True
+2024-12-02,POS XXXX2567 GOLD GYM FITNESS SUBSCRIPTION 20/12,1341.81,Health,health_gym,True
+2025-01-08,UPI/516341953/POS BIG BAZAAR FRESH VEGETABLES@okicici,1282.68,Food,food_bigbazaar,True
+2024-09-17,pvr cinemas movie show,1296.82,Entertainment,ent_cinema,True
+2024-02-18,POS XXXX8079 APOLLO DIAGNOSTICS BLOOD TEST 09/02,1184.25,Health,health_apollo,True
+2025-01-30,INOX multiplex movie,381.6,Entertainment,ent_cinema,True
+2024-10-25,UPI/172059693/JIOFIBER BROADBAND PLAN@okicici,596.44,Utilities,util_broadband,True
+2025-01-11,fastag highway toll rechrg,1150.6,Travel,travel_metro,True
+2024-10-29,AUTOPAY ACH Tata 1mg pharmacy order REF#7077,2205.25,Health,health_medplus,True
+2024-02-27,POS XXXX7332 LOCAL CHEMIST PHARMACY BILL 22/02,373.19,Health,health_medplus,True
+2025-01-23,UPI/720968026/LPG GAS CYLINDER REFILL@okicici,1038.49,Utilities,util_water_gas,True
+2024-06-30,AUTOPAY ACH Local cafe breakfast REF#5232,412.67,Food,food_cafe,True
+2024-05-03,UPI/235587481/TATA 1MG PHARMACY ORDER@oksbi,132.14,Health,health_medplus,True
+2024-06-06,Apollo Clinic doctor visit,2406.87,Health,health_apollo,True
+2024-12-30,UPI/310929968/EYE HOSPITAL CONSULTATION@oksbi,3260.18,Health,health_clinic,True
+2024-05-11,Tata 1mg pharmacy order - TxnID 771566931,643.47,Health,health_medplus,True
+2024-11-23,Vistara airline flight booking - TxnID 770002772,9496.48,Travel,travel_air,True
+2024-12-16,YouTube Premium subscription,538.77,Entertainment,ent_streaming,True
+2024-11-15,BSNL landline utility bill - TxnID 383044104,1162.55,Utilities,util_telecom,True
+2024-08-03,Ajio fashion apparel - TxnID 532817300,3976.16,Shopping,shop_fashion,True
+2024-10-19,UPI/178079066/JIO PREPAID MOBILE PLAN@okicici,866.77,Utilities,util_telecom,True
+2024-01-10,UPI/765905167/VISTARA AIRLINE FLIGHT BOOKING@ybl,5073.04,Travel,travel_air,True
+2024-06-06,Apollo pharmacy medicines,2366.16,Health,health_apollo,True
+2024-09-10,UPI/962127848/OLA AIRPORT CAB TRIP@ybl,782.65,Travel,travel_ola,True
+2024-08-07,Ola airport cab trip,310.35,Travel,travel_ola,True
+2024-05-22,UPI/901013205/PHARMEASY MEDICAL SUPPLIES@okicici,585.81,Health,health_medplus,True
+2025-01-19,IRCTC train ticket,317.2,Travel,travel_rail,True
+2025-02-08,UPI/181514207/PHARMEASY MEDICAL SUPPLIES@okhdfcbank,1514.81,Health,health_medplus,True
+2024-12-19,UPI/OLA/AUTO RIDE,192.17,Travel,travel_ola,True
+2024-05-16,AUTOPAY ACH Nintendo eShop digital game REF#3530,2748.1,Entertainment,ent_gaming,True
+2024-07-20,POS XXXX3378 BPCL PETROL REFILL 23/08,2727.15,Travel,travel_fuel,True
+2024-11-08,UPI/435645223/OLA AIRPORT CAB TRIP@oksbi,694.63,Travel,travel_ola,True
+2024-02-17,broadband internet bill,678.61,Utilities,util_broadband,True
+2024-03-27,POS XXXX7134 PIZZA HUT DINNER MEAL 05/11,1002.8,Food,food_dominos,True
+2024-09-11,Starbucks coffee beverage,589.39,Food,food_cafe,True
+2025-01-18,Lenskart eyewear retail,3017.15,Shopping,shop_retail_mart,True
+2025-01-31,Tatkal train ticket booking - TxnID 242425162,2588.19,Travel,travel_rail,True
+2024-10-07,Air India flight ticket - TxnID 139426079,6203.06,Travel,travel_air,True
+2025-01-18,UPI/352550292/AMAZON PRIME VIDEO MEMBERSHIP@okicici,1388.05,Entertainment,ent_ott_books,True
+2024-08-17,UPI/851667605/NYKAA COSMETICS SHOPPING@okicici,3526.83,Shopping,shop_retail_mart,True
+2024-09-14,POS XXXX2027 CROMA RETAIL APPLIANCE STORE 26/10,5222.45,Shopping,shop_electronics,True
+2024-11-10,POS XXXX5538 JIO PREPAID MOBILE PLAN 25/09,1165.67,Utilities,util_telecom,True
+2024-09-05,Ikea home decor purchase,783.17,Shopping,shop_retail_mart,True
+2024-10-06,physiotherapy health session,1397.86,Health,health_clinic,True
+2024-09-07,Dental checkup clinic fee - TxnID 791071637,1765.03,Health,health_clinic,True
+2024-09-23,Disney Hotstar annual plan - TxnID 989220134,484.44,Entertainment,ent_streaming,True
+2024-12-26,UPI/244852680/AJIO FASHION APPAREL@oksbi,1969.02,Shopping,shop_fashion,True
+2024-02-28,AUTOPAY ACH AUTOPAY NETFLIX STREAMING REF#2208,247.35,Entertainment,ent_streaming,True
+2024-08-19,AUTOPAY ACH Electricity bill payment REF#2406,4911.98,Utilities,util_electricity,True
+2024-03-16,UPI/905174134/VIJAY SALES ELECTRONICS@okicici,6348.93,Shopping,shop_electronics,True
+2024-05-07,society maintenance utility fee,1851.11,Utilities,util_broadband,True
+2024-06-27,DMart Ready grocery basket,414.14,Food,food_quickcommerce,True
+2025-01-30,Jio prepaid mobile plan,906.41,Utilities,util_telecom,True
+2024-06-03,Ola cab ride,136.17,Travel,travel_ola,True
+2024-06-20,UPI/985829604/MAHANAGAR PIPED GAS BILL@okhdfcbank,993.86,Utilities,util_water_gas,True
+2024-05-14,autopay netflix streaming,396.28,Entertainment,ent_streaming,True
+2024-03-18,UPI/779077838/MYNTRA CLOTHES SHOPPING@okicici,1284.51,Shopping,shop_fashion,True
+2024-01-30,UPI/210433806/DECATHLON SPORTS GEAR SHOPPING@oksbi,8219.81,Shopping,shop_electronics,True
+2024-05-05,Zomato food delivery,841.53,Food,food_zomato,True
+2024-11-21,Akasa Air travel ticket,3009.63,Travel,travel_air,True
+2024-06-13,Zudio clothing store,3464.23,Shopping,shop_fashion,True
+2024-06-18,IndiGo flight ticket,5863.18,Travel,travel_air,True
+2024-11-24,Reliance Digital electronics,6050.77,Shopping,shop_electronics,True
+2024-02-23,live concert event ticket,885.2,Entertainment,ent_cinema,True
+2024-01-29,Ajio fashion apparel,4239.81,Shopping,shop_fashion,True
+2024-06-23,BESCOM power utility bill - TxnID 853399461,2624.47,Utilities,util_electricity,True
+2024-12-18,nintendo eshop digital game,2987.0,Entertainment,ent_gaming,True
+2024-03-11,UPI/670577599/NETFLIX SUBSCRIPTION@okicici,970.3,Entertainment,ent_streaming,True
+2024-03-16,POS XXXX1925 ZOMATO CAFE DINING 25/06,481.51,Food,food_zomato,True
+2024-12-16,Local cafe breakfast - TxnID 712622633,154.38,Food,food_cafe,True
+2025-02-24,flipkart gadget purchase,2542.99,Shopping,shop_flipkart,True
+2025-02-15,Gym membership renewal,3390.04,Health,health_gym,True
+2024-07-11,AUTOPAY ACH Netflix subscription REF#5046,992.04,Entertainment,ent_streaming,True
+2024-04-10,UPI/869074180/GOLD GYM FITNESS SUBSCRIPTION@ybl,2570.43,Health,health_gym,True
+2025-01-04,UPI/851404223/PANTALOONS APPAREL SHOPPING@oksbi,4530.46,Shopping,shop_fashion,True
+2024-02-03,UPI/292683060/BOOKMYSHOW MOVIE TICKET@okicici,463.07,Entertainment,ent_cinema,True
+2024-04-23,Audible audiobook subscription,964.08,Entertainment,ent_ott_books,True
+2024-02-25,IndiGo flight ticket,6938.41,Travel,travel_air,True
+2024-01-14,UPI/920683674/POS SWIGGY INSTAMART GROCERIES@okicici,555.35,Food,food_swiggy,True
+2024-11-13,UPI/651186266/VIJAY SALES ELECTRONICS@okhdfcbank,1704.94,Shopping,shop_electronics,True
+2024-08-14,POS XXXX7943 BPCL PETROL REFILL 14/05,2295.64,Travel,travel_fuel,True
+2024-07-07,UPI/192349665/GROCERY STORE FOOD STAPLES@ybl,597.7,Food,food_bigbazaar,True
+2024-02-28,BESCOM power utility bill,1430.52,Utilities,util_electricity,True
+2025-02-23,UPI/SWIGGY/DINNER ORDER,595.75,Food,food_swiggy,True
+2024-04-19,Ola mini cab commute - TxnID 116319385,223.82,Travel,travel_ola,True
+2024-01-07,POS XXXX2854 OLA OUTSTATION CAB 21/05,171.46,Travel,travel_ola,True
+2024-11-10,Audible audiobook subscription - TxnID 796348613,277.39,Entertainment,ent_ott_books,True
+2024-03-30,UPI/532027898/EYE HOSPITAL CONSULTATION@ybl,3199.67,Health,health_clinic,True
+2024-06-07,POS XXXX8924 GOOGLE PLAY GAME TOPUP 25/12,1128.61,Entertainment,ent_gaming,True
+2024-03-22,Blinkit grocery delivery,2145.01,Food,food_quickcommerce,True
+2024-10-23,Myntra clothes shopping,758.9,Shopping,shop_fashion,True
+2025-02-17,Gym membership renewal - TxnID 914055714,3984.71,Health,health_gym,True
+2025-01-10,Flipkart household item - TxnID 659607462,3118.89,Shopping,shop_flipkart,True
+2024-11-08,broadband internet bill,817.68,Utilities,util_broadband,True
+2024-12-25,UPI/331363042/ELECTRICITY BILL PAYMENT@okicici,5077.35,Utilities,util_electricity,True
+2024-03-03,UPI/OLA/AUTO RIDE - TxnID 323945724,711.24,Travel,travel_ola,True
+2024-04-15,POS XXXX9595 DMRC METRO COMMUTE PASS 07/05,415.44,Travel,travel_metro,True
+2024-04-28,UPI/938349044/NYKAA COSMETICS SHOPPING@ybl,2525.1,Shopping,shop_retail_mart,True
+2025-02-12,Broadband internet bill - TxnID 274976585,1396.42,Utilities,util_broadband,True
+2024-09-24,pvr cinemas movie show,907.15,Entertainment,ent_cinema,True
+2024-12-20,Apple accessories retail,2934.39,Shopping,shop_electronics,True
+2024-01-05,Bakery snacks & tea,686.58,Food,food_cafe,True
+2024-02-01,POS XXXX3989 AKASA AIR TRAVEL TICKET 21/07,2375.57,Travel,travel_air,True
+2024-10-21,hathway wifi internet bill,836.0,Utilities,util_broadband,True
+2024-06-19,broadband internet bill,1705.57,Utilities,util_broadband,True
+2024-07-10,POS BIG BAZAAR FRESH VEGETABLES,1098.36,Food,food_bigbazaar,True
+2024-02-24,POS XXXX6310 SONYLIV STREAMING SUBSCRIPTION 02/02,473.24,Entertainment,ent_ott_books,True
+2024-03-18,UPI/792761044/AMAZON ELECTRONICS ACCESSORY@okhdfcbank,5771.13,Shopping,shop_amazon,True
+2024-09-27,Society maintenance utility fee,641.18,Utilities,util_broadband,True
+2025-01-05,UPI/570851163/NETMEDS PRESCRIPTION MEDICINE@ybl,1020.15,Health,health_medplus,True
+2024-01-06,UPI/405591402/AIRPORT DOMESTIC FLIGHT FARE@ybl,8841.48,Travel,travel_air,True
+2024-12-21,broadband internet bill,1518.11,Utilities,util_broadband,True
+2024-07-20,Cafe Coffee Day espresso,124.14,Food,food_cafe,True
+2024-02-03,UPI/528321190/NETMEDS PRESCRIPTION MEDICINE@okhdfcbank,767.71,Health,health_medplus,True
+2024-10-14,UPI/406232390/TATA 1MG PHARMACY ORDER@okicici,2046.22,Health,health_medplus,True
+2024-05-03,UPI/238689715/OLA OUTSTATION CAB@okhdfcbank,932.41,Travel,travel_ola,True
+2024-05-26,POS XXXX6659 THIRD WAVE COFFEE DINING 27/06,285.56,Food,food_cafe,True
+2025-02-11,AUTOPAY ACH Biryani house food order REF#2992,1196.79,Food,food_mess_dining,True
+2025-02-28,shell fuel pump petrol,2665.37,Travel,travel_fuel,True
+2024-07-03,Akasa Air travel ticket,4811.59,Travel,travel_air,True
+2024-10-07,indian railways express ticket,1556.2,Travel,travel_rail,True
+2024-02-27,big bazaar monthly groc,1737.06,Food,food_bigbazaar,True
+2025-01-02,Society maintenance utility fee,1041.91,Utilities,util_broadband,True
+2024-09-15,Swimming club health pass,4062.36,Health,health_gym,True
+2024-02-23,POS XXXX3862 EYE HOSPITAL CONSULTATION 05/05,3004.12,Health,health_clinic,True
+2024-04-05,Third Wave coffee dining,578.29,Food,food_cafe,True
+2025-01-07,Dental checkup clinic fee,2243.13,Health,health_clinic,True
+2025-01-30,UPI/439060606/BOOKMYSHOW MOVIE TICKET@okicici,940.71,Entertainment,ent_cinema,True
+2024-10-06,Shoppers Stop department store - TxnID 331427832,2699.24,Shopping,shop_retail_mart,True
+2024-02-19,POS XXXX7777 YOUTUBE PREMIUM SUBSCRIPTION 04/01,252.67,Entertainment,ent_streaming,True
+2025-02-15,Yoga studio monthly pass,3186.03,Health,health_gym,True
+2024-12-19,POS XXXX8803 NINTENDO ESHOP DIGITAL GAME 18/12,3141.78,Entertainment,ent_gaming,True
+2024-11-04,AUTOPAY ACH Amazon home appliances REF#6538,5439.67,Shopping,shop_amazon,True
+2024-07-26,Flipkart gadget purchase,2618.71,Shopping,shop_flipkart,True
+2024-04-11,Gym membership renewal,3070.3,Health,health_gym,True
+2024-12-06,POS XXXX1528 SOUTH INDIAN BREAKFAST DINING 20/06,1777.68,Food,food_mess_dining,True
+2024-08-14,Audible audiobook subscription,782.07,Entertainment,ent_ott_books,True
+2025-02-23,Dominos pizza order,315.47,Food,food_dominos,True
+2025-01-06,UPI/299090567/AUDIBLE AUDIOBOOK SUBSCRIPTION@ybl,237.38,Entertainment,ent_ott_books,True
+2024-03-06,Kindle ebook purchase,232.86,Entertainment,ent_ott_books,True
+2024-04-08,mcdonalds burger meal,1198.37,Food,food_dominos,True
+2024-09-03,AUTOPAY ACH Dominos pizza order REF#5750,901.38,Food,food_dominos,True
+2024-04-03,UPI-ZOMATO-RESTAURANT-BILL,1011.02,Food,food_zomato,True
+2024-07-02,IRCTC railway reservation - TxnID 838848930,2168.88,Travel,travel_rail,True
+2024-04-30,UPI/915181327/OLA OUTSTATION CAB@okhdfcbank,391.65,Travel,travel_ola,True
+2024-04-20,Croma retail appliance store,8871.99,Shopping,shop_electronics,True
+2024-03-23,POS XXXX2626 VI POSTPAID TELECOM BILL 23/04,665.24,Utilities,util_telecom,True
+2024-06-12,POS XXXX5739 BWSSB WATER SUPPLY BILL 21/06,1166.42,Utilities,util_water_gas,True
+2024-09-26,Amazon electronics accessory,3813.71,Shopping,shop_amazon,True
+2025-01-28,UPI/120266957/OLA OUTSTATION CAB@okhdfcbank,203.04,Travel,travel_ola,True
+2024-03-17,Apple accessories retail - TxnID 548946031,6920.49,Shopping,shop_electronics,True
+2025-02-14,POS XXXX3302 REDBUS INTERCITY BUS TICKET 11/11,2736.77,Travel,travel_rail,True
+2024-08-22,UPI/383245702/SARAVANA BHAVAN TIFFIN MEAL@okhdfcbank,439.28,Food,food_mess_dining,True
+2024-01-29,UPI/413630195/ZOMATO PIZZA ORDER@okicici,1407.47,Food,food_zomato,True
+2024-03-27,UPI/169066383/ZEPTO FRESH GROCERIES@okicici,989.15,Food,food_quickcommerce,True
+2024-09-10,Dr Lal PathLabs diagnostic test - TxnID 345819890,2021.45,Health,health_clinic,True
+2024-07-28,UPI/510679477/ACT FIBERNET MONTHLY BILL@okicici,632.68,Utilities,util_broadband,True
+2024-01-14,Big Bazaar monthly groceries,2847.84,Food,food_bigbazaar,True
+2024-01-26,UPI/142762300/PVR CINEMAS MOVIE SHOW@oksbi,1183.5,Entertainment,ent_cinema,True
+2024-09-01,Ola airport cab trip,485.51,Travel,travel_ola,True
+2024-03-12,POS XXXX7093 LOCAL CHEMIST PHARMACY BILL 14/03,1212.08,Health,health_medplus,True
+2024-05-08,UPI/777222205/VI POSTPAID TELECOM BILL@okicici,1236.5,Utilities,util_telecom,True
+2024-04-11,MedPlus medicines store - TxnID 689112968,2331.31,Health,health_medplus,True
+2024-01-13,POS SWIGGY INSTAMART GROCERIES,936.61,Food,food_swiggy,True
+2024-02-22,Croma retail appliance store,5591.67,Shopping,shop_electronics,True
+2024-04-01,UPI/214241730/SONYLIV STREAMING SUBSCRIPTION@ybl,1638.17,Entertainment,ent_ott_books,True
+2024-08-13,UPI/102770073/DISNEY HOTSTAR ANNUAL PLAN@okhdfcbank,605.08,Entertainment,ent_streaming,True
+2024-12-25,UPI/830765116/UPI/APOLLO/PHARMACY BILL@oksbi,1286.84,Health,health_apollo,True
+2024-09-05,Disney Hotstar annual plan,421.92,Entertainment,ent_streaming,True
+2025-02-07,UPI/424896209/BPCL PETROL REFILL@oksbi,2533.23,Travel,travel_fuel,True
+2024-10-31,vijay sales electronics,5661.07,Shopping,shop_electronics,True
+2024-10-15,AUTOPAY ACH Akasa Air travel ticket REF#8600,2977.38,Travel,travel_air,True
+2024-07-11,Uber moto trip,884.94,Travel,travel_uber,True
+2024-01-02,AUTOPAY ACH Shell fuel pump petrol REF#5300,1772.13,Travel,travel_fuel,True
+2024-04-12,UPI/804690313/INDIANOIL PETROL PUMP FUEL@ybl,3510.99,Travel,travel_fuel,True
+2024-11-27,Zudio clothing store,768.56,Shopping,shop_fashion,True
+2024-01-01,POS XXXX3664 GYM MEMBERSHIP RENEWAL 06/05,2109.28,Health,health_gym,True
+2025-01-10,BWSSB water supply bill,1864.34,Utilities,util_water_gas,True
+2025-01-23,ola airport cab trip,431.62,Travel,travel_ola,True
+2024-09-10,POS XXXX9734 XBOX GAME PASS SUBSCRIPTION 26/03,420.87,Entertainment,ent_gaming,True
+2024-10-10,UPI/943061437/ZOMATO PIZZA ORDER@oksbi,766.61,Food,food_zomato,True
+2025-02-01,AUTOPAY ACH Pantaloons apparel shopping REF#7598,2045.13,Shopping,shop_fashion,True
+2024-05-21,POS XXXX2971 OLA OUTSTATION CAB 23/05,398.24,Travel,travel_ola,True
+2024-08-27,UPI/160564462/VISTARA AIRLINE FLIGHT BOOKING@okhdfcbank,3389.59,Travel,travel_air,True
+2024-03-06,UPI/663975295/BIGBASKET DAILY VEGETABLES@ybl,2018.34,Food,food_quickcommerce,True
+2024-03-08,UPI/887409162/CROMA RETAIL APPLIANCE STORE@okicici,7595.1,Shopping,shop_electronics,True
+2024-01-07,Yoga studio monthly pass,1407.74,Health,health_gym,True
+2024-02-28,POS XXXX1847 APOLLO CLINIC DOCTOR VISIT 05/03,2055.71,Health,health_apollo,True
+2025-01-10,flipkart order shopping,2652.61,Shopping,shop_flipkart,True
+2024-11-19,UPI/795543142/POS UBER INDIA CAB@oksbi,885.95,Travel,travel_uber,True
+2024-07-17,UPI/904368814/THIRD WAVE COFFEE DINING@okhdfcbank,365.71,Food,food_cafe,True
+2024-04-13,UPI/320590253/ZUDIO CLOTHING STORE@oksbi,2446.86,Shopping,shop_fashion,True
+2024-05-21,UPI/520876230/XBOX GAME PASS SUBSCRIPTION@okhdfcbank,676.1,Entertainment,ent_gaming,True
+2024-04-29,POS XXXX9039 WATER BILL MUNICIPAL UTILITY 20/08,1163.2,Utilities,util_water_gas,True
+2024-10-07,UPI/871174351/ZOMATO LUNCH ORDER@okhdfcbank,207.32,Food,food_zomato,True
+2024-02-11,IndianOil petrol pump fuel,1071.44,Travel,travel_fuel,True
+2024-09-30,POS XXXX5448 POS SWIGGY INSTAMART GROCERIES 14/05,725.29,Food,food_swiggy,True
+2024-02-25,Airtel mobile recharge,1413.25,Utilities,util_telecom,True
+2024-02-10,south indian breakfast dining,1413.75,Food,food_mess_dining,True
+2024-03-17,AUTOPAY ACH Local chemist pharmacy bill REF#7463,921.37,Health,health_medplus,True
+2024-05-14,UPI/175476802/UBER AIRPORT TAXI RIDE@oksbi,797.26,Travel,travel_uber,True
+2024-06-16,Water bill municipal utility,1229.78,Utilities,util_water_gas,True
+2024-03-26,POS XXXX5694 REDBUS INTERCITY BUS TICKET 17/05,2225.31,Travel,travel_rail,True
+2024-11-29,UPI/702505713/AKASA AIR TRAVEL TICKET@ybl,6578.39,Travel,travel_air,True
+2024-12-19,UPI/APOLLO/PHARMACY BILL,330.51,Health,health_apollo,True
+2024-07-02,Apollo Diagnostics blood test,485.99,Health,health_apollo,True
+2024-12-19,POS XXXX4719 VIJAY SALES ELECTRONICS 27/05,3728.88,Shopping,shop_electronics,True
+2024-02-17,Eye hospital consultation,2724.61,Health,health_clinic,True
+2024-05-16,Zomato food delivery,924.69,Food,food_zomato,True
+2025-01-07,Amazon Prime Video membership - TxnID 365296554,1775.29,Entertainment,ent_ott_books,True
+2025-02-10,irctc train ticket,2903.73,Travel,travel_rail,True
+2024-09-08,Tata 1mg pharmacy order,798.24,Health,health_medplus,True
+2024-11-10,AUTOPAY ACH Vistara airline flight booking REF#5810,2826.86,Travel,travel_air,True
+2025-01-29,POS XXXX9625 HALDIRAMS RESTAURANT LUNCH 13/09,1369.91,Food,food_mess_dining,True
+2024-03-01,eye hospital consult,995.17,Health,health_clinic,True
+2024-04-26,Pharmeasy medical supplies,658.15,Health,health_medplus,True
+2025-02-25,Tata 1mg pharmacy order,804.9,Health,health_medplus,True
+2024-12-07,POS XXXX2019 RAPIDO BIKE TAXI RIDE 23/04,1387.56,Travel,travel_fuel,True
+2024-11-04,AUTOPAY ACH Nintendo eShop digital game REF#4627,1904.04,Entertainment,ent_gaming,True
+2024-11-29,POS XXXX2136 KINDLE EBOOK PURCHASE 16/07,849.63,Entertainment,ent_ott_books,True
+2024-08-19,INOX multiplex movie,1194.0,Entertainment,ent_cinema,True
+2024-04-18,BigBasket daily vegetables,770.77,Food,food_quickcommerce,True
+2024-10-16,Croma retail appliance store,4019.45,Shopping,shop_electronics,True
+2024-08-03,AUTOPAY ACH UPI/APOLLO/PHARMACY BILL REF#4805,2451.36,Health,health_apollo,True
+2024-09-07,POS XXXX9170 ACT FIBERNET MONTHLY BILL 06/11,552.52,Utilities,util_broadband,True
+2024-06-24,Local chemist pharmacy bill,2291.74,Health,health_medplus,True
+2024-06-01,UPI/OLA/AUTO RIDE - TxnID 666018656,879.38,Travel,travel_ola,True
+2024-10-17,local cafe breakfast,637.24,Food,food_cafe,True
+2024-12-16,POS XXXX7764 AMAZON APPAREL ORDER 17/11,2893.16,Shopping,shop_amazon,True
+2024-08-28,UPI/437022639/PIZZA HUT DINNER MEAL@ybl,666.48,Food,food_dominos,True
+2024-04-19,UPI/477370888/BOWLING ARCADE LEISURE OUTING@okhdfcbank,903.52,Entertainment,ent_ott_books,True
+2024-03-16,UPI/218287888/DENTAL CHECKUP CLINIC FEE@ybl,439.64,Health,health_clinic,True
+2024-02-20,Vijay Sales electronics,6606.85,Shopping,shop_electronics,True
+2025-02-19,BWSSB water supply bill,918.52,Utilities,util_water_gas,True
+2024-01-25,Flipkart order shopping,4827.93,Shopping,shop_flipkart,True
+2024-12-07,UPI/586539613/FASTAG HIGHWAY TOLL RECHARGE@ybl,253.38,Travel,travel_metro,True
+2025-01-10,IRCTC train ticket,2094.32,Travel,travel_rail,True
+2024-04-14,UPI/258947797/WESTSIDE GARMENTS PURCHASE@ybl,474.12,Shopping,shop_fashion,True
+2024-05-21,Zudio clothing store,2974.96,Shopping,shop_fashion,True
+2024-06-24,POS XXXX9731 ELECTRICITY BILL PAYMENT 11/09,4257.96,Utilities,util_electricity,True
+2024-11-19,DMart Ready grocery basket - TxnID 138661864,317.5,Food,food_quickcommerce,True
+2024-09-14,UPI/186141229/HPCL FUEL STATION DIESEL@oksbi,3349.59,Travel,travel_fuel,True
+2024-12-31,POS AMAZON SHOPPING ORDER,5094.95,Shopping,shop_amazon,True
+2024-05-23,Starbucks coffee beverage,350.85,Food,food_cafe,True
+2024-02-12,Netflix subscription - TxnID 146765679,916.26,Entertainment,ent_streaming,True
+2024-06-23,POS XXXX8513 BAKERY SNACKS & TEA 04/11,704.27,Food,food_cafe,True
+2024-07-19,AUTOPAY ACH Cafe Coffee Day espresso REF#3909,382.15,Food,food_cafe,True
+2024-10-13,POS BIG BAZAAR FRESH VEGETABLES,1291.28,Food,food_bigbazaar,True
+2025-01-28,SonyLIV streaming subscription,1087.87,Entertainment,ent_ott_books,True
+2024-03-06,UPI/493005739/NETFLIX SUBSCRIPTION@ybl,659.71,Entertainment,ent_streaming,True
+2024-12-13,Nintendo eShop digital game,3421.14,Entertainment,ent_gaming,True
+2024-10-01,POS XXXX1284 NAMMA METRO SMARTCARD TOPUP 15/11,548.09,Travel,travel_metro,True
+2024-03-06,kfc food takeaway,400.75,Food,food_dominos,True
+2024-06-29,cinepolis weekend film ticket,1285.5,Entertainment,ent_cinema,True
+2025-02-26,UPI/115769345/SHOPPERS STOP DEPARTMENT STORE@okicici,2466.9,Shopping,shop_retail_mart,True
+2024-01-06,POS XXXX3628 AUDIBLE AUDIOBOOK SUBSCRIPTION 06/06,988.76,Entertainment,ent_ott_books,True
+2024-01-10,LPG gas cylinder refill,838.35,Utilities,util_water_gas,True
+2024-02-05,Tata Power electricity bill - TxnID 264665080,3791.18,Utilities,util_electricity,True
+2024-05-07,UPI/275717460/GOLD GYM FITNESS SUBSCRIPTION@okicici,1984.39,Health,health_gym,True
+2024-08-14,UPI/436681641/AIR INDIA FLIGHT TICKET@oksbi,6428.6,Travel,travel_air,True
+2024-11-25,POS XXXX5057 TATA 1MG PHARMACY ORDER 05/11,1389.5,Health,health_medplus,True
+2024-03-10,UPI/294013638/SUPERMARKET DAIRY AND FRUITS@ybl,771.63,Food,food_quickcommerce,True
+2025-01-09,AUTOPAY ACH Tata Power electricity bill REF#1054,1219.2,Utilities,util_electricity,True
+2024-03-17,Apple accessories retail,8844.89,Shopping,shop_electronics,True
+2024-09-12,D-Mart household shopping,1792.36,Shopping,shop_retail_mart,True
+2024-09-28,Netflix subscription - TxnID 707511762,997.93,Entertainment,ent_streaming,True
+2024-09-03,AUTOPAY ACH FASTag highway toll recharge REF#6637,352.35,Travel,travel_metro,True
+2024-05-18,UPI/155189179/OFFICE CANTEEN LUNCH@okhdfcbank,633.21,Food,food_mess_dining,True
+2024-02-09,zomato cafe dining,1160.49,Food,food_zomato,True
+2024-06-29,POS XXXX7538 ACT FIBERNET MONTHLY BILL 04/03,1554.48,Utilities,util_broadband,True
+2024-12-22,UPI/528119104/CROMA RETAIL APPLIANCE STORE@okhdfcbank,7294.27,Shopping,shop_electronics,True
+2025-02-11,Tata 1mg pharmacy order,1051.74,Health,health_medplus,True
+2024-07-23,Ola outstation cab - TxnID 428118622,577.22,Travel,travel_ola,True
+2024-01-28,amazon india purchase,2274.87,Shopping,shop_amazon,True
+2024-09-30,Uber auto commute - TxnID 633211461,695.14,Travel,travel_uber,True
+2025-02-01,UPI/139008049/POS AMAZON SHOPPING ORDER@ybl,3715.31,Shopping,shop_amazon,True
+2024-03-02,AUTOPAY ACH MedPlus medicines store REF#1519,2087.37,Health,health_medplus,True
+2024-03-01,rapido bike taxi ride,1972.16,Travel,travel_fuel,True
+2025-01-04,POS XXXX8082 UBER AUTO COMMUTE 27/08,913.42,Travel,travel_uber,True
+2024-11-06,pantaloons apparel shopping,4056.99,Shopping,shop_fashion,True
+2024-01-17,Eye hospital consultation,460.26,Health,health_clinic,True
+2024-12-12,POS XXXX7745 FLIPKART FASHION FOOTWEAR 10/02,3000.44,Shopping,shop_flipkart,True
+2024-11-16,UPI/198610710/SHOPPERS STOP DEPARTMENT STORE@ybl,2417.21,Shopping,shop_retail_mart,True
+2024-09-14,POS SWIGGY INSTAMART GROCERIES,1123.33,Food,food_swiggy,True
+2024-08-27,Rapido bike taxi ride,1549.48,Travel,travel_fuel,True
+2024-11-20,Akasa Air travel ticket,5885.88,Travel,travel_air,True
+2024-11-20,UPI/238864910/LPG GAS CYLINDER REFILL@okicici,720.11,Utilities,util_water_gas,True
+2024-04-19,Big Bazaar monthly groceries,2940.39,Food,food_bigbazaar,True
+2025-02-03,kfc food takeaway,795.01,Food,food_dominos,True
+2024-10-21,POS XXXX1954 THIRD WAVE COFFEE DINING 02/01,589.85,Food,food_cafe,True
+2024-04-03,UPI/584912309/XBOX GAME PASS SUBSCRIPTION@okhdfcbank,927.23,Entertainment,ent_gaming,True
+2024-10-28,Amazon Prime Video membership,278.18,Entertainment,ent_ott_books,True
+2024-01-17,physiotherapy health session,4129.79,Health,health_clinic,True
+2025-02-26,POS XXXX9827 BROADBAND INTERNET BILL 24/04,979.7,Utilities,util_broadband,True
+2024-09-19,UPI/123014007/KFC FOOD TAKEAWAY@okhdfcbank,383.8,Food,food_dominos,True
+2024-03-04,audible audiobook subs,484.69,Entertainment,ent_ott_books,True
+2024-07-14,Eye hospital consultation,4141.24,Health,health_clinic,True
+2025-01-16,AUTOPAY ACH Eye hospital consultation REF#9402,916.87,Health,health_clinic,True
+2025-01-22,playstation store game,2971.8,Entertainment,ent_gaming,True
+2024-04-08,Netflix subscription,632.83,Entertainment,ent_streaming,True
+2024-06-14,POS XXXX5739 TATKAL TRAIN TICKET BOOKING 14/04,1667.98,Travel,travel_rail,True
+2024-12-20,Lenskart eyewear retail - TxnID 936482863,2185.01,Shopping,shop_retail_mart,True
+2024-05-23,POS XXXX1102 ZOMATO FOOD DELIVERY 26/08,971.89,Food,food_zomato,True
+2024-08-15,POS XXXX7574 AIRTEL MOBILE RECHARGE 18/11,459.64,Utilities,util_telecom,True
+2024-01-06,UPI/251194416/VISTARA AIRLINE FLIGHT BOOKING@oksbi,9203.62,Travel,travel_air,True
+2024-06-27,POS XXXX9218 BIRYANI HOUSE FOOD ORDER 22/02,1488.32,Food,food_mess_dining,True
+2024-12-05,Netflix subscription,538.52,Entertainment,ent_streaming,True
+2024-05-08,Zudio clothing store,4062.87,Shopping,shop_fashion,True
+2024-08-30,grocery store food staples,483.32,Food,food_bigbazaar,True
+2024-08-06,UPI/973567811/INDANE COOKING GAS BOOKING@ybl,1718.69,Utilities,util_water_gas,True
+2024-01-15,Bowling arcade leisure outing,1375.56,Entertainment,ent_ott_books,True
+2024-01-15,UPI/369061987/BESCOM POWER UTILITY BILL@ybl,1506.22,Utilities,util_electricity,True
+2024-01-07,Water bill municipal utility,1308.41,Utilities,util_water_gas,True
+2025-02-18,Vistara airline flight booking - TxnID 678860449,4323.11,Travel,travel_air,True
+2024-05-24,Pizza Hut dinner meal,789.75,Food,food_dominos,True
+2024-08-04,Apollo Diagnostics blood test,1651.04,Health,health_apollo,True
+2024-08-14,Reliance Digital electronics,1892.92,Shopping,shop_electronics,True
+2024-12-12,Westside garments purchase,1625.65,Shopping,shop_fashion,True
+2024-11-14,BPCL petrol refill,3100.78,Travel,travel_fuel,True
+2024-06-08,Namma Metro smartcard topup,737.21,Travel,travel_metro,True
+2024-08-17,tata power electr bill,4653.03,Utilities,util_electricity,True
+2024-06-22,City bus transit pass,437.47,Travel,travel_metro,True
+2024-02-17,UPI/597594059/MYNTRA CLOTHES SHOPPING@ybl,3235.92,Shopping,shop_fashion,True
+2025-01-23,UPI/621135096/JIOFIBER BROADBAND PLAN@okhdfcbank,1058.32,Utilities,util_broadband,True
+2025-02-13,POS XXXX2965 APOLLO PHARMACY MEDICINES 16/11,663.49,Health,health_apollo,True
+2024-07-15,UPI/715056278/STEAM GAME PURCHASE@okhdfcbank,1630.53,Entertainment,ent_gaming,True
+2024-06-24,vi postpaid telecom bill,1472.57,Utilities,util_telecom,True
+2024-12-29,POS XXXX5104 NINTENDO ESHOP DIGITAL GAME 18/03,1379.94,Entertainment,ent_gaming,True
+2024-09-29,POS XXXX4229 SHELL FUEL PUMP PETROL 02/12,1616.17,Travel,travel_fuel,True
+2025-01-10,POS XXXX7080 OLA CAB RIDE 01/04,343.06,Travel,travel_ola,True
+2024-09-02,Namma Metro smartcard topup - TxnID 347617679,674.09,Travel,travel_metro,True
+2024-09-22,Electricity bill payment,1702.23,Utilities,util_electricity,True
+2024-08-12,UPI/673003251/BIGBASKET DAILY VEGETABLES@ybl,980.24,Food,food_quickcommerce,True
+2024-04-15,UPI/829031225/INDIAN RAILWAYS EXPRESS TICKET@ybl,3052.68,Travel,travel_rail,True
+2025-01-07,POS XXXX9002 STARBUCKS COFFEE BEVERAGE 14/10,273.88,Food,food_cafe,True
+2024-04-01,Shell fuel pump petrol,1147.97,Travel,travel_fuel,True
+2024-07-20,Amazon India purchase,2847.46,Shopping,shop_amazon,True
+2024-01-06,UPI/918325412/THIRD WAVE COFFEE DINING@okhdfcbank,426.42,Food,food_cafe,True
+2024-04-21,AUTOPAY ACH POS UBER INDIA CAB REF#6994,520.25,Travel,travel_uber,True
+2024-03-23,UPI/SWIGGY/DINNER ORDER,274.47,Food,food_swiggy,True
+2024-06-04,Namma Metro smartcard topup,538.24,Travel,travel_metro,True
+2024-11-16,Gym membership renewal,2848.92,Health,health_gym,True
+2024-11-24,D-Mart household shopping,2660.19,Shopping,shop_retail_mart,True
+2024-02-18,Croma retail appliance store - TxnID 382813373,7016.17,Shopping,shop_electronics,True
+2024-07-05,Tata 1mg pharmacy order,1839.99,Health,health_medplus,True
+2025-01-16,Broadband internet bill,1899.2,Utilities,util_broadband,True
+2024-02-11,shell fuel pump petrol,357.52,Travel,travel_fuel,True
+2024-01-29,Eye hospital consultation,1864.62,Health,health_clinic,True
+2024-11-06,Physiotherapy health session,1290.46,Health,health_clinic,True
+2024-10-22,BWSSB water supply bill,1017.99,Utilities,util_water_gas,True
+2024-02-01,UPI/220500162/AMAZON ELECTRONICS ACCESSORY@okicici,1295.98,Shopping,shop_amazon,True
+2024-10-27,UPI/530564432/YOUTUBE PREMIUM SUBSCRIPTION@okhdfcbank,257.18,Entertainment,ent_streaming,True
+2025-01-04,UPI/531300350/PHYSIOTHERAPY HEALTH SESSION@oksbi,1488.93,Health,health_clinic,True
+2024-03-28,UPI/799437473/APPLE ACCESSORIES RETAIL@oksbi,1144.05,Shopping,shop_electronics,True
+2024-06-09,UPI/638272052/IRCTC RAILWAY RESERVATION@oksbi,1571.79,Travel,travel_rail,True
+2024-08-25,Flipkart gadget purchase,1752.04,Shopping,shop_flipkart,True
+2025-01-13,UPI/677453277/OLA AIRPORT CAB TRIP@oksbi,116.19,Travel,travel_ola,True
+2024-09-03,UPI/881964630/POS AMAZON SHOPPING ORDER@ybl,5898.69,Shopping,shop_amazon,True
+2025-01-28,Restaurant dinner dining,1123.1,Food,food_dominos,True
+2024-07-27,Croma retail appliance store - TxnID 171189313,887.73,Shopping,shop_electronics,True
+2025-01-01,Live concert event ticket,1324.81,Entertainment,ent_cinema,True
+2025-02-22,Jio prepaid mobile plan,364.53,Utilities,util_telecom,True
+2024-08-12,POS BIG BAZAAR FRESH VEGETABLES - TxnID 939640111,1396.05,Food,food_bigbazaar,True
+2024-05-11,UPI/295598621/FLIPKART HOUSEHOLD ITEM@okicici,3542.01,Shopping,shop_flipkart,True
+2024-09-05,Spotify premium music,726.6,Entertainment,ent_streaming,True
+2024-02-13,electr bill payment,3676.37,Utilities,util_electricity,True
+2024-01-09,AUTOPAY NETFLIX STREAMING - TxnID 462544838,980.47,Entertainment,ent_streaming,True
+2025-02-04,Air India flight ticket - TxnID 300421916,6273.06,Travel,travel_air,True
+2024-02-26,UPI/937833383/POS UBER INDIA CAB@okicici,1000.94,Travel,travel_uber,True
+2024-08-06,Nintendo eShop digital game - TxnID 221096987,1754.1,Entertainment,ent_gaming,True
+2024-09-08,POS XXXX6877 UBER RIDE TRIP 16/06,128.8,Travel,travel_uber,True
+2024-03-20,ola cab ride,224.72,Travel,travel_ola,True
+2024-05-14,Swiggy lunch order,835.23,Food,food_swiggy,True
+2024-01-22,Flipkart fashion footwear,3810.51,Shopping,shop_flipkart,True
+2024-02-14,Gold Gym fitness subscription,3604.68,Health,health_gym,True
+2024-08-28,AUTOPAY ACH Nykaa cosmetics shopping REF#7807,993.37,Shopping,shop_retail_mart,True
+2024-06-04,electr bill payment,2423.19,Utilities,util_electricity,True
+2024-01-08,UPI/177318014/FLIPKART ORDER SHOPPING@okicici,1617.51,Shopping,shop_flipkart,True
+2025-02-13,UPI/496778451/APOLLO DIAGNOSTICS BLOOD TEST@okhdfcbank,2035.18,Health,health_apollo,True
+2024-04-10,UPI/244888925/POS AMAZON SHOPPING ORDER@ybl,5933.13,Shopping,shop_amazon,True
+2024-02-18,airtel mobile rechrg,1374.1,Utilities,util_telecom,True
+2024-05-02,AUTOPAY ACH Xbox Game Pass subscription REF#1965,2687.45,Entertainment,ent_gaming,True
+2024-11-21,AUTOPAY ACH ACT Fibernet monthly bill REF#4669,1921.5,Utilities,util_broadband,True
+2024-11-02,UPI/134240942/PHARMEASY MEDICAL SUPPLIES@ybl,1431.76,Health,health_medplus,True
+2024-06-16,Supermarket dairy and fruits - TxnID 806238017,186.55,Food,food_quickcommerce,True
+2024-11-29,POS XXXX8682 THIRD WAVE COFFEE DINING 08/02,278.31,Food,food_cafe,True
+2024-01-16,BookMyShow movie ticket,291.29,Entertainment,ent_cinema,True
+2024-11-05,Apollo Clinic doctor visit,1431.19,Health,health_apollo,True
+2024-04-12,POS XXXX2798 LOCAL CAFE BREAKFAST 24/10,701.6,Food,food_cafe,True
+2024-10-27,TANGEDCO electricity board bill,4920.1,Utilities,util_electricity,True
+2024-11-12,UPI/510574924/NETFLIX SUBSCRIPTION@ybl,684.51,Entertainment,ent_streaming,True
+2025-02-09,BWSSB water supply bill,1290.1,Utilities,util_water_gas,True
+2024-01-05,BSNL landline utility bill,1229.41,Utilities,util_telecom,True
+2024-10-04,POS XXXX1737 IKEA HOME DECOR PURCHASE 22/04,1503.6,Shopping,shop_retail_mart,True
+2024-01-27,Local chemist pharmacy bill,319.31,Health,health_medplus,True
+2024-01-24,UPI/398059811/AJIO FASHION APPAREL@ybl,627.49,Shopping,shop_fashion,True
+2024-10-30,Apollo Clinic doctor visit,1947.49,Health,health_apollo,True
+2024-05-04,UPI/152572941/APOLLO MEDICAL PRESCRIPTION@ybl,2159.11,Health,health_apollo,True
+2024-05-03,Dominos pizza order - TxnID 900362287,275.89,Food,food_dominos,True
+2024-08-07,POS XXXX2038 ZOMATO CAFE DINING 21/03,684.69,Food,food_zomato,True
+2024-01-22,lpg gas cylinder refill,1062.24,Utilities,util_water_gas,True
+2024-09-24,UPI/696276634/KINDLE EBOOK PURCHASE@oksbi,879.56,Entertainment,ent_ott_books,True
+2024-02-10,UPI/804032652/PANTALOONS APPAREL SHOPPING@ybl,1634.42,Shopping,shop_fashion,True
+2024-02-24,UPI/254549905/BSNL LANDLINE UTILITY BILL@oksbi,1208.66,Utilities,util_telecom,True
+2024-10-11,AUTOPAY ACH IndianOil petrol pump fuel REF#6586,612.57,Travel,travel_fuel,True
+2024-02-25,Vijay Sales electronics,6794.76,Shopping,shop_electronics,True
+2024-05-14,FASTag highway toll recharge,1186.05,Travel,travel_metro,True
+2024-05-31,Uber ride trip,672.15,Travel,travel_uber,True
+2024-01-23,UPI/188888371/SHOPPERS STOP DEPARTMENT STORE@okhdfcbank,836.78,Shopping,shop_retail_mart,True
+2024-04-04,UPI/522912775/OLA OUTSTATION CAB@okicici,598.57,Travel,travel_ola,True
+2024-06-30,Uber airport taxi ride,972.38,Travel,travel_uber,True
+2024-09-16,AUTOPAY ACH Office canteen lunch REF#8878,763.08,Food,food_mess_dining,True
+2024-11-04,uber ride trip,994.75,Travel,travel_uber,True
+2024-05-22,UPI/744886173/ZUDIO CLOTHING STORE@oksbi,1348.49,Shopping,shop_fashion,True
+2024-07-06,Flipkart gadget purchase,4105.66,Shopping,shop_flipkart,True
+2024-07-21,Tatkal train ticket booking,572.85,Travel,travel_rail,True
+2024-08-12,UPI/990170140/TATA 1MG PHARMACY ORDER@okicici,825.73,Health,health_medplus,True
+2024-08-09,POS XXXX1872 PVR CINEMAS MOVIE SHOW 23/11,968.46,Entertainment,ent_cinema,True
+2024-10-23,Physiotherapy health session - TxnID 530197565,1972.82,Health,health_clinic,True
+2024-02-05,Gold Gym fitness subscription,2156.88,Health,health_gym,True
+2024-09-16,Steam game purchase,2253.0,Entertainment,ent_gaming,True
+2024-07-31,IndianOil petrol pump fuel,339.42,Travel,travel_fuel,True
+2024-10-14,Airtel postpaid phone bill,407.23,Utilities,util_telecom,True
+2024-08-26,AUTOPAY ACH Local cafe breakfast REF#1646,327.07,Food,food_cafe,True
+2025-02-07,Steam game purchase,2106.51,Entertainment,ent_gaming,True
+2025-01-03,UPI/871057647/VISTARA AIRLINE FLIGHT BOOKING@ybl,3444.92,Travel,travel_air,True
+2024-05-18,INOX multiplex movie - TxnID 299763072,352.61,Entertainment,ent_cinema,True
+2024-10-20,BookMyShow movie ticket,1499.9,Entertainment,ent_cinema,True
+2024-08-07,UPI/329937845/AIRTEL POSTPAID PHONE BILL@okhdfcbank,205.78,Utilities,util_telecom,True
+2024-08-06,Flipkart fashion footwear,4034.23,Shopping,shop_flipkart,True
+2024-02-25,Doctor consultation clinic - TxnID 419827988,1045.42,Health,health_clinic,True
+2024-07-29,Steam game purchase,1070.42,Entertainment,ent_gaming,True
+2024-07-25,POS XXXX3129 VI POSTPAID TELECOM BILL 13/08,880.93,Utilities,util_telecom,True
+2024-08-27,UPI/483717919/UPI/OLA/AUTO RIDE@oksbi,654.14,Travel,travel_ola,True
+2024-05-08,POS XXXX2495 XBOX GAME PASS SUBSCRIPTION 11/03,1425.89,Entertainment,ent_gaming,True
+2024-07-12,Dominos pizza order - TxnID 193736344,740.97,Food,food_dominos,True
+2024-05-23,UPI/968633443/OLA AIRPORT CAB TRIP@okhdfcbank,224.98,Travel,travel_ola,True
+2024-11-13,Live concert event ticket - TxnID 354561327,1114.49,Entertainment,ent_cinema,True
+2024-12-27,AUTOPAY ACH Ola mini cab commute REF#9601,783.06,Travel,travel_ola,True
+2024-07-17,UPI/888640508/POS BIG BAZAAR FRESH VEGETABLES@okhdfcbank,2203.25,Food,food_bigbazaar,True
+2024-04-18,POS XXXX8530 FASTAG HIGHWAY TOLL RECHARGE 10/10,121.65,Travel,travel_metro,True
+2024-10-16,redbus intercity bus ticket,320.87,Travel,travel_rail,True
+2024-08-20,Amazon Prime Video membership,1087.32,Entertainment,ent_ott_books,True
+2025-02-06,amazon home appliances,2614.85,Shopping,shop_amazon,True
+2024-11-06,bwssb water supply bill,480.88,Utilities,util_water_gas,True
+2025-02-20,Xbox Game Pass subscription,698.49,Entertainment,ent_gaming,True
+2024-10-31,AUTOPAY ACH Tata 1mg pharmacy order REF#6142,1001.7,Health,health_medplus,True
+2024-09-10,zepto fresh groc,407.01,Food,food_quickcommerce,True
+2025-01-23,POS XXXX4286 ZOMATO PIZZA ORDER 10/09,430.31,Food,food_zomato,True
+2025-01-22,Shoppers Stop department store - TxnID 429540730,858.4,Shopping,shop_retail_mart,True
+2024-04-26,POS XXXX9309 HPCL FUEL STATION DIESEL 14/06,3212.25,Travel,travel_fuel,True
+2024-07-01,POS UBER INDIA CAB,476.65,Travel,travel_uber,True
+2024-06-28,AUTOPAY ACH South Indian breakfast dining REF#5208,557.98,Food,food_mess_dining,True
+2024-12-13,Amazon Prime Video membership,500.5,Entertainment,ent_ott_books,True
+2024-08-20,POS XXXX1339 RESTAURANT DINNER DINING 09/08,765.94,Food,food_dominos,True
+2024-07-08,POS XXXX9349 BOWLING ARCADE LEISURE OUTING 04/10,1540.61,Entertainment,ent_ott_books,True
+2024-04-15,UPI/202355940/SPOTIFY PREMIUM MUSIC@ybl,350.16,Entertainment,ent_streaming,True
+2024-09-21,POS XXXX4638 SWIGGY FOOD ORDER 24/07,836.77,Food,food_swiggy,True
+2024-10-21,SonyLIV streaming subscription,1011.18,Entertainment,ent_ott_books,True
+2024-11-27,UPI/253145806/HATHWAY WIFI INTERNET BILL@ybl,1610.2,Utilities,util_broadband,True
+2025-02-04,Air India flight ticket,5850.49,Travel,travel_air,True
+2025-01-19,UPI/963499836/FLIPKART ORDER SHOPPING@oksbi,4916.01,Shopping,shop_flipkart,True
+2024-07-17,UPI/328362159/OLA OUTSTATION CAB@okhdfcbank,542.24,Travel,travel_ola,True
+2024-07-29,Pizza Hut dinner meal,1149.76,Food,food_dominos,True
+2024-11-19,UPI/765830940/AUDIBLE AUDIOBOOK SUBSCRIPTION@okicici,1435.54,Entertainment,ent_ott_books,True
+2024-06-04,FASTag highway toll recharge,740.03,Travel,travel_metro,True
+2024-11-10,Broadband internet bill - TxnID 110850528,1791.95,Utilities,util_broadband,True
+2024-07-31,Doctor consultation clinic,1838.36,Health,health_clinic,True
+2024-08-11,POS XXXX5730 MCDONALDS BURGER MEAL 19/07,1212.64,Food,food_dominos,True
+2024-07-03,UPI/707275319/KFC FOOD TAKEAWAY@okicici,661.76,Food,food_dominos,True
+2024-11-06,POS XXXX1121 HPCL FUEL STATION DIESEL 14/08,1121.36,Travel,travel_fuel,True
+2024-09-17,AUTOPAY ACH Electricity bill payment REF#7713,3580.69,Utilities,util_electricity,True
+2024-01-25,Indian Railways express ticket - TxnID 527939503,2650.81,Travel,travel_rail,True
+2024-01-07,Flipkart fashion footwear,3052.84,Shopping,shop_flipkart,True
+2024-10-26,IRCTC railway reservation,2171.04,Travel,travel_rail,True
+2024-09-28,AUTOPAY ACH MedPlus medicines store REF#3440,1736.95,Health,health_medplus,True
+2024-12-26,Tata 1mg pharmacy order,813.01,Health,health_medplus,True
+2024-07-28,UPI/932447357/BOWLING ARCADE LEISURE OUTING@ybl,1753.39,Entertainment,ent_ott_books,True
+2024-08-03,UPI/APOLLO/PHARMACY BILL,1425.97,Health,health_apollo,True
+2025-01-09,AUTOPAY ACH Air India flight ticket REF#7271,8810.49,Travel,travel_air,True
+2024-03-11,POS XXXX8755 BIGBASKET DAILY VEGETABLES 15/08,2558.83,Food,food_quickcommerce,True
+2024-10-28,Big Bazaar monthly groceries,2268.86,Food,food_bigbazaar,True
+2025-02-09,BESCOM power utility bill,1888.25,Utilities,util_electricity,True
+2024-06-14,UPI/452763039/IRCTC RAILWAY RESERVATION@okicici,284.41,Travel,travel_rail,True
+2024-11-09,AUTOPAY ACH Zomato pizza order REF#3277,660.73,Food,food_zomato,True
+2025-02-27,UPI/335706736/DOMINOS PIZZA ORDER@okhdfcbank,796.62,Food,food_dominos,True
+2024-04-04,AUTOPAY ACH POS SWIGGY INSTAMART GROCERIES REF#6795,999.15,Food,food_swiggy,True
+2025-02-16,Swiggy meal delivery,767.71,Food,food_swiggy,True
+2024-12-31,UPI/318757870/MSEDCL MONTHLY POWER BILL@okicici,5002.77,Utilities,util_electricity,True
+2024-03-19,UPI/338085829/PVR CINEMAS MOVIE SHOW@okicici,840.81,Entertainment,ent_cinema,True
+2024-07-25,AUTOPAY ACH Jio prepaid mobile plan REF#6474,880.21,Utilities,util_telecom,True
+2024-07-19,tata 1mg pharmacy order,1371.93,Health,health_medplus,True
+2024-12-05,Gold Gym fitness subscription,2209.48,Health,health_gym,True
+2024-05-31,AUTOPAY ACH Amazon electronics accessory REF#3803,6248.84,Shopping,shop_amazon,True
+2024-03-05,UPI/378686826/MEDPLUS MEDICINES STORE@oksbi,1519.15,Health,health_medplus,True
+2024-03-22,jiofiber broadband plan,590.9,Utilities,util_broadband,True
+2024-12-31,UPI/382462094/NETFLIX SUBSCRIPTION@okicici,406.52,Entertainment,ent_streaming,True
+2024-03-01,POS XXXX4793 APOLLO MEDICAL PRESCRIPTION 08/07,1708.85,Health,health_apollo,True
+2025-01-25,UPI/938749931/UPI/SWIGGY/DINNER ORDER@oksbi,709.68,Food,food_swiggy,True
+2024-05-04,POS XXXX2049 DECATHLON SPORTS GEAR SHOPPING 03/04,7053.53,Shopping,shop_electronics,True
+2024-12-30,Flipkart gadget purchase - TxnID 707677638,2777.42,Shopping,shop_flipkart,True
+2024-08-04,UPI/732593433/SWIGGY FOOD ORDER@ybl,470.95,Food,food_swiggy,True
+2024-09-21,bpcl petrol refill,777.34,Travel,travel_fuel,True
+2024-02-04,AUTOPAY ACH INOX multiplex movie REF#8585,818.62,Entertainment,ent_cinema,True
+2024-05-27,PlayStation Store game - TxnID 313892526,1221.57,Entertainment,ent_gaming,True
+2024-06-25,Apple accessories retail,8727.62,Shopping,shop_electronics,True
+2024-06-30,UPI/451436490/APOLLO DIAGNOSTICS BLOOD TEST@okicici,1581.2,Health,health_apollo,True
+2024-06-01,AUTOPAY ACH Saravana Bhavan tiffin meal REF#9151,1547.55,Food,food_mess_dining,True
+2024-06-11,AUTOPAY ACH UPI/OLA/AUTO RIDE REF#9068,662.75,Travel,travel_ola,True
+2025-02-22,UPI/555247986/TATKAL TRAIN TICKET BOOKING@ybl,1992.99,Travel,travel_rail,True
+2025-01-25,Flipkart household item,2733.34,Shopping,shop_flipkart,True
+2024-07-12,UPI/997071113/CINEPOLIS WEEKEND FILM TICKET@ybl,551.51,Entertainment,ent_cinema,True
+2024-04-28,POS XXXX9918 CULTFIT FITNESS MEMBERSHIP 12/01,3911.49,Health,health_gym,True
+2024-12-01,UPI/136971183/AUTOPAY NETFLIX STREAMING@okicici,587.67,Entertainment,ent_streaming,True
+2024-10-21,IndiGo flight ticket,4178.18,Travel,travel_air,True
+2024-11-23,IndiGo flight ticket,5043.69,Travel,travel_air,True
+2024-05-17,POS AMAZON SHOPPING ORDER,6075.71,Shopping,shop_amazon,True
+2024-03-30,AUTOPAY ACH Tatkal train ticket booking REF#9153,2406.54,Travel,travel_rail,True
+2024-03-21,BSNL landline utility bill - TxnID 977164820,1239.37,Utilities,util_telecom,True
+2024-07-28,MedPlus medicines store - TxnID 421838388,1872.29,Health,health_medplus,True
+2024-11-09,UPI/357829462/MYNTRA CLOTHES SHOPPING@oksbi,658.28,Shopping,shop_fashion,True
+2024-10-14,POS XXXX9411 DR LAL PATHLABS DIAGNOSTIC TEST 17/06,2641.48,Health,health_clinic,True
+2024-04-11,CultFit fitness membership,2807.41,Health,health_gym,True
+2024-10-09,AUTOPAY ACH Google Play game topup REF#8170,2787.37,Entertainment,ent_gaming,True
+2024-08-19,LPG gas cylinder refill,1511.12,Utilities,util_water_gas,True
+2024-09-09,AUTOPAY ACH IndianOil petrol pump fuel REF#1811,3384.9,Travel,travel_fuel,True
+2024-02-12,UPI/547882931/XBOX GAME PASS SUBSCRIPTION@ybl,3483.15,Entertainment,ent_gaming,True
+2024-10-27,SonyLIV streaming subscription,771.65,Entertainment,ent_ott_books,True
+2024-06-25,Gym membership renewal - TxnID 721106721,2588.83,Health,health_gym,True
+2025-01-25,FASTag highway toll recharge,197.63,Travel,travel_metro,True
+2024-09-29,UPI/981864690/AMAZON HOME APPLIANCES@ybl,4091.02,Shopping,shop_amazon,True
+2024-12-29,POS XXXX4671 PVR CINEMAS MOVIE SHOW 15/02,1596.66,Entertainment,ent_cinema,True
+2024-12-16,Decathlon sports gear shopping,4344.66,Shopping,shop_electronics,True
+2024-11-30,UPI/705142399/POS BIG BAZAAR FRESH VEGETABLES@oksbi,3500.38,Food,food_bigbazaar,True
+2024-05-15,UPI/290098310/AMAZON ELECTRONICS ACCESSORY@okicici,444.72,Shopping,shop_amazon,True
+2024-11-16,Swimming club health pass,1193.64,Health,health_gym,True
+2024-05-01,Broadband internet bill,1624.8,Utilities,util_broadband,True
+2024-07-27,BSNL landline utility bill,549.99,Utilities,util_telecom,True
+2024-09-15,AUTOPAY ACH Apollo medical prescription REF#4881,3082.61,Health,health_apollo,True
+2024-11-26,POS XXXX9068 WATER BILL MUNICIPAL UTILITY 17/04,1594.96,Utilities,util_water_gas,True
+2025-01-03,zudio clothing store,1009.16,Shopping,shop_fashion,True
+2024-06-17,AUTOPAY ACH BPCL petrol refill REF#9074,554.22,Travel,travel_fuel,True
+2025-02-25,Shell fuel pump petrol,2360.14,Travel,travel_fuel,True
+2024-05-05,POS XXXX5024 PLAYSTATION STORE GAME 17/02,2967.8,Entertainment,ent_gaming,True
+2024-06-17,Pharmeasy medical supplies,1784.33,Health,health_medplus,True
+2024-02-11,AUTOPAY ACH Gold Gym fitness subscription REF#3626,1176.61,Health,health_gym,True
+2025-01-05,UPI/821002394/HALDIRAMS RESTAURANT LUNCH@oksbi,1277.1,Food,food_mess_dining,True
+2024-09-14,UPI/901409468/UPI/OLA/AUTO RIDE@ybl,221.1,Travel,travel_ola,True
+2024-03-21,Local cafe breakfast,447.55,Food,food_cafe,True
+2024-09-05,POS XXXX4084 AUDIBLE AUDIOBOOK SUBSCRIPTION 16/03,1553.46,Entertainment,ent_ott_books,True
+2025-02-17,Water bill municipal utility,1385.11,Utilities,util_water_gas,True
+2024-09-02,UPI/836950477/BESCOM POWER UTILITY BILL@oksbi,3985.62,Utilities,util_electricity,True
+2024-11-21,UPI/760075551/DMART READY GROCERY BASKET@okicici,2131.48,Food,food_quickcommerce,True
+2024-02-24,AUTOPAY ACH Spotify premium music REF#4245,902.44,Entertainment,ent_streaming,True
+2025-02-26,POS XXXX9975 APOLLO MEDICAL PRESCRIPTION 07/07,379.78,Health,health_apollo,True
+2024-09-12,UPI/725693339/GOLD GYM FITNESS SUBSCRIPTION@okicici,3194.34,Health,health_gym,True
+2024-01-08,netflix subs,645.94,Entertainment,ent_streaming,True
+2024-04-20,POS XXXX9365 UPI/SWIGGY/DINNER ORDER 27/02,904.3,Food,food_swiggy,True
+2024-12-11,POS XXXX4532 WATER BILL MUNICIPAL UTILITY 07/03,462.58,Utilities,util_water_gas,True
+2024-08-22,Grocery store food staples,3177.11,Food,food_bigbazaar,True
+2024-07-18,Water bill municipal utility,1098.45,Utilities,util_water_gas,True
+2024-01-02,Apollo Diagnostics blood test - TxnID 548537091,1998.88,Health,health_apollo,True
+2024-04-13,Tata 1mg pharmacy order,1971.11,Health,health_medplus,True
+2024-02-15,BSNL landline utility bill,202.13,Utilities,util_telecom,True
+2025-01-11,Society maintenance utility fee,1840.12,Utilities,util_broadband,True
+2024-06-06,POS XXXX2894 SWIGGY FOOD ORDER 25/10,213.29,Food,food_swiggy,True
+2024-05-26,POS XXXX4295 D-MART HOUSEHOLD SHOPPING 14/02,1267.87,Shopping,shop_retail_mart,True
+2024-08-10,Steam game purchase - TxnID 173631919,2148.74,Entertainment,ent_gaming,True
+2025-02-20,office canteen lunch,157.41,Food,food_mess_dining,True
+2024-06-14,UPI/768099388/ZEPTO FRESH GROCERIES@ybl,521.92,Food,food_quickcommerce,True
+2024-06-10,UPI/538649288/OLA CAB RIDE@oksbi,850.5,Travel,travel_ola,True
+2024-10-30,vi postpaid telecom bill,913.5,Utilities,util_telecom,True
+2024-06-09,POS XXXX1390 UBER AUTO COMMUTE 14/08,777.78,Travel,travel_uber,True
+2025-01-22,AUTOPAY ACH Uber auto commute REF#6308,678.61,Travel,travel_uber,True
+2024-04-14,POS XXXX7129 VI POSTPAID TELECOM BILL 10/04,511.34,Utilities,util_telecom,True
+2025-01-13,MSEDCL monthly power bill,4338.64,Utilities,util_electricity,True
+2024-03-19,POS XXXX6038 YOGA STUDIO MONTHLY PASS 16/02,1063.32,Health,health_gym,True
+2024-05-28,UPI/298835075/APOLLO DIAGNOSTICS BLOOD TEST@okicici,239.99,Health,health_apollo,True
+2024-08-22,UPI/814477280/APOLLO CLINIC DOCTOR VISIT@oksbi,1381.27,Health,health_apollo,True
+2024-01-01,UPI/979427691/XBOX GAME PASS SUBSCRIPTION@okicici,614.23,Entertainment,ent_gaming,True
+2024-05-11,UPI/488502153/DMRC METRO COMMUTE PASS@okicici,828.29,Travel,travel_metro,True
+2024-05-12,POS XXXX6566 UBER RIDE TRIP 24/11,723.04,Travel,travel_uber,True
+2024-04-19,big bazaar supermarket grocery,3436.81,Food,food_bigbazaar,True
+2024-06-21,UPI/APOLLO/PHARMACY BILL - TxnID 643876572,1679.94,Health,health_apollo,True
+2024-08-21,IRCTC railway reservation,1370.02,Travel,travel_rail,True
+2024-03-12,AUTOPAY ACH MSEDCL monthly power bill REF#5562,3708.81,Utilities,util_electricity,True
+2024-12-21,Physiotherapy health session,1821.17,Health,health_clinic,True
+2024-12-14,Steam game purchase,1422.63,Entertainment,ent_gaming,True
+2024-04-11,Apollo Diagnostics blood test,413.32,Health,health_apollo,True
+2024-08-15,MSEDCL monthly power bill,4570.75,Utilities,util_electricity,True
+2024-07-13,AUTOPAY ACH YouTube Premium subscription REF#4387,689.95,Entertainment,ent_streaming,True
+2024-07-03,AUTOPAY ACH BookMyShow movie ticket REF#8236,400.86,Entertainment,ent_cinema,True
+2024-01-21,UPI/692556992/VI POSTPAID TELECOM BILL@ybl,705.64,Utilities,util_telecom,True
+2024-12-20,BESCOM power utility bill - TxnID 995430456,4804.33,Utilities,util_electricity,True
+2025-02-13,SonyLIV streaming subscription,924.7,Entertainment,ent_ott_books,True
+2024-01-14,UPI/401962494/TATKAL TRAIN TICKET BOOKING@okicici,1459.84,Travel,travel_rail,True
+2025-01-03,UPI/736561244/GOLD GYM FITNESS SUBSCRIPTION@oksbi,2786.9,Health,health_gym,True
+2024-12-23,Croma retail appliance store,4284.49,Shopping,shop_electronics,True
+2024-09-18,Tata Power electricity bill,2113.35,Utilities,util_electricity,True
+2025-02-02,UPI/172762203/DECATHLON SPORTS GEAR SHOPPING@ybl,3185.19,Shopping,shop_electronics,True
+2025-01-22,YouTube Premium subscription,548.33,Entertainment,ent_streaming,True
+2024-09-20,UPI/APOLLO/PHARMACY BILL,1194.93,Health,health_apollo,True
+2024-03-06,Xbox Game Pass subscription,1196.82,Entertainment,ent_gaming,True
+2024-12-18,Water bill municipal utility,1257.62,Utilities,util_water_gas,True
+2024-11-11,Yoga studio monthly pass,2804.84,Health,health_gym,True
+2024-07-31,UPI/517473136/BIRYANI HOUSE FOOD ORDER@ybl,1161.13,Food,food_mess_dining,True
+2024-03-28,UPI/159717523/BLINKIT GROCERY DELIVERY@okicici,568.02,Food,food_quickcommerce,True
+2024-05-26,AUTOPAY ACH Gold Gym fitness subscription REF#9960,2855.57,Health,health_gym,True
+2024-04-18,UPI/632329606/ACT FIBERNET MONTHLY BILL@oksbi,739.06,Utilities,util_broadband,True
+2024-12-10,amazon electronics accessory,1685.33,Shopping,shop_amazon,True
+2024-11-19,Uber ride trip,997.93,Travel,travel_uber,True
+2024-09-17,UPI/991981899/MSEDCL MONTHLY POWER BILL@oksbi,1041.88,Utilities,util_electricity,True
+2024-08-06,Dental checkup clinic fee - TxnID 295319139,1699.46,Health,health_clinic,True
+2024-08-02,Dominos pizza order,424.65,Food,food_dominos,True
+2025-02-02,Supermarket dairy and fruits - TxnID 272287851,1665.46,Food,food_quickcommerce,True
+2024-06-22,Zepto fresh groceries,738.41,Food,food_quickcommerce,True
+2025-02-17,POS XXXX4053 INDANE COOKING GAS BOOKING 11/02,987.01,Utilities,util_water_gas,True
+2024-04-02,Vi postpaid telecom bill,831.68,Utilities,util_telecom,True
+2024-08-06,RedBus intercity bus ticket,2305.19,Travel,travel_rail,True
+2024-04-02,AUTOPAY ACH Hathway wifi internet bill REF#1324,1702.93,Utilities,util_broadband,True
+2024-04-05,UPI/982882845/FLIPKART HOUSEHOLD ITEM@okhdfcbank,2639.92,Shopping,shop_flipkart,True
+2024-01-17,UPI/432685851/WATER BILL MUNICIPAL UTILITY@oksbi,1584.23,Utilities,util_water_gas,True
+2024-03-10,UPI/209001284/LENSKART EYEWEAR RETAIL@okicici,1183.37,Shopping,shop_retail_mart,True
+2024-04-01,TANGEDCO electricity board bill,976.93,Utilities,util_electricity,True
+2024-04-10,AUTOPAY ACH Swiggy lunch order REF#8950,497.07,Food,food_swiggy,True
+2025-02-13,Ajio fashion apparel - TxnID 304711072,2630.21,Shopping,shop_fashion,True
+2024-03-30,KFC food takeaway - TxnID 675325305,1139.08,Food,food_dominos,True
+2024-11-28,FASTag highway toll recharge - TxnID 375959467,860.52,Travel,travel_metro,True
+2024-04-17,Vistara airline flight booking,8592.8,Travel,travel_air,True
+2025-01-05,LPG gas cylinder refill,685.89,Utilities,util_water_gas,True
+2024-03-30,AUTOPAY ACH Audible audiobook subscription REF#1898,236.05,Entertainment,ent_ott_books,True
+2024-11-21,POS XXXX8694 YOUTUBE PREMIUM SUBSCRIPTION 16/01,619.54,Entertainment,ent_streaming,True
+2025-02-09,Amazon Prime Video membership,357.38,Entertainment,ent_ott_books,True
+2024-12-27,AUTOPAY ACH Tata 1mg pharmacy order REF#9766,2231.94,Health,health_medplus,True
+2024-10-20,Disney Hotstar annual plan,717.08,Entertainment,ent_streaming,True
+2025-02-25,Ola cab ride,660.05,Travel,travel_ola,True
+2024-10-01,AUTOPAY ACH ACT Fibernet monthly bill REF#5069,1754.21,Utilities,util_broadband,True
+2024-07-08,apollo clinic doctor visit,3111.48,Health,health_apollo,True
+2025-01-09,UPI/646490286/NINTENDO ESHOP DIGITAL GAME@okhdfcbank,634.8,Entertainment,ent_gaming,True
+2024-10-09,Lenskart eyewear retail,906.06,Shopping,shop_retail_mart,True
+2024-02-13,POS XXXX2540 XBOX GAME PASS SUBSCRIPTION 16/04,3354.89,Entertainment,ent_gaming,True
+2024-07-13,Pizza Hut dinner meal,489.51,Food,food_dominos,True
+2024-02-25,UPI/705820844/YOGA STUDIO MONTHLY PASS@okicici,2270.65,Health,health_gym,True
+2024-07-04,POS XXXX5018 UBER MOTO TRIP 08/11,450.4,Travel,travel_uber,True
+2025-02-04,Reliance Digital electronics,1490.94,Shopping,shop_electronics,True
+2024-11-15,POS XXXX3077 ZUDIO CLOTHING STORE 24/09,2161.31,Shopping,shop_fashion,True
+2025-01-06,biryani house food order,132.57,Food,food_mess_dining,True
+2024-01-16,audible audiobook subs,363.91,Entertainment,ent_ott_books,True
+2024-03-09,tangedco electr board bill,1411.47,Utilities,util_electricity,True
+2024-02-13,POS XXXX7786 SWIGGY LUNCH ORDER 17/05,684.89,Food,food_swiggy,True
+2024-01-19,UPI/232177361/NETFLIX SUBSCRIPTION@oksbi,845.32,Entertainment,ent_streaming,True
+2024-05-31,physiotherapy health session,1356.54,Health,health_clinic,True
+2024-12-17,AUTOPAY ACH Yoga studio monthly pass REF#3832,2651.17,Health,health_gym,True
+2025-02-03,POS XXXX2616 APOLLO CLINIC DOCTOR VISIT 10/10,1722.69,Health,health_apollo,True
+2024-01-29,UPI/935673556/RESTAURANT DINNER DINING@ybl,1055.85,Food,food_dominos,True
+2024-06-15,KFC food takeaway - TxnID 508412451,1282.92,Food,food_dominos,True
+2024-03-15,D-Mart household shopping,887.9,Shopping,shop_retail_mart,True
+2024-09-03,Bowling arcade leisure outing,224.3,Entertainment,ent_ott_books,True
+2024-04-11,POS XXXX7006 RELIANCE DIGITAL ELECTRONICS 15/05,3688.58,Shopping,shop_electronics,True
+2024-07-02,UPI/573836149/PANTALOONS APPAREL SHOPPING@oksbi,613.37,Shopping,shop_fashion,True
+2024-12-05,POS XXXX8914 SHOPPERS STOP DEPARTMENT STORE 15/02,1145.18,Shopping,shop_retail_mart,True
+2025-01-06,UPI/543665861/ACT FIBERNET MONTHLY BILL@oksbi,1980.51,Utilities,util_broadband,True
+2025-02-11,Yoga studio monthly pass,3481.52,Health,health_gym,True
+2025-01-26,UPI/490652979/BOOKMYSHOW MOVIE TICKET@okicici,660.44,Entertainment,ent_cinema,True
+2025-02-07,AUTOPAY ACH Swiggy lunch order REF#9599,639.94,Food,food_swiggy,True
+2024-03-30,swiggy food order,243.96,Food,food_swiggy,True
+2024-08-18,UPI/359697705/SWIGGY FOOD ORDER@okicici,1081.03,Food,food_swiggy,True
+2024-10-20,MedPlus medicines store,533.69,Health,health_medplus,True
+2024-05-19,UPI/508966338/IKEA HOME DECOR PURCHASE@ybl,729.63,Shopping,shop_retail_mart,True
+2024-11-17,electr bill payment,4229.84,Utilities,util_electricity,True
+2024-01-28,Kindle ebook purchase - TxnID 304514849,1210.29,Entertainment,ent_ott_books,True
+2024-04-13,flipkart gadget purchase,1787.24,Shopping,shop_flipkart,True
+2024-07-15,Pantaloons apparel shopping - TxnID 833199638,3523.64,Shopping,shop_fashion,True
+2024-01-25,UPI/244350391/OFFICE CANTEEN LUNCH@ybl,1080.24,Food,food_mess_dining,True
+2024-01-20,UPI/755537468/SWIGGY FOOD ORDER@oksbi,929.46,Food,food_swiggy,True
+2024-01-19,Cinepolis weekend film ticket,1162.61,Entertainment,ent_cinema,True
+2024-02-06,Steam game purchase,251.69,Entertainment,ent_gaming,True
+2024-05-15,UPI/105958534/BIG BAZAAR GROCERIES@okicici,709.66,Food,food_bigbazaar,True
+2025-02-24,Netflix subscription,704.51,Entertainment,ent_streaming,True
+2024-01-08,Kindle ebook purchase,410.05,Entertainment,ent_ott_books,True
+2024-10-17,POS XXXX2819 RESTAURANT DINNER DINING 24/10,921.81,Food,food_dominos,True
+2025-01-24,steam game purchase,2124.8,Entertainment,ent_gaming,True
+2025-02-16,UPI/307287244/BROADBAND INTERNET BILL@okicici,1259.06,Utilities,util_broadband,True
+2024-12-31,AUTOPAY ACH AUTOPAY NETFLIX STREAMING REF#6052,521.63,Entertainment,ent_streaming,True
+2024-10-29,Vijay Sales electronics,5608.06,Shopping,shop_electronics,True
+2024-02-25,Electricity bill payment,2324.62,Utilities,util_electricity,True
+2025-02-28,AUTOPAY ACH Uber auto commute REF#6842,632.73,Travel,travel_uber,True
+2024-08-21,AUTOPAY ACH Rapido bike taxi ride REF#3366,1445.01,Travel,travel_fuel,True
+2024-04-19,Local chemist pharmacy bill - TxnID 390783516,261.72,Health,health_medplus,True
+2024-03-25,POS XXXX3982 ZEPTO FRESH GROCERIES 06/02,1385.16,Food,food_quickcommerce,True
+2024-12-05,AUTOPAY ACH CultFit fitness membership REF#8628,871.86,Health,health_gym,True
+2024-09-21,UPI/831657797/LENSKART EYEWEAR RETAIL@ybl,1496.65,Shopping,shop_retail_mart,True
+2025-02-15,Airtel postpaid phone bill,702.65,Utilities,util_telecom,True
+2024-01-21,AUTOPAY ACH Vijay Sales electronics REF#3645,3153.36,Shopping,shop_electronics,True
+2024-06-19,mahanagar piped gas bill,1139.32,Utilities,util_water_gas,True
+2024-10-13,UPI/104486468/ZOMATO LUNCH ORDER@ybl,1397.78,Food,food_zomato,True
+2024-07-11,UPI/324813527/MSEDCL MONTHLY POWER BILL@oksbi,490.87,Utilities,util_electricity,True
+2024-04-03,UPI/637442277/BSNL LANDLINE UTILITY BILL@okicici,667.85,Utilities,util_telecom,True
+2024-01-14,medplus meds store,2175.3,Health,health_medplus,True
+2024-03-20,UPI/240172934/STARBUCKS COFFEE BEVERAGE@okicici,313.76,Food,food_cafe,True
+2024-10-22,AUTOPAY ACH BSNL landline utility bill REF#2181,204.13,Utilities,util_telecom,True
+2024-10-28,South Indian breakfast dining,1362.81,Food,food_mess_dining,True
+2024-08-03,AUTOPAY ACH Indian Railways express ticket REF#1610,1672.11,Travel,travel_rail,True
+2024-03-26,Swiggy lunch order,631.66,Food,food_swiggy,True
+2024-11-19,UPI/908308071/BIG BAZAAR MONTHLY GROCERIES@okicici,973.44,Food,food_bigbazaar,True
+2025-01-27,AUTOPAY ACH Ajio fashion apparel REF#4462,477.1,Shopping,shop_fashion,True
+2024-01-22,Zepto fresh groceries - TxnID 863542677,920.04,Food,food_quickcommerce,True
+2025-02-02,PVR Cinemas movie show,368.09,Entertainment,ent_cinema,True
+2024-10-28,POS XXXX4900 WESTSIDE GARMENTS PURCHASE 15/03,3050.9,Shopping,shop_fashion,True
+2024-03-31,AUTOPAY ACH Uber airport taxi ride REF#2873,843.14,Travel,travel_uber,True
+2024-08-21,ACT Fibernet monthly bill,1147.84,Utilities,util_broadband,True
+2024-02-18,dmart ready grocery basket,2472.93,Food,food_quickcommerce,True
+2024-09-16,zomato food delivery,269.39,Food,food_zomato,True
+2024-10-01,Swiggy food order,1133.97,Food,food_swiggy,True
+2024-01-13,UPI/590102646/BROADBAND INTERNET BILL@okicici,1849.05,Utilities,util_broadband,True
+2024-07-21,UPI/963713551/BLINKIT GROCERY DELIVERY@oksbi,1050.39,Food,food_quickcommerce,True
+2024-02-22,POS XXXX5568 INDIAN RAILWAYS EXPRESS TICKET 05/06,1707.08,Travel,travel_rail,True
+2024-01-19,UPI/859260106/CROMA RETAIL APPLIANCE STORE@ybl,635.12,Shopping,shop_electronics,True
+2024-12-19,POS XXXX9993 POS UBER INDIA CAB 27/12,812.65,Travel,travel_uber,True
+2024-06-26,dmrc metro commute pass,639.51,Travel,travel_metro,True
+2024-08-31,Uber auto commute,322.51,Travel,travel_uber,True
+2024-02-06,Audible audiobook subscription,479.73,Entertainment,ent_ott_books,True
+2024-03-28,Amazon India purchase - TxnID 421071441,5971.49,Shopping,shop_amazon,True
+2024-12-20,Amazon apparel order - TxnID 700278995,857.58,Shopping,shop_amazon,True
+2024-08-22,BESCOM power utility bill - TxnID 903360437,3563.72,Utilities,util_electricity,True
+2024-11-22,Reliance Digital electronics,8572.0,Shopping,shop_electronics,True
+2024-02-08,AUTOPAY ACH Google Play game topup REF#6342,3324.59,Entertainment,ent_gaming,True
+2024-07-11,Big Bazaar groceries - TxnID 988882701,1467.46,Food,food_bigbazaar,True
+2024-12-01,UPI/864786560/SARAVANA BHAVAN TIFFIN MEAL@okhdfcbank,228.29,Food,food_mess_dining,True
+2024-10-15,UPI/474226661/YOUTUBE PREMIUM SUBSCRIPTION@okhdfcbank,271.85,Entertainment,ent_streaming,True
+2024-01-17,SonyLIV streaming subscription,211.02,Entertainment,ent_ott_books,True
+2025-02-11,Metro card recharge,1186.96,Travel,travel_metro,True
+2024-09-10,Spotify premium music,423.12,Entertainment,ent_streaming,True
+2024-01-27,UPI/777869396/DMART READY GROCERY BASKET@ybl,1621.98,Food,food_quickcommerce,True
+2024-08-12,UPI/689776164/EYE HOSPITAL CONSULTATION@oksbi,2614.13,Health,health_clinic,True
+2025-01-06,POS XXXX2745 UPI-FLIPKART-RETAIL-ORDER 28/08,1150.91,Shopping,shop_flipkart,True
+2024-02-01,Amazon India purchase,1018.57,Shopping,shop_amazon,True
+2024-11-08,BookMyShow movie ticket,593.65,Entertainment,ent_cinema,True
+2024-12-06,UPI/718984555/INDANE COOKING GAS BOOKING@okicici,966.42,Utilities,util_water_gas,True
+2024-06-13,UPI/494150866/DISNEY HOTSTAR ANNUAL PLAN@oksbi,456.36,Entertainment,ent_streaming,True
+2024-09-08,Flipkart gadget purchase,1887.69,Shopping,shop_flipkart,True
+2024-04-23,namma metro smartcard topup,491.08,Travel,travel_metro,True
+2024-11-03,UPI/428244785/AMAZON ELECTRONICS ACCESSORY@okhdfcbank,797.64,Shopping,shop_amazon,True
+2024-01-09,Electricity bill payment,4378.04,Utilities,util_electricity,True
+2025-02-14,AUTOPAY ACH Yoga studio monthly pass REF#3141,2638.82,Health,health_gym,True
+2024-02-17,POS XXXX7210 METRO CARD RECHARGE 15/06,924.72,Travel,travel_metro,True
+2024-02-26,BWSSB water supply bill,1833.24,Utilities,util_water_gas,True
+2024-03-10,amazon apparel order,5675.11,Shopping,shop_amazon,True
+2024-01-08,Indian Railways express ticket - TxnID 729432203,861.34,Travel,travel_rail,True
+2024-01-19,flipkart household item,1111.79,Shopping,shop_flipkart,True
+2024-11-18,POS XXXX7417 BIG BAZAAR SUPERMARKET GROCERY 21/10,3327.1,Food,food_bigbazaar,True
+2024-12-20,UPI/180777911/BOOKMYSHOW MOVIE TICKET@oksbi,1504.34,Entertainment,ent_cinema,True
+2024-12-16,Zudio clothing store - TxnID 382454566,3346.44,Shopping,shop_fashion,True
+2024-10-18,Electricity bill payment - TxnID 626129191,970.24,Utilities,util_electricity,True
+2024-07-08,Haldirams restaurant lunch,1395.69,Food,food_mess_dining,True
+2024-06-09,Uber moto trip,1097.67,Travel,travel_uber,True
+2024-01-16,Yoga studio monthly pass - TxnID 343828353,1175.31,Health,health_gym,True
+2024-09-30,Xbox Game Pass subscription - TxnID 433718221,1691.1,Entertainment,ent_gaming,True
+2024-12-04,UPI/770285939/GOOGLE PLAY GAME TOPUP@okhdfcbank,1776.06,Entertainment,ent_gaming,True
+2024-06-17,POS XXXX4644 UPI-FLIPKART-RETAIL-ORDER 22/09,1311.96,Shopping,shop_flipkart,True
+2024-07-03,KFC food takeaway,662.85,Food,food_dominos,True
+2024-05-27,UPI/478829697/HPCL FUEL STATION DIESEL@ybl,2793.69,Travel,travel_fuel,True
+2024-06-29,Flipkart gadget purchase,2659.34,Shopping,shop_flipkart,True
+2024-12-17,Tata 1mg pharmacy order - TxnID 597404407,2243.85,Health,health_medplus,True
+2024-01-10,POS XXXX1584 ZOMATO LUNCH ORDER 01/01,179.33,Food,food_zomato,True
+2024-09-04,BESCOM power utility bill,2078.66,Utilities,util_electricity,True
+2025-01-11,POS XXXX3244 KINDLE EBOOK PURCHASE 08/06,378.06,Entertainment,ent_ott_books,True
+2024-05-27,LPG gas cylinder refill,814.7,Utilities,util_water_gas,True
+2025-02-02,POS XXXX7039 AMAZON PRIME VIDEO MEMBERSHIP 14/06,957.06,Entertainment,ent_ott_books,True
+2024-10-28,POS XXXX4579 BESCOM POWER UTILITY BILL 19/05,5014.45,Utilities,util_electricity,True
+2024-06-02,AUTOPAY ACH Zomato pizza order REF#2917,428.47,Food,food_zomato,True
+2024-06-12,POS XXXX1628 MAHANAGAR PIPED GAS BILL 18/02,1213.79,Utilities,util_water_gas,True
+2024-12-06,POS XXXX5783 FLIPKART FASHION FOOTWEAR 16/10,4606.77,Shopping,shop_flipkart,True
+2024-08-10,Yoga studio monthly pass - TxnID 430018804,1881.65,Health,health_gym,True
+2024-06-19,UPI/701148619/GROCERY STORE FOOD STAPLES@okicici,1274.89,Food,food_bigbazaar,True
+2024-04-21,Gold Gym fitness subscription,4233.04,Health,health_gym,True
+2024-09-01,Eye hospital consultation - TxnID 459970140,3031.38,Health,health_clinic,True
+2024-10-03,MSEDCL monthly power bill,3387.75,Utilities,util_electricity,True
+2024-06-09,UPI/281475932/RAPIDO BIKE TAXI RIDE@ybl,820.06,Travel,travel_fuel,True
+2024-05-23,Apollo Clinic doctor visit,701.44,Health,health_apollo,True
+2025-02-03,Amazon Prime Video membership,1271.37,Entertainment,ent_ott_books,True
+2024-09-09,YouTube Premium subscription - TxnID 870077908,467.29,Entertainment,ent_streaming,True
+2024-12-26,Physiotherapy health session,3937.73,Health,health_clinic,True
+2025-01-28,POS XXXX8140 BOOKMYSHOW MOVIE TICKET 05/04,698.68,Entertainment,ent_cinema,True
+2024-04-21,POS XXXX8304 ZOMATO LUNCH ORDER 02/05,340.39,Food,food_zomato,True
+2024-08-21,UPI/644045528/SOUTH INDIAN BREAKFAST DINING@oksbi,1065.86,Food,food_mess_dining,True
+2025-01-28,UPI/645414237/AUDIBLE AUDIOBOOK SUBSCRIPTION@ybl,798.07,Entertainment,ent_ott_books,True
+2024-06-10,POS XXXX7437 SHELL FUEL PUMP PETROL 24/11,4071.58,Travel,travel_fuel,True
+2024-03-17,Xbox Game Pass subscription - TxnID 522394240,395.11,Entertainment,ent_gaming,True
+2024-08-12,POS XXXX9367 SWIGGY MEAL DELIVERY 14/12,921.77,Food,food_swiggy,True
+2024-02-13,UPI/354050346/KINDLE EBOOK PURCHASE@oksbi,1533.37,Entertainment,ent_ott_books,True
+2024-01-24,UPI/686389849/STEAM GAME PURCHASE@okicici,1411.45,Entertainment,ent_gaming,True
+2024-03-22,BookMyShow movie ticket,803.46,Entertainment,ent_cinema,True
+2024-10-03,UPI/986986151/DISNEY HOTSTAR ANNUAL PLAN@oksbi,823.63,Entertainment,ent_streaming,True
+2024-08-14,Zudio clothing store - TxnID 681286272,1753.42,Shopping,shop_fashion,True
+2024-03-25,AUTOPAY ACH Amazon home appliances REF#2700,787.49,Shopping,shop_amazon,True
+2024-06-25,UPI/153877882/TATA 1MG PHARMACY ORDER@okicici,674.97,Health,health_medplus,True
+2024-11-09,autopay netflix streaming,521.22,Entertainment,ent_streaming,True
+2024-10-30,Pantaloons apparel shopping,3408.82,Shopping,shop_fashion,True
+2024-01-09,Apollo Diagnostics blood test,2584.62,Health,health_apollo,True
+2025-02-02,POS XXXX9363 BWSSB WATER SUPPLY BILL 04/09,833.38,Utilities,util_water_gas,True
+2025-01-25,AUTOPAY ACH PVR Cinemas movie show REF#1108,372.61,Entertainment,ent_cinema,True
+2024-09-25,Lenskart eyewear retail,1718.81,Shopping,shop_retail_mart,True
+2025-01-14,UPI/528247052/UPI/OLA/AUTO RIDE@okhdfcbank,589.29,Travel,travel_ola,True
+2024-11-29,UPI/263321405/INOX MULTIPLEX MOVIE@ybl,244.61,Entertainment,ent_cinema,True
+2024-07-12,bsnl landline utility bill,554.37,Utilities,util_telecom,True
+2024-12-05,South Indian breakfast dining,892.86,Food,food_mess_dining,True
+2024-02-14,UPI/641402606/DISNEY HOTSTAR ANNUAL PLAN@okhdfcbank,793.22,Entertainment,ent_streaming,True
+2024-06-07,POS XXXX3972 APOLLO CLINIC DOCTOR VISIT 17/09,535.96,Health,health_apollo,True
+2024-12-13,UPI/745192559/AIR INDIA FLIGHT TICKET@ybl,7641.1,Travel,travel_air,True
+2024-08-31,UPI/204898907/VISTARA AIRLINE FLIGHT BOOKING@ybl,8309.74,Travel,travel_air,True
+2024-12-15,UPI/452303796/D-MART HOUSEHOLD SHOPPING@oksbi,2728.58,Shopping,shop_retail_mart,True
+2024-09-02,POS XXXX2949 BIG BAZAAR SUPERMARKET GROCERY 22/09,2210.13,Food,food_bigbazaar,True
+2024-03-31,UPI/275837497/TANGEDCO ELECTRICITY BOARD BILL@okhdfcbank,3767.94,Utilities,util_electricity,True
+2024-05-22,UPI/919805984/INDIAN RAILWAYS EXPRESS TICKET@okhdfcbank,889.48,Travel,travel_rail,True
+2024-05-20,Physiotherapy health session,603.26,Health,health_clinic,True
+2024-03-21,UPI/845378066/DOMINOS PIZZA ORDER@ybl,973.06,Food,food_dominos,True
+2024-01-17,bescom power utility bill,3106.78,Utilities,util_electricity,True
+2024-12-05,UPI/APOLLO/PHARMACY BILL - TxnID 535194983,1306.56,Health,health_apollo,True
+2024-06-12,BWSSB water supply bill,368.53,Utilities,util_water_gas,True
+2024-10-13,Uber airport taxi ride - TxnID 608305395,608.84,Travel,travel_uber,True
+2024-10-06,Reliance Digital electronics - TxnID 954474891,1831.78,Shopping,shop_electronics,True
+2024-07-03,UPI/475200431/NETFLIX SUBSCRIPTION@okhdfcbank,427.37,Entertainment,ent_streaming,True
+2024-11-07,AUTOPAY ACH Flipkart household item REF#6508,2094.3,Shopping,shop_flipkart,True
+2025-01-06,Airtel postpaid phone bill,1193.52,Utilities,util_telecom,True
+2024-03-06,POS XXXX4850 AUTOPAY NETFLIX STREAMING 22/08,499.04,Entertainment,ent_streaming,True
+2024-10-26,CultFit fitness membership - TxnID 607866584,2883.03,Health,health_gym,True
+2024-10-06,POS AMAZON SHOPPING ORDER,3212.09,Shopping,shop_amazon,True
+2024-11-20,Vi postpaid telecom bill,897.72,Utilities,util_telecom,True
+2024-10-07,POS XXXX7475 XBOX GAME PASS SUBSCRIPTION 13/04,1786.55,Entertainment,ent_gaming,True
+2024-12-09,POS XXXX3886 SPOTIFY PREMIUM MUSIC 06/08,518.55,Entertainment,ent_streaming,True
+2024-08-29,POS XXXX6389 PHYSIOTHERAPY HEALTH SESSION 22/05,625.06,Health,health_clinic,True
+2024-03-22,Amazon home appliances,3401.31,Shopping,shop_amazon,True
+2025-02-22,Third Wave coffee dining - TxnID 495828137,616.98,Food,food_cafe,True
+2024-10-16,Hathway wifi internet bill,952.69,Utilities,util_broadband,True
+2024-02-29,Big Bazaar groceries - TxnID 322530915,1131.07,Food,food_bigbazaar,True
+2024-07-05,IRCTC train ticket,2592.16,Travel,travel_rail,True
+2025-02-06,namma metro smartcard topup,1093.97,Travel,travel_metro,True
+2024-06-16,Ola outstation cab - TxnID 459750986,810.64,Travel,travel_ola,True
+2024-12-02,mahanagar piped gas bill,445.5,Utilities,util_water_gas,True
+2024-03-01,Dental checkup clinic fee,964.57,Health,health_clinic,True
+2024-08-15,PlayStation Store game - TxnID 891098152,1352.8,Entertainment,ent_gaming,True
+2024-03-27,City bus transit pass - TxnID 241734581,844.54,Travel,travel_metro,True
+2024-09-17,UPI/142525993/MSEDCL MONTHLY POWER BILL@okicici,3569.23,Utilities,util_electricity,True
+2024-11-22,Google Play game topup - TxnID 860030984,1890.57,Entertainment,ent_gaming,True
+2024-12-15,AUTOPAY ACH Myntra clothes shopping REF#1720,4596.62,Shopping,shop_fashion,True
+2024-08-10,UPI/456393331/AIR INDIA FLIGHT TICKET@ybl,3464.34,Travel,travel_air,True
+2024-12-11,Flipkart fashion footwear,4356.35,Shopping,shop_flipkart,True
+2024-07-26,UPI/610553994/STEAM GAME PURCHASE@okicici,2404.31,Entertainment,ent_gaming,True
+2024-04-09,Gym membership renewal - TxnID 591141443,3408.03,Health,health_gym,True
+2024-06-19,PVR Cinemas movie show - TxnID 709558658,1146.83,Entertainment,ent_cinema,True
+2024-01-28,YouTube Premium subscription,680.66,Entertainment,ent_streaming,True
+2024-11-15,POS XXXX1134 BPCL PETROL REFILL 19/11,3204.3,Travel,travel_fuel,True
+2024-12-07,POS XXXX2571 YOUTUBE PREMIUM SUBSCRIPTION 24/01,727.61,Entertainment,ent_streaming,True
+2024-03-14,Tatkal train ticket booking - TxnID 656208198,3111.91,Travel,travel_rail,True
+2024-07-02,UPI/167883817/SWIGGY FOOD ORDER@okhdfcbank,1003.95,Food,food_swiggy,True
+2024-11-20,UPI/107068276/SPOTIFY PREMIUM MUSIC@ybl,828.36,Entertainment,ent_streaming,True
+2024-10-12,D-Mart household shopping,567.38,Shopping,shop_retail_mart,True
+2024-09-12,POS XXXX2397 SOCIETY MAINTENANCE UTILITY FEE 04/07,1861.81,Utilities,util_broadband,True
+2024-06-27,Dominos pizza order - TxnID 861708714,1024.15,Food,food_dominos,True
+2024-10-28,AUTOPAY ACH POS UBER INDIA CAB REF#9091,486.34,Travel,travel_uber,True
+2025-01-25,Zomato cafe dining,447.21,Food,food_zomato,True
+2024-02-24,Westside garments purchase,2456.73,Shopping,shop_fashion,True
+2024-02-01,Kindle ebook purchase,1703.97,Entertainment,ent_ott_books,True
+2024-12-12,INOX multiplex movie - TxnID 995231572,1306.87,Entertainment,ent_cinema,True
+2024-05-25,UPI/899795719/DR LAL PATHLABS DIAGNOSTIC TEST@oksbi,2012.48,Health,health_clinic,True
+2024-06-17,POS XXXX5736 APOLLO DIAGNOSTICS BLOOD TEST 25/04,886.55,Health,health_apollo,True
+2024-08-01,youtube premium subs,788.17,Entertainment,ent_streaming,True
+2024-03-01,AUTOPAY ACH Disney Hotstar annual plan REF#3213,317.47,Entertainment,ent_streaming,True
+2024-10-03,metro card rechrg,137.01,Travel,travel_metro,True
+2024-12-11,AUTOPAY ACH Local cafe breakfast REF#3206,236.49,Food,food_cafe,True
+2024-02-29,UPI/348677038/JIOFIBER BROADBAND PLAN@okicici,1264.17,Utilities,util_broadband,True
+2024-09-21,POS XXXX4065 DECATHLON SPORTS GEAR SHOPPING 24/09,3438.83,Shopping,shop_electronics,True
+2024-10-04,UPI/760145413/LIVE CONCERT EVENT TICKET@okhdfcbank,1243.57,Entertainment,ent_cinema,True
+2024-06-09,AUTOPAY NETFLIX STREAMING,290.15,Entertainment,ent_streaming,True
+2024-12-17,Biryani house food order,839.7,Food,food_mess_dining,True
+2024-06-09,Amazon India purchase,1057.28,Shopping,shop_amazon,True
+2024-12-01,Yoga studio monthly pass,3998.47,Health,health_gym,True
+2024-11-21,Flipkart gadget purchase - TxnID 379921356,4044.21,Shopping,shop_flipkart,True
+2024-08-08,AUTOPAY ACH Live concert event ticket REF#5532,653.94,Entertainment,ent_cinema,True
+2024-03-27,BSNL landline utility bill,900.05,Utilities,util_telecom,True
+2024-06-10,POS XXXX4300 TATA 1MG PHARMACY ORDER 24/05,605.75,Health,health_medplus,True
+2024-05-08,POS XXXX2250 VIJAY SALES ELECTRONICS 21/10,2106.77,Shopping,shop_electronics,True
+2024-09-29,UPI/793539758/PLAYSTATION STORE GAME@oksbi,284.86,Entertainment,ent_gaming,True
+2024-07-08,POS XXXX7510 ZOMATO PIZZA ORDER 24/11,976.79,Food,food_zomato,True
+2024-06-29,AUTOPAY ACH Xbox Game Pass subscription REF#4386,3341.38,Entertainment,ent_gaming,True
+2024-05-11,jio prepaid mobile plan,644.49,Utilities,util_telecom,True
+2024-06-27,Pantaloons apparel shopping,760.78,Shopping,shop_fashion,True
+2024-07-02,UPI/531291937/VIJAY SALES ELECTRONICS@oksbi,2457.67,Shopping,shop_electronics,True
+2024-06-24,Jio prepaid mobile plan,1473.56,Utilities,util_telecom,True
+2024-06-13,UPI/175029687/BROADBAND INTERNET BILL@okicici,1390.18,Utilities,util_broadband,True
+2024-07-08,Water bill municipal utility,1674.35,Utilities,util_water_gas,True
+2024-06-07,Gym membership renewal,1614.48,Health,health_gym,True
+2024-09-22,Shoppers Stop department store - TxnID 398631362,482.74,Shopping,shop_retail_mart,True
+2024-12-10,UPI/507024924/DOMINOS PIZZA ORDER@oksbi,628.06,Food,food_dominos,True
+2024-07-21,UPI/800347440/AUDIBLE AUDIOBOOK SUBSCRIPTION@oksbi,1696.8,Entertainment,ent_ott_books,True
+2024-01-30,Amazon Prime Video membership,1055.37,Entertainment,ent_ott_books,True
+2025-02-16,UPI/686534796/SHOPPERS STOP DEPARTMENT STORE@okicici,3558.97,Shopping,shop_retail_mart,True
+2024-08-23,UPI/166760080/LIVE CONCERT EVENT TICKET@ybl,1122.66,Entertainment,ent_cinema,True
+2025-01-23,Akasa Air travel ticket,3078.28,Travel,travel_air,True
+2024-12-10,Local chemist pharmacy bill,1349.71,Health,health_medplus,True
+2024-08-27,AUTOPAY ACH INOX multiplex movie REF#8768,575.24,Entertainment,ent_cinema,True
+2025-01-25,Uber airport taxi ride,414.77,Travel,travel_uber,True
+2024-08-20,POS XXXX3030 XBOX GAME PASS SUBSCRIPTION 03/07,2531.51,Entertainment,ent_gaming,True
+2025-02-01,Cinepolis weekend film ticket,281.98,Entertainment,ent_cinema,True
+2025-01-07,IRCTC train ticket,369.93,Travel,travel_rail,True
+2024-11-13,UPI/884164817/MAHANAGAR PIPED GAS BILL@okicici,1042.56,Utilities,util_water_gas,True
+2024-11-03,UPI-ZOMATO-RESTAURANT-BILL,1314.44,Food,food_zomato,True
+2024-11-20,UPI/APOLLO/PHARMACY BILL,2819.3,Health,health_apollo,True
+2024-01-23,UPI/OLA/AUTO RIDE,161.27,Travel,travel_ola,True
+2024-12-05,UPI/237157598/ACT FIBERNET MONTHLY BILL@okicici,2075.2,Utilities,util_broadband,True
+2024-12-30,POS XXXX6890 NETFLIX SUBSCRIPTION 13/06,229.05,Entertainment,ent_streaming,True
+2024-08-04,AUTOPAY ACH Ola mini cab commute REF#1887,279.6,Travel,travel_ola,True
+2024-10-11,Google Play game topup - TxnID 982042072,436.0,Entertainment,ent_gaming,True
+2024-09-28,Mahanagar piped gas bill,1356.08,Utilities,util_water_gas,True
+2024-03-10,UPI/536248925/UPI/APOLLO/PHARMACY BILL@okicici,2291.79,Health,health_apollo,True
+2024-06-05,IRCTC train ticket,3106.64,Travel,travel_rail,True
+2024-09-25,Flipkart gadget purchase,5494.59,Shopping,shop_flipkart,True
+2025-02-06,POS XXXX7592 YOGA STUDIO MONTHLY PASS 23/04,3252.81,Health,health_gym,True
+2024-11-18,UPI/144510304/AMAZON APPAREL ORDER@okhdfcbank,4955.54,Shopping,shop_amazon,True
+2025-02-14,UPI/592638201/APPLE ACCESSORIES RETAIL@oksbi,9319.99,Shopping,shop_electronics,True
+2025-01-09,IRCTC train ticket - TxnID 301368513,2336.11,Travel,travel_rail,True
+2024-08-08,UPI/817202563/AKASA AIR TRAVEL TICKET@ybl,8506.17,Travel,travel_air,True
+2024-12-16,South Indian breakfast dining,992.2,Food,food_mess_dining,True
+2024-07-04,POS XXXX3325 BWSSB WATER SUPPLY BILL 02/06,370.71,Utilities,util_water_gas,True
+2024-06-23,AUTOPAY ACH POS AMAZON SHOPPING ORDER REF#2813,2666.91,Shopping,shop_amazon,True
+2024-12-22,disney hotstar annual plan,269.36,Entertainment,ent_streaming,True
+2024-04-11,Apollo pharmacy medicines - TxnID 528000427,3049.94,Health,health_apollo,True
+2024-07-16,Amazon India purchase,849.25,Shopping,shop_amazon,True
+2025-01-20,UPI/941281434/YOGA STUDIO MONTHLY PASS@oksbi,3849.68,Health,health_gym,True
+2024-03-27,Xbox Game Pass subscription - TxnID 793261158,2370.91,Entertainment,ent_gaming,True
+2024-05-20,POS XXXX8579 APOLLO PHARMACY MEDICINES 16/12,2154.19,Health,health_apollo,True
+2024-02-16,POS XXXX3892 MAHANAGAR PIPED GAS BILL 15/06,929.35,Utilities,util_water_gas,True
+2024-05-25,POS XXXX7970 KINDLE EBOOK PURCHASE 03/01,1516.83,Entertainment,ent_ott_books,True
+2024-04-14,PVR Cinemas movie show,676.42,Entertainment,ent_cinema,True
+2024-04-12,UPI/275749461/APPLE ACCESSORIES RETAIL@oksbi,1539.53,Shopping,shop_electronics,True
+2025-01-30,Bakery snacks & tea,700.48,Food,food_cafe,True
+2024-10-31,City bus transit pass - TxnID 864626730,598.55,Travel,travel_metro,True
+2024-01-01,Electricity bill payment - TxnID 425438219,2169.15,Utilities,util_electricity,True
+2024-07-24,UPI/559711740/UBER AUTO COMMUTE@oksbi,191.46,Travel,travel_uber,True
+2024-07-13,Indane cooking gas booking,1536.53,Utilities,util_water_gas,True
+2024-02-15,POS XXXX9580 UPI-FLIPKART-RETAIL-ORDER 14/08,5598.55,Shopping,shop_flipkart,True
+2024-10-17,Live concert event ticket,495.87,Entertainment,ent_cinema,True
+2024-01-11,Big Bazaar monthly groceries,3295.02,Food,food_bigbazaar,True
+2024-08-16,POS XXXX8949 UPI/APOLLO/PHARMACY BILL 03/03,2227.66,Health,health_apollo,True
+2025-02-14,UPI/491258749/AUDIBLE AUDIOBOOK SUBSCRIPTION@okicici,1741.69,Entertainment,ent_ott_books,True
+2024-07-02,swimming club health pass,3997.31,Health,health_gym,True
+2024-12-29,UPI/577397060/SUPERMARKET DAIRY AND FRUITS@okicici,1014.49,Food,food_quickcommerce,True
+2024-09-19,Croma retail appliance store - TxnID 132788752,1586.16,Shopping,shop_electronics,True
+2024-05-07,POS XXXX2663 LENSKART EYEWEAR RETAIL 17/02,3186.57,Shopping,shop_retail_mart,True
+2024-12-06,UPI/965904494/MAHANAGAR PIPED GAS BILL@ybl,1203.41,Utilities,util_water_gas,True
+2024-07-01,Airtel postpaid phone bill - TxnID 121937070,829.0,Utilities,util_telecom,True
+2025-01-05,POS XXXX8251 BIRYANI HOUSE FOOD ORDER 06/03,619.65,Food,food_mess_dining,True
+2024-06-04,Amazon home appliances,2612.59,Shopping,shop_amazon,True
+2024-09-17,UPI/796621676/APPLE ACCESSORIES RETAIL@ybl,2691.02,Shopping,shop_electronics,True
+2025-01-07,bigbasket daily vegetables,732.57,Food,food_quickcommerce,True
+2024-08-27,UPI/107250142/EYE HOSPITAL CONSULTATION@okhdfcbank,1495.37,Health,health_clinic,True
+2024-04-19,MSEDCL monthly power bill,4369.76,Utilities,util_electricity,True
+2024-10-10,UPI/APOLLO/PHARMACY BILL - TxnID 552842965,555.61,Health,health_apollo,True
+2024-08-16,Eye hospital consultation,3567.06,Health,health_clinic,True
+2024-04-30,POS XXXX5285 ZOMATO PIZZA ORDER 16/07,736.72,Food,food_zomato,True
+2024-01-23,AUTOPAY ACH MedPlus medicines store REF#6923,905.1,Health,health_medplus,True
+2024-04-14,city bus transit pass,645.69,Travel,travel_metro,True
+2024-04-23,POS XXXX3986 UBER RIDE TRIP 21/09,953.86,Travel,travel_uber,True
+2024-12-16,POS XXXX5099 FLIPKART ORDER SHOPPING 09/12,2431.62,Shopping,shop_flipkart,True
+2024-03-16,UPI/878291175/BIG BAZAAR GROCERIES@okicici,3194.23,Food,food_bigbazaar,True
+2024-10-14,AUTOPAY ACH Dr Lal PathLabs diagnostic test REF#2791,1278.47,Health,health_clinic,True
+2025-02-20,Ola mini cab commute,926.7,Travel,travel_ola,True
+2024-09-28,UPI/775719050/ZOMATO PIZZA ORDER@okhdfcbank,1310.96,Food,food_zomato,True
+2024-10-25,Zudio clothing store,2894.25,Shopping,shop_fashion,True
+2024-09-08,POS XXXX2802 DOCTOR CONSULTATION CLINIC 10/03,3406.06,Health,health_clinic,True
+2025-01-12,POS XXXX6783 EYE HOSPITAL CONSULTATION 15/08,4618.0,Health,health_clinic,True
+2024-10-24,UPI/836301625/POS AMAZON SHOPPING ORDER@oksbi,1429.58,Shopping,shop_amazon,True
+2025-02-04,UPI/348621526/AMAZON ELECTRONICS ACCESSORY@okhdfcbank,3079.69,Shopping,shop_amazon,True
+2024-03-21,UPI/581096753/BPCL PETROL REFILL@ybl,3168.24,Travel,travel_fuel,True
+2024-09-11,Ola outstation cab,89.48,Travel,travel_ola,True
+2024-08-31,City bus transit pass,51.48,Travel,travel_metro,True
+2024-12-10,UPI/946122363/BSNL LANDLINE UTILITY BILL@okhdfcbank,694.99,Utilities,util_telecom,True
+2024-11-10,Airtel postpaid phone bill,639.88,Utilities,util_telecom,True
+2024-02-16,POS XXXX9292 NETMEDS PRESCRIPTION MEDICINE 26/07,2053.76,Health,health_medplus,True
+2024-10-03,Audible audiobook subscription,1635.15,Entertainment,ent_ott_books,True
+2024-09-03,gym membership renewal,1832.34,Health,health_gym,True
+2024-02-27,POS XXXX4279 NYKAA COSMETICS SHOPPING 02/12,3451.92,Shopping,shop_retail_mart,True
+2024-07-16,Eye hospital consultation - TxnID 126706843,3382.11,Health,health_clinic,True
+2024-09-01,Ola airport cab trip,624.21,Travel,travel_ola,True
+2024-11-27,POS XXXX3885 PVR CINEMAS MOVIE SHOW 23/07,1295.01,Entertainment,ent_cinema,True
+2025-01-13,INOX multiplex movie,668.97,Entertainment,ent_cinema,True
+2024-05-11,Amazon India purchase,1222.47,Shopping,shop_amazon,True
+2025-01-12,POS XXXX5989 VIJAY SALES ELECTRONICS 23/03,4048.75,Shopping,shop_electronics,True
+2025-01-26,Society maintenance utility fee,719.22,Utilities,util_broadband,True
+2024-05-28,Dental checkup clinic fee,909.03,Health,health_clinic,True
+2024-07-16,Zomato cafe dining,1260.96,Food,food_zomato,True
+2025-01-29,JioFiber broadband plan,1380.33,Utilities,util_broadband,True
+2024-12-25,AUTOPAY ACH Blinkit grocery delivery REF#3001,753.69,Food,food_quickcommerce,True
+2024-06-29,UPI/225808831/POS BIG BAZAAR FRESH VEGETABLES@okhdfcbank,1314.75,Food,food_bigbazaar,True
+2024-09-23,Lenskart eyewear retail - TxnID 577311497,3920.4,Shopping,shop_retail_mart,True
+2024-06-22,Gym membership renewal,1212.05,Health,health_gym,True
+2024-10-01,apollo pharmacy meds,433.45,Health,health_apollo,True
+2024-08-21,JioFiber broadband plan - TxnID 463168127,525.06,Utilities,util_broadband,True
+2024-06-11,AUTOPAY ACH UPI/SWIGGY/DINNER ORDER REF#1333,990.87,Food,food_swiggy,True
+2024-11-14,DMRC metro commute pass - TxnID 699944289,451.72,Travel,travel_metro,True
+2024-06-25,POS XXXX5728 ELECTRICITY BILL PAYMENT 18/10,998.73,Utilities,util_electricity,True
+2024-02-12,POS XXXX8878 APOLLO CLINIC DOCTOR VISIT 15/09,532.65,Health,health_apollo,True
+2024-04-28,Spotify premium music,306.9,Entertainment,ent_streaming,True
+2024-07-30,POS XXXX5588 IKEA HOME DECOR PURCHASE 02/02,3631.17,Shopping,shop_retail_mart,True
+2024-07-31,AUTOPAY ACH Google Play game topup REF#2767,3408.44,Entertainment,ent_gaming,True
+2024-10-07,Tata 1mg pharmacy order - TxnID 190632140,1419.11,Health,health_medplus,True
+2024-10-20,Nintendo eShop digital game,1902.15,Entertainment,ent_gaming,True
+2024-11-11,Hathway wifi internet bill,1809.45,Utilities,util_broadband,True
+2025-01-07,Physiotherapy health session,1970.67,Health,health_clinic,True
+2024-09-13,Electricity bill payment - TxnID 448262146,3729.47,Utilities,util_electricity,True
+2024-03-25,Decathlon sports gear shopping - TxnID 717442753,9471.13,Shopping,shop_electronics,True
+2024-11-10,Amazon India purchase - TxnID 923536567,2028.52,Shopping,shop_amazon,True
+2024-01-01,Broadband internet bill,1722.04,Utilities,util_broadband,True
+2024-05-22,UPI/912347297/INDANE COOKING GAS BOOKING@okhdfcbank,1537.44,Utilities,util_water_gas,True
+2025-01-11,Local cafe breakfast - TxnID 699447068,415.27,Food,food_cafe,True
+2024-01-31,cafe coffee day espresso,138.88,Food,food_cafe,True
+2024-06-03,UPI/340278096/DISNEY HOTSTAR ANNUAL PLAN@ybl,167.37,Entertainment,ent_streaming,True
+2024-07-07,UPI/412256247/POS AMAZON SHOPPING ORDER@okhdfcbank,1599.87,Shopping,shop_amazon,True
+2024-01-28,POS XXXX4596 JIOFIBER BROADBAND PLAN 09/11,535.41,Utilities,util_broadband,True
+2024-03-20,Amazon apparel order - TxnID 751924084,583.44,Shopping,shop_amazon,True
+2024-09-12,UPI/413281529/PVR CINEMAS MOVIE SHOW@okicici,1510.83,Entertainment,ent_cinema,True
+2024-04-20,AUTOPAY ACH Westside garments purchase REF#6126,3316.19,Shopping,shop_fashion,True
+2024-10-06,pos big bazaar fresh vegetables,404.52,Food,food_bigbazaar,True
+2024-03-25,Decathlon sports gear shopping,3334.09,Shopping,shop_electronics,True
+2024-01-28,POS XXXX2402 PANTALOONS APPAREL SHOPPING 14/12,3422.76,Shopping,shop_fashion,True
+2024-05-12,UPI/105288133/PANTALOONS APPAREL SHOPPING@okhdfcbank,1899.34,Shopping,shop_fashion,True
+2025-02-13,Swiggy food order - TxnID 503612435,906.97,Food,food_swiggy,True
+2024-05-27,yoga studio monthly pass,1567.21,Health,health_gym,True
+2024-07-06,UPI/323111520/PHARMEASY MEDICAL SUPPLIES@ybl,841.38,Health,health_medplus,True
+2024-01-01,Xbox Game Pass subscription,3157.16,Entertainment,ent_gaming,True
+2024-05-19,apollo clinic doctor visit,2043.04,Health,health_apollo,True
+2024-12-27,Akasa Air travel ticket,8291.15,Travel,travel_air,True
+2024-12-14,Flipkart fashion footwear,4585.67,Shopping,shop_flipkart,True
+2024-06-06,AUTOPAY ACH RedBus intercity bus ticket REF#8271,2000.41,Travel,travel_rail,True
+2024-09-14,dmrc metro commute pass,217.15,Travel,travel_metro,True
+2024-10-25,POS XXXX2347 NYKAA COSMETICS SHOPPING 26/08,1627.17,Shopping,shop_retail_mart,True
+2024-12-11,Amazon home appliances - TxnID 882440705,1175.21,Shopping,shop_amazon,True
+2024-06-21,POS XXXX3192 NETFLIX SUBSCRIPTION 24/11,700.78,Entertainment,ent_streaming,True
+2024-01-21,UPI/363267313/INDIAN RAILWAYS EXPRESS TICKET@ybl,1533.87,Travel,travel_rail,True
+2024-10-03,Grocery store food staples,3560.55,Food,food_bigbazaar,True
+2024-09-28,Zudio clothing store,2910.24,Shopping,shop_fashion,True
+2025-01-03,nykaa cosmetics shopping,1043.03,Shopping,shop_retail_mart,True
+2024-06-22,UPI/822381346/YOGA STUDIO MONTHLY PASS@okicici,4019.35,Health,health_gym,True
+2025-01-08,AUTOPAY ACH Westside garments purchase REF#7219,1508.7,Shopping,shop_fashion,True
+2024-01-12,Vijay Sales electronics,3718.27,Shopping,shop_electronics,True
+2024-07-11,Airport domestic flight fare,6856.84,Travel,travel_air,True
+2024-11-13,Vistara airline flight booking - TxnID 208539761,6397.61,Travel,travel_air,True
+2025-02-08,IndianOil petrol pump fuel,2467.28,Travel,travel_fuel,True
+2024-08-05,UPI/APOLLO/PHARMACY BILL,3010.92,Health,health_apollo,True
+2024-12-02,Water bill municipal utility,875.54,Utilities,util_water_gas,True
+2025-01-08,UPI/411918901/CULTFIT FITNESS MEMBERSHIP@okicici,4174.35,Health,health_gym,True
+2024-05-31,AUTOPAY ACH Yoga studio monthly pass REF#7169,1847.02,Health,health_gym,True
+2024-07-10,UPI/621943984/TATA 1MG PHARMACY ORDER@oksbi,1828.02,Health,health_medplus,True
+2024-09-01,Swiggy meal delivery - TxnID 878388101,778.25,Food,food_swiggy,True
+2024-03-27,UPI/884268176/DISNEY HOTSTAR ANNUAL PLAN@okhdfcbank,179.51,Entertainment,ent_streaming,True
+2024-01-14,Amazon Prime Video membership,1140.8,Entertainment,ent_ott_books,True
+2024-02-04,UPI/858396987/RESTAURANT DINNER DINING@ybl,503.75,Food,food_dominos,True
+2024-01-04,KFC food takeaway,677.55,Food,food_dominos,True
+2024-01-31,YouTube Premium subscription,407.8,Entertainment,ent_streaming,True
+2024-01-03,UPI/462698370/PANTALOONS APPAREL SHOPPING@okicici,3006.36,Shopping,shop_fashion,True
+2024-03-23,POS XXXX9681 JIO PREPAID MOBILE PLAN 20/09,900.54,Utilities,util_telecom,True
+2024-11-17,hpcl fuel station diesel,4043.47,Travel,travel_fuel,True
+2024-05-27,AUTOPAY ACH FASTag highway toll recharge REF#5352,585.03,Travel,travel_metro,True
+2024-10-29,POS XXXX7128 UPI-ZOMATO-RESTAURANT-BILL 08/05,759.25,Food,food_zomato,True
+2024-12-29,pvr cinemas movie show,1484.56,Entertainment,ent_cinema,True
+2024-11-23,AUTOPAY ACH Apollo Clinic doctor visit REF#2388,195.41,Health,health_apollo,True
+2024-01-02,POS XXXX7687 TATKAL TRAIN TICKET BOOKING 03/11,1776.29,Travel,travel_rail,True
+2024-11-25,Jio prepaid mobile plan - TxnID 877090379,698.45,Utilities,util_telecom,True
+2024-02-08,UPI/686702193/NINTENDO ESHOP DIGITAL GAME@okicici,984.27,Entertainment,ent_gaming,True
+2024-11-13,Spotify premium music,945.29,Entertainment,ent_streaming,True
+2025-02-18,RedBus intercity bus ticket - TxnID 889161168,1099.88,Travel,travel_rail,True
+2024-06-13,AUTOPAY ACH Gym membership renewal REF#8125,824.85,Health,health_gym,True
+2024-12-22,bsnl landline utility bill,281.45,Utilities,util_telecom,True
+2024-11-01,UPI/619579720/IRCTC TRAIN TICKET@ybl,2469.93,Travel,travel_rail,True
+2024-06-28,Myntra clothes shopping - TxnID 840218144,1214.3,Shopping,shop_fashion,True
+2024-11-09,UPI/OLA/AUTO RIDE - TxnID 112791726,861.97,Travel,travel_ola,True
+2025-01-12,UPI/493782720/SWIMMING CLUB HEALTH PASS@okicici,904.41,Health,health_gym,True
+2024-11-16,UPI/814271844/AUDIBLE AUDIOBOOK SUBSCRIPTION@oksbi,1222.06,Entertainment,ent_ott_books,True
+2024-11-06,AUTOPAY ACH D-Mart household shopping REF#5163,1893.54,Shopping,shop_retail_mart,True
+2024-05-22,big bazaar groc,504.84,Food,food_bigbazaar,True
+2025-02-15,Dr Lal PathLabs diagnostic test,4077.4,Health,health_clinic,True
+2024-02-02,Apollo medical prescription,288.7,Health,health_apollo,True
+2024-01-02,lpg gas cylinder refill,946.72,Utilities,util_water_gas,True
+2024-09-24,apollo pharmacy meds,2578.36,Health,health_apollo,True
+2024-01-15,AUTOPAY ACH Swiggy food order REF#3488,987.18,Food,food_swiggy,True
+2024-05-10,POS XXXX4426 DECATHLON SPORTS GEAR SHOPPING 07/09,7611.0,Shopping,shop_electronics,True
+2024-12-14,Local chemist pharmacy bill,1525.26,Health,health_medplus,True
+2024-03-30,RedBus intercity bus ticket,681.63,Travel,travel_rail,True
+2024-12-01,POS XXXX8306 APOLLO CLINIC DOCTOR VISIT 01/10,548.14,Health,health_apollo,True
+2024-03-13,Xbox Game Pass subscription,1153.57,Entertainment,ent_gaming,True
+2024-09-02,AUTOPAY ACH BigBasket daily vegetables REF#3310,2521.58,Food,food_quickcommerce,True
+2024-07-05,AUTOPAY ACH Mahanagar piped gas bill REF#7257,1017.81,Utilities,util_water_gas,True
+2024-09-22,UPI/490585613/NYKAA COSMETICS SHOPPING@oksbi,1694.2,Shopping,shop_retail_mart,True
+2025-02-21,apollo diagnostics blood test,559.12,Health,health_apollo,True
+2024-09-28,BSNL landline utility bill - TxnID 579243527,974.96,Utilities,util_telecom,True
+2024-08-16,UPI/615171834/LIVE CONCERT EVENT TICKET@oksbi,1017.66,Entertainment,ent_cinema,True
+2024-02-12,Apollo Clinic doctor visit - TxnID 357859617,2680.6,Health,health_apollo,True
+2024-03-01,AUTOPAY ACH Airtel mobile recharge REF#3334,408.0,Utilities,util_telecom,True
+2025-01-25,AUTOPAY ACH MSEDCL monthly power bill REF#1745,3419.27,Utilities,util_electricity,True
+2024-02-09,UPI/503681574/MEDPLUS MEDICINES STORE@oksbi,267.99,Health,health_medplus,True
+2024-03-02,POS XXXX5414 BIG BAZAAR MONTHLY GROCERIES 01/02,1152.31,Food,food_bigbazaar,True
+2024-02-29,Kindle ebook purchase,1269.11,Entertainment,ent_ott_books,True
+2024-11-04,Supermarket dairy and fruits,1401.0,Food,food_quickcommerce,True
+2024-07-29,autopay netflix streaming,547.65,Entertainment,ent_streaming,True
+2024-05-18,Flipkart order shopping,5702.25,Shopping,shop_flipkart,True
+2024-03-06,Flipkart fashion footwear,2969.97,Shopping,shop_flipkart,True
+2024-05-31,Gold Gym fitness subscription,1635.38,Health,health_gym,True
+2025-01-22,pos uber india cab,1096.89,Travel,travel_uber,True
+2024-02-24,Water bill municipal utility,1551.09,Utilities,util_water_gas,True
+2024-04-03,UPI/713146461/PHARMEASY MEDICAL SUPPLIES@oksbi,2251.77,Health,health_medplus,True
+2024-11-07,UPI/198671810/DR LAL PATHLABS DIAGNOSTIC TEST@okhdfcbank,2818.5,Health,health_clinic,True
+2024-04-08,Amazon Prime Video membership - TxnID 116344489,605.12,Entertainment,ent_ott_books,True
+2024-05-25,doctor consult clinic,557.2,Health,health_clinic,True
+2024-10-06,FASTag highway toll recharge - TxnID 185642175,287.0,Travel,travel_metro,True
+2024-07-23,POS XXXX4506 BOOKMYSHOW MOVIE TICKET 23/07,1575.36,Entertainment,ent_cinema,True
+2024-01-08,POS XXXX5284 POS SWIGGY INSTAMART GROCERIES 04/06,353.63,Food,food_swiggy,True
+2024-11-09,Water bill municipal utility - TxnID 460049468,1701.35,Utilities,util_water_gas,True
+2024-04-23,UPI/421578084/D-MART HOUSEHOLD SHOPPING@ybl,3153.52,Shopping,shop_retail_mart,True
+2024-03-17,supermarket dairy and fruits,2297.14,Food,food_quickcommerce,True
+2025-02-10,Amazon India purchase,1399.59,Shopping,shop_amazon,True
+2024-08-21,Apollo medical prescription,1514.54,Health,health_apollo,True
+2024-12-11,UPI/755809794/WATER BILL MUNICIPAL UTILITY@oksbi,796.93,Utilities,util_water_gas,True
+2024-10-04,Netmeds prescription medicine,1114.34,Health,health_medplus,True
+2024-03-04,DMRC metro commute pass,914.92,Travel,travel_metro,True
+2024-04-24,UPI/177975272/INDIAN RAILWAYS EXPRESS TICKET@ybl,3105.04,Travel,travel_rail,True
+2024-10-05,UPI/481132886/TANGEDCO ELECTRICITY BOARD BILL@oksbi,3224.38,Utilities,util_electricity,True
+2024-12-24,jiofiber broadband plan,1047.43,Utilities,util_broadband,True
+2024-06-23,Restaurant dinner dining,1020.08,Food,food_dominos,True
+2024-12-30,AUTOPAY ACH Google Play game topup REF#5921,2588.25,Entertainment,ent_gaming,True
+2024-09-28,Swiggy lunch order,418.64,Food,food_swiggy,True
+2024-07-23,UPI/273055578/INDIANOIL PETROL PUMP FUEL@okhdfcbank,2289.06,Travel,travel_fuel,True
+2024-05-05,POS XXXX2947 ACT FIBERNET MONTHLY BILL 20/10,611.08,Utilities,util_broadband,True
+2024-08-09,AUTOPAY ACH BigBasket daily vegetables REF#3767,1262.69,Food,food_quickcommerce,True
+2025-01-22,UPI/440981160/DMART READY GROCERY BASKET@oksbi,2381.71,Food,food_quickcommerce,True
+2024-06-08,DMart Ready grocery basket,526.08,Food,food_quickcommerce,True
+2025-02-25,pvr cinemas movie show,932.71,Entertainment,ent_cinema,True
+2024-08-16,UPI/553380703/UPI-FLIPKART-RETAIL-ORDER@ybl,1797.96,Shopping,shop_flipkart,True
+2025-02-06,UPI/479361481/IRCTC RAILWAY RESERVATION@okhdfcbank,1793.54,Travel,travel_rail,True
+2025-01-20,Airtel postpaid phone bill,537.23,Utilities,util_telecom,True
+2024-08-01,POS XXXX2010 FLIPKART ORDER SHOPPING 05/10,1988.53,Shopping,shop_flipkart,True
+2024-09-06,Water bill municipal utility,1412.71,Utilities,util_water_gas,True
+2024-01-16,UPI/856103444/INOX MULTIPLEX MOVIE@oksbi,797.39,Entertainment,ent_cinema,True
+2024-06-23,Reliance Digital electronics - TxnID 526536962,8251.42,Shopping,shop_electronics,True
+2024-01-15,POS XXXX1084 POS AMAZON SHOPPING ORDER 26/07,5970.38,Shopping,shop_amazon,True
+2024-11-24,POS XXXX6580 WESTSIDE GARMENTS PURCHASE 18/07,4824.37,Shopping,shop_fashion,True
+2024-04-08,AUTOPAY ACH Hathway wifi internet bill REF#2392,1218.32,Utilities,util_broadband,True
+2024-04-27,UPI/165905300/APOLLO MEDICAL PRESCRIPTION@ybl,213.05,Health,health_apollo,True
+2025-02-13,POS XXXX6045 INDANE COOKING GAS BOOKING 07/07,312.64,Utilities,util_water_gas,True
+2025-01-17,Flipkart order shopping,701.57,Shopping,shop_flipkart,True
+2024-01-09,Live concert event ticket,1220.75,Entertainment,ent_cinema,True
+2024-06-23,Shoppers Stop department store,4020.51,Shopping,shop_retail_mart,True
+2024-10-24,Electricity bill payment,1684.81,Utilities,util_electricity,True
+2024-06-01,Vi postpaid telecom bill,802.87,Utilities,util_telecom,True
+2024-08-07,UPI/996854732/PHARMEASY MEDICAL SUPPLIES@ybl,1936.39,Health,health_medplus,True
+2025-02-22,AUTOPAY ACH UPI/SWIGGY/DINNER ORDER REF#4444,794.85,Food,food_swiggy,True
+2024-05-06,UPI/411265474/DOCTOR CONSULTATION CLINIC@oksbi,2893.25,Health,health_clinic,True
+2024-07-18,AUTOPAY ACH Ola cab ride REF#3413,412.88,Travel,travel_ola,True
+2024-05-14,POS XXXX9637 BPCL PETROL REFILL 19/08,3545.07,Travel,travel_fuel,True
+2024-12-03,UPI/592299406/BESCOM POWER UTILITY BILL@ybl,1690.97,Utilities,util_electricity,True
+2024-11-14,UPI/OLA/AUTO RIDE,499.35,Travel,travel_ola,True
+2024-08-21,UPI/437750325/SUPERMARKET DAIRY AND FRUITS@okicici,891.38,Food,food_quickcommerce,True
+2024-06-23,POS XXXX7066 SWIGGY FOOD ORDER 17/01,865.04,Food,food_swiggy,True
+2024-10-22,Flipkart gadget purchase,4550.15,Shopping,shop_flipkart,True
+2025-01-02,Shoppers Stop department store,1279.93,Shopping,shop_retail_mart,True
+2024-07-28,Local chemist pharmacy bill,1764.46,Health,health_medplus,True
+2024-10-05,AUTOPAY ACH POS BIG BAZAAR FRESH VEGETABLES REF#5248,1527.76,Food,food_bigbazaar,True
+2024-11-30,pharmeasy medical supplies,1355.92,Health,health_medplus,True
+2025-01-26,AUTOPAY ACH DMRC metro commute pass REF#6368,882.07,Travel,travel_metro,True
+2024-09-07,Vi postpaid telecom bill - TxnID 553409750,1411.14,Utilities,util_telecom,True
+2024-11-19,AUTOPAY ACH Amazon electronics accessory REF#1860,313.36,Shopping,shop_amazon,True
+2024-08-04,UPI/674140835/SWIMMING CLUB HEALTH PASS@okicici,2684.41,Health,health_gym,True
+2024-07-14,youtube premium subs,813.7,Entertainment,ent_streaming,True
+2024-06-06,Apollo pharmacy medicines,463.49,Health,health_apollo,True
+2024-06-02,Flipkart order shopping,1415.26,Shopping,shop_flipkart,True
+2024-12-10,Gym membership renewal,1261.06,Health,health_gym,True
+2024-01-18,AUTOPAY ACH Audible audiobook subscription REF#1042,983.01,Entertainment,ent_ott_books,True
+2024-08-27,POS XXXX4851 APOLLO DIAGNOSTICS BLOOD TEST 24/09,3152.59,Health,health_apollo,True
+2024-09-23,Hathway wifi internet bill,2038.43,Utilities,util_broadband,True
+2024-10-27,UPI/812420357/DOCTOR CONSULTATION CLINIC@oksbi,3916.0,Health,health_clinic,True
+2024-05-18,AUTOPAY ACH South Indian breakfast dining REF#1413,150.98,Food,food_mess_dining,True
+2024-01-27,UPI/884114788/DISNEY HOTSTAR ANNUAL PLAN@oksbi,972.44,Entertainment,ent_streaming,True
+2024-02-06,UPI/198754230/EYE HOSPITAL CONSULTATION@ybl,4259.2,Health,health_clinic,True
+2024-09-29,POS XXXX8608 AMAZON APPAREL ORDER 24/02,2711.47,Shopping,shop_amazon,True
+2024-08-14,POS XXXX2570 CULTFIT FITNESS MEMBERSHIP 17/12,2545.61,Health,health_gym,True
+2025-02-14,POS XXXX8654 GOLD GYM FITNESS SUBSCRIPTION 12/09,3479.51,Health,health_gym,True
+2024-12-04,Nintendo eShop digital game,1975.0,Entertainment,ent_gaming,True
+2024-11-15,Indane cooking gas booking - TxnID 722965507,1424.89,Utilities,util_water_gas,True
+2024-06-12,Flipkart gadget purchase,4006.08,Shopping,shop_flipkart,True
+2024-12-15,UPI/APOLLO/PHARMACY BILL,1626.83,Health,health_apollo,True
+2024-11-16,MedPlus medicines store,2226.7,Health,health_medplus,True
+2025-01-09,POS UBER INDIA CAB,1073.07,Travel,travel_uber,True
+2024-01-06,POS XXXX3195 ACT FIBERNET MONTHLY BILL 07/12,1851.6,Utilities,util_broadband,True
+2025-02-16,Netflix subscription - TxnID 782278965,810.63,Entertainment,ent_streaming,True
+2024-08-21,UPI/335168380/CROMA RETAIL APPLIANCE STORE@ybl,2392.96,Shopping,shop_electronics,True
+2024-06-08,POS XXXX4018 ACT FIBERNET MONTHLY BILL 21/05,1636.51,Utilities,util_broadband,True
+2025-02-18,Amazon Prime Video membership,1242.32,Entertainment,ent_ott_books,True
+2024-01-27,FASTag highway toll recharge,958.1,Travel,travel_metro,True
+2024-08-15,UPI/847798331/SOCIETY MAINTENANCE UTILITY FEE@oksbi,580.0,Utilities,util_broadband,True
+2024-09-18,AUTOPAY ACH Starbucks coffee beverage REF#3586,417.55,Food,food_cafe,True
+2024-02-16,Myntra clothes shopping,1755.07,Shopping,shop_fashion,True
+2024-01-31,UPI/314443829/AJIO FASHION APPAREL@okicici,953.82,Shopping,shop_fashion,True
+2024-09-07,Pharmeasy medical supplies,1764.27,Health,health_medplus,True
+2024-04-08,UPI/844943413/BESCOM POWER UTILITY BILL@oksbi,894.27,Utilities,util_electricity,True
+2024-01-25,pizza hut dinner meal,655.11,Food,food_dominos,True
+2025-02-15,Metro card recharge,501.81,Travel,travel_metro,True
+2024-04-14,AUTOPAY ACH Office canteen lunch REF#3187,1387.68,Food,food_mess_dining,True
+2024-07-13,INOX multiplex movie - TxnID 718721238,1074.38,Entertainment,ent_cinema,True
+2024-07-12,Reliance Digital electronics,5665.64,Shopping,shop_electronics,True
+2024-03-05,AUTOPAY ACH POS UBER INDIA CAB REF#6052,971.76,Travel,travel_uber,True
+2024-06-17,AUTOPAY ACH Zomato cafe dining REF#6346,264.05,Food,food_zomato,True
+2024-05-11,PlayStation Store game,3243.15,Entertainment,ent_gaming,True
+2024-08-28,Jio prepaid mobile plan,605.43,Utilities,util_telecom,True
+2024-01-07,AUTOPAY ACH Yoga studio monthly pass REF#6877,2336.54,Health,health_gym,True
+2025-01-14,POS XXXX6274 NETMEDS PRESCRIPTION MEDICINE 02/06,2290.06,Health,health_medplus,True
+2024-05-22,POS AMAZON SHOPPING ORDER,2330.42,Shopping,shop_amazon,True
+2024-09-14,flipkart order shopping,2359.4,Shopping,shop_flipkart,True
+2025-01-06,UPI/799926934/BIG BAZAAR MONTHLY GROCERIES@oksbi,2692.73,Food,food_bigbazaar,True
+2024-03-04,UPI/637800919/UPI-FLIPKART-RETAIL-ORDER@okhdfcbank,2224.35,Shopping,shop_flipkart,True
+2024-05-07,Pharmeasy medical supplies,1526.07,Health,health_medplus,True
+2024-03-18,POS XXXX7428 ZOMATO PIZZA ORDER 20/06,505.69,Food,food_zomato,True
+2024-04-06,UPI/652853664/ZOMATO PIZZA ORDER@okhdfcbank,935.7,Food,food_zomato,True
+2024-02-24,AUTOPAY ACH Haldirams restaurant lunch REF#5838,1696.7,Food,food_mess_dining,True
+2024-07-13,Bowling arcade leisure outing - TxnID 408331696,1319.23,Entertainment,ent_ott_books,True
+2024-12-14,UPI/900127173/APOLLO CLINIC DOCTOR VISIT@okicici,910.56,Health,health_apollo,True
+2024-05-14,AUTOPAY ACH SonyLIV streaming subscription REF#2043,1258.32,Entertainment,ent_ott_books,True
+2024-05-27,POS XXXX2743 ZUDIO CLOTHING STORE 24/05,2704.42,Shopping,shop_fashion,True
+2024-05-16,Dr Lal PathLabs diagnostic test,2801.79,Health,health_clinic,True
+2025-01-02,Jio prepaid mobile plan,763.1,Utilities,util_telecom,True
+2024-05-25,UPI/351419330/BIG BAZAAR GROCERIES@okhdfcbank,1519.58,Food,food_bigbazaar,True
+2024-10-16,UPI/512005695/POS AMAZON SHOPPING ORDER@okicici,3423.18,Shopping,shop_amazon,True
+2024-05-19,AUTOPAY ACH South Indian breakfast dining REF#3497,428.8,Food,food_mess_dining,True
+2024-02-08,UPI/216511386/GYM MEMBERSHIP RENEWAL@okhdfcbank,2642.48,Health,health_gym,True
+2025-01-04,POS XXXX4151 MYNTRA CLOTHES SHOPPING 18/03,4361.57,Shopping,shop_fashion,True
+2024-03-07,D-Mart household shopping - TxnID 505425829,591.06,Shopping,shop_retail_mart,True
+2025-01-03,POS XXXX9835 PVR CINEMAS MOVIE SHOW 03/10,714.97,Entertainment,ent_cinema,True
+2024-12-26,UPI/205869821/MYNTRA CLOTHES SHOPPING@ybl,572.59,Shopping,shop_fashion,True
+2024-10-06,POS XXXX4958 UPI/APOLLO/PHARMACY BILL 09/08,1061.98,Health,health_apollo,True
+2024-01-14,UPI/993218137/SWIGGY MEAL DELIVERY@oksbi,794.73,Food,food_swiggy,True
+2024-05-14,Google Play game topup - TxnID 737282111,2179.95,Entertainment,ent_gaming,True
+2024-07-01,POS XXXX6665 UPI-FLIPKART-RETAIL-ORDER 10/08,2691.3,Shopping,shop_flipkart,True
+2024-10-26,POS XXXX4008 PHARMEASY MEDICAL SUPPLIES 20/02,203.37,Health,health_medplus,True
+2024-03-26,tatkal train ticket booking,3186.7,Travel,travel_rail,True
+2024-02-29,local chemist pharmacy bill,1467.95,Health,health_medplus,True
+2024-09-07,AUTOPAY ACH Netmeds prescription medicine REF#1663,1023.91,Health,health_medplus,True
+2025-01-08,IndiGo flight ticket,4492.76,Travel,travel_air,True
+2024-10-04,AUTOPAY ACH Third Wave coffee dining REF#4603,562.65,Food,food_cafe,True
+2024-05-08,TANGEDCO electricity board bill,2526.99,Utilities,util_electricity,True
+2024-07-31,Cinepolis weekend film ticket,1180.92,Entertainment,ent_cinema,True
+2024-10-15,Audible audiobook subscription - TxnID 504074660,499.34,Entertainment,ent_ott_books,True
+2024-04-16,POS XXXX3440 VISTARA AIRLINE FLIGHT BOOKING 17/01,8767.76,Travel,travel_air,True
+2025-01-12,POS XXXX6282 UBER RIDE TRIP 19/02,922.73,Travel,travel_uber,True
+2024-01-29,UPI/112755470/TANGEDCO ELECTRICITY BOARD BILL@oksbi,4215.17,Utilities,util_electricity,True
+2024-02-28,POS XXXX1055 AJIO FASHION APPAREL 09/08,1057.89,Shopping,shop_fashion,True
+2024-08-22,Amazon India purchase,2996.76,Shopping,shop_amazon,True
+2024-04-14,AUTOPAY ACH TANGEDCO electricity board bill REF#9361,4941.0,Utilities,util_electricity,True
+2024-01-23,AUTOPAY ACH PlayStation Store game REF#1450,2273.8,Entertainment,ent_gaming,True
+2024-09-29,UPI/556183257/IKEA HOME DECOR PURCHASE@okicici,2429.6,Shopping,shop_retail_mart,True
+2024-05-13,UPI/148861978/AJIO FASHION APPAREL@okicici,4432.38,Shopping,shop_fashion,True
+2024-01-04,UPI/196788970/BROADBAND INTERNET BILL@okhdfcbank,1885.19,Utilities,util_broadband,True
+2024-01-14,UPI/932852974/BWSSB WATER SUPPLY BILL@ybl,394.62,Utilities,util_water_gas,True
+2024-08-25,POS XXXX6436 YOGA STUDIO MONTHLY PASS 09/12,3429.82,Health,health_gym,True
+2024-02-21,Netflix subscription - TxnID 286132174,234.34,Entertainment,ent_streaming,True
+2024-11-23,AUTOPAY ACH Zomato lunch order REF#1977,1294.58,Food,food_zomato,True
+2024-06-06,Swiggy meal delivery - TxnID 876760553,234.06,Food,food_swiggy,True
+2024-10-10,BWSSB water supply bill - TxnID 950458721,1197.88,Utilities,util_water_gas,True
+2024-10-28,UPI/109575457/HATHWAY WIFI INTERNET BILL@oksbi,1911.01,Utilities,util_broadband,True
+2024-11-14,mahanagar piped gas bill,908.0,Utilities,util_water_gas,True
+2024-11-10,POS XXXX9846 JIO PREPAID MOBILE PLAN 02/08,289.84,Utilities,util_telecom,True
+2024-12-11,AUTOPAY ACH Swiggy meal delivery REF#1222,636.51,Food,food_swiggy,True
+2024-08-26,TANGEDCO electricity board bill,3163.94,Utilities,util_electricity,True
+2024-04-27,UPI/365158994/D-MART HOUSEHOLD SHOPPING@ybl,3385.42,Shopping,shop_retail_mart,True
+2025-02-14,UPI/199738692/ZOMATO PIZZA ORDER@oksbi,218.77,Food,food_zomato,True
+2024-03-18,UPI/214218977/PVR CINEMAS MOVIE SHOW@oksbi,1078.07,Entertainment,ent_cinema,True
+2024-04-17,POS UBER INDIA CAB,536.4,Travel,travel_uber,True
+2024-09-25,Amazon India purchase,6109.76,Shopping,shop_amazon,True
+2024-01-10,Spotify premium music,763.01,Entertainment,ent_streaming,True
+2024-08-24,Zudio clothing store,3110.88,Shopping,shop_fashion,True
+2025-02-07,POS XXXX3276 BROADBAND INTERNET BILL 27/05,1252.82,Utilities,util_broadband,True
+2025-02-03,POS XXXX5824 ZOMATO PIZZA ORDER 22/04,732.77,Food,food_zomato,True
+2025-01-09,Gym membership renewal,949.6,Health,health_gym,True
+2024-03-28,Akasa Air travel ticket,3764.07,Travel,travel_air,True
+2024-05-26,UPI/929711266/D-MART HOUSEHOLD SHOPPING@okicici,3286.78,Shopping,shop_retail_mart,True
+2024-11-01,AUTOPAY ACH Vi postpaid telecom bill REF#3294,624.37,Utilities,util_telecom,True
+2024-12-30,Ikea home decor purchase,1435.93,Shopping,shop_retail_mart,True
+2024-08-28,UPI/600059692/MSEDCL MONTHLY POWER BILL@ybl,837.64,Utilities,util_electricity,True
+2024-04-12,Kindle ebook purchase,1148.32,Entertainment,ent_ott_books,True
+2024-03-26,UPI/117465535/NETMEDS PRESCRIPTION MEDICINE@ybl,2312.63,Health,health_medplus,True
+2024-11-26,Tatkal train ticket booking,1844.12,Travel,travel_rail,True
+2024-03-26,BookMyShow movie ticket,1258.21,Entertainment,ent_cinema,True
+2024-01-28,UPI/631823941/NINTENDO ESHOP DIGITAL GAME@oksbi,2793.89,Entertainment,ent_gaming,True
+2024-01-06,Water bill municipal utility,1418.99,Utilities,util_water_gas,True
+2024-02-09,KFC food takeaway - TxnID 733399924,1045.35,Food,food_dominos,True
+2024-04-29,POS XXXX4193 BSNL LANDLINE UTILITY BILL 18/05,320.74,Utilities,util_telecom,True
+2024-08-05,POS XXXX2772 AIRPORT DOMESTIC FLIGHT FARE 24/10,6104.12,Travel,travel_air,True
+2025-01-06,bookmyshow movie ticket,1424.55,Entertainment,ent_cinema,True
+2024-11-01,Live concert event ticket,1047.15,Entertainment,ent_cinema,True
+2024-11-24,UPI/456321410/PHARMEASY MEDICAL SUPPLIES@ybl,1619.06,Health,health_medplus,True
+2024-12-10,AUTOPAY ACH Amazon home appliances REF#3653,1133.71,Shopping,shop_amazon,True
+2024-10-07,UPI/657039067/OLA CAB RIDE@oksbi,845.37,Travel,travel_ola,True
+2024-01-11,POS XXXX6773 ZOMATO CAFE DINING 08/10,875.64,Food,food_zomato,True
+2024-10-16,Hathway wifi internet bill,1747.67,Utilities,util_broadband,True
+2025-01-19,ACT Fibernet monthly bill,1821.06,Utilities,util_broadband,True
+2024-04-21,Dental checkup clinic fee - TxnID 500925463,736.26,Health,health_clinic,True
+2024-01-16,Water bill municipal utility,1085.57,Utilities,util_water_gas,True
+2024-12-15,Physiotherapy health session,810.62,Health,health_clinic,True
+2025-02-22,UPI/278412534/WATER BILL MUNICIPAL UTILITY@oksbi,1081.9,Utilities,util_water_gas,True
+2024-07-02,UPI/488833709/OLA OUTSTATION CAB@ybl,262.9,Travel,travel_ola,True
+2024-08-19,Vijay Sales electronics - TxnID 551919509,2604.66,Shopping,shop_electronics,True
+2024-01-15,BPCL petrol refill,1317.16,Travel,travel_fuel,True
+2024-02-15,UPI/344023045/OLA CAB RIDE@oksbi,503.14,Travel,travel_ola,True
+2024-05-18,AUTOPAY ACH Namma Metro smartcard topup REF#4146,719.08,Travel,travel_metro,True
+2024-07-14,BESCOM power utility bill,2423.64,Utilities,util_electricity,True
+2025-01-25,Apollo medical prescription - TxnID 729481338,440.73,Health,health_apollo,True
+2024-06-17,POS XXXX2667 YOUTUBE PREMIUM SUBSCRIPTION 16/07,765.9,Entertainment,ent_streaming,True
+2024-05-30,POS XXXX9634 FLIPKART GADGET PURCHASE 14/12,1499.04,Shopping,shop_flipkart,True
+2024-06-28,flipkart household item,3082.07,Shopping,shop_flipkart,True
+2024-09-07,Tata 1mg pharmacy order - TxnID 158749510,1026.81,Health,health_medplus,True
+2024-03-23,BWSSB water supply bill,1004.6,Utilities,util_water_gas,True
+2024-10-13,Pharmeasy medical supplies - TxnID 712322370,2356.9,Health,health_medplus,True
+2024-07-26,Croma retail appliance store,1267.49,Shopping,shop_electronics,True
+2024-05-14,UPI/201670529/YOUTUBE PREMIUM SUBSCRIPTION@ybl,215.39,Entertainment,ent_streaming,True
+2024-09-20,Electricity bill payment,1886.11,Utilities,util_electricity,True
+2024-03-18,UPI/303197674/SOUTH INDIAN BREAKFAST DINING@okhdfcbank,533.25,Food,food_mess_dining,True
+2024-04-15,Amazon home appliances,3704.13,Shopping,shop_amazon,True
+2025-02-25,AUTOPAY ACH Vistara airline flight booking REF#3622,2569.87,Travel,travel_air,True
+2024-01-30,POS XXXX4605 BWSSB WATER SUPPLY BILL 08/09,471.31,Utilities,util_water_gas,True
+2024-03-10,Audible audiobook subscription,1537.92,Entertainment,ent_ott_books,True
+2024-04-25,UPI/683565514/HPCL FUEL STATION DIESEL@ybl,2374.6,Travel,travel_fuel,True
+2025-02-12,UPI/294563897/IRCTC TRAIN TICKET@ybl,1712.66,Travel,travel_rail,True
+2024-03-18,UPI/387576948/BIRYANI HOUSE FOOD ORDER@ybl,1349.13,Food,food_mess_dining,True
+2024-05-11,BESCOM power utility bill,3049.45,Utilities,util_electricity,True
+2024-06-03,Vijay Sales electronics,7325.7,Shopping,shop_electronics,True
+2024-08-16,PVR Cinemas movie show - TxnID 845396080,1394.56,Entertainment,ent_cinema,True
+2024-08-20,Kindle ebook purchase - TxnID 918488780,708.76,Entertainment,ent_ott_books,True
+2024-06-25,POS XXXX8261 BLINKIT GROCERY DELIVERY 26/12,1899.07,Food,food_quickcommerce,True
+2024-08-31,UPI/973104206/BESCOM POWER UTILITY BILL@ybl,3854.05,Utilities,util_electricity,True
+2024-12-09,POS XXXX5900 SONYLIV STREAMING SUBSCRIPTION 20/06,733.91,Entertainment,ent_ott_books,True
+2024-02-20,airtel mobile rechrg,1023.62,Utilities,util_telecom,True
+2024-04-01,AUTOPAY ACH Westside garments purchase REF#3988,1020.92,Shopping,shop_fashion,True
+2024-01-17,Mahanagar piped gas bill,1791.65,Utilities,util_water_gas,True
+2024-12-19,UPI/244619345/SPOTIFY PREMIUM MUSIC@oksbi,833.05,Entertainment,ent_streaming,True
+2024-03-10,AUTOPAY ACH D-Mart household shopping REF#5985,1608.24,Shopping,shop_retail_mart,True
+2024-10-15,BESCOM power utility bill,4079.65,Utilities,util_electricity,True
+2024-09-11,POS XXXX1132 AMAZON HOME APPLIANCES 17/06,2062.8,Shopping,shop_amazon,True
+2024-12-17,POS XXXX8976 BIGBASKET DAILY VEGETABLES 04/08,817.23,Food,food_quickcommerce,True
+2024-07-16,BookMyShow movie ticket,1305.58,Entertainment,ent_cinema,True
+2025-02-11,Uber moto trip,820.3,Travel,travel_uber,True
+2024-05-01,UPI/405675732/APOLLO DIAGNOSTICS BLOOD TEST@okicici,1515.49,Health,health_apollo,True
+2024-08-23,ACT Fibernet monthly bill,854.97,Utilities,util_broadband,True
+2024-07-12,UPI/980238465/APOLLO PHARMACY MEDICINES@okicici,1343.92,Health,health_apollo,True
+2024-01-06,Electricity bill payment,4640.0,Utilities,util_electricity,True
+2024-01-19,Physiotherapy health session,3447.72,Health,health_clinic,True
+2024-09-22,Starbucks coffee beverage,547.74,Food,food_cafe,True
+2025-01-16,UPI/952667283/JIO PREPAID MOBILE PLAN@okicici,702.12,Utilities,util_telecom,True
+2024-02-11,UPI/502603822/PLAYSTATION STORE GAME@okicici,3328.79,Entertainment,ent_gaming,True
+2024-11-27,uber moto trip,453.65,Travel,travel_uber,True
+2024-09-21,POS XXXX7073 NAMMA METRO SMARTCARD TOPUP 24/09,743.66,Travel,travel_metro,True
+2024-08-24,Steam game purchase,3236.08,Entertainment,ent_gaming,True
+2024-01-16,UPI/634110644/PIZZA HUT DINNER MEAL@okhdfcbank,1153.24,Food,food_dominos,True
+2024-12-04,POS XXXX5060 APOLLO DIAGNOSTICS BLOOD TEST 19/10,2503.46,Health,health_apollo,True
+2024-04-14,UPI/558108805/MAHANAGAR PIPED GAS BILL@okicici,1211.98,Utilities,util_water_gas,True
+2024-06-17,POS XXXX7580 BSNL LANDLINE UTILITY BILL 27/03,431.76,Utilities,util_telecom,True
+2024-08-16,UPI/206636726/SUPERMARKET DAIRY AND FRUITS@okhdfcbank,1460.28,Food,food_quickcommerce,True
+2024-11-06,Apple accessories retail - TxnID 797882006,1715.4,Shopping,shop_electronics,True
+2024-08-21,office canteen lunch,599.17,Food,food_mess_dining,True
+2024-07-31,UPI/563391600/BWSSB WATER SUPPLY BILL@oksbi,1836.04,Utilities,util_water_gas,True
+2024-02-26,Flipkart household item,2303.48,Shopping,shop_flipkart,True
+2024-09-13,AUTOPAY ACH Google Play game topup REF#1437,738.98,Entertainment,ent_gaming,True
+2024-08-23,UPI/925852268/JIOFIBER BROADBAND PLAN@oksbi,961.45,Utilities,util_broadband,True
+2024-05-26,Dominos pizza order,1026.88,Food,food_dominos,True
+2024-07-11,Nykaa cosmetics shopping - TxnID 642325945,702.09,Shopping,shop_retail_mart,True
+2024-09-06,tangedco electr board bill,4957.01,Utilities,util_electricity,True
+2024-04-21,POS XXXX8909 DENTAL CHECKUP CLINIC FEE 05/05,3716.63,Health,health_clinic,True
+2024-11-01,UPI/483103666/DMRC METRO COMMUTE PASS@okhdfcbank,276.32,Travel,travel_metro,True
+2024-11-21,Big Bazaar monthly groceries,3455.96,Food,food_bigbazaar,True
+2025-02-21,Shell fuel pump petrol,4051.63,Travel,travel_fuel,True
+2024-08-23,Google Play game topup,1072.85,Entertainment,ent_gaming,True
+2024-06-08,POS XXXX9807 ZUDIO CLOTHING STORE 17/02,4080.89,Shopping,shop_fashion,True
+2024-08-17,Ola mini cab commute,566.69,Travel,travel_ola,True
+2024-12-17,Apollo pharmacy medicines,1633.86,Health,health_apollo,True
+2024-06-23,UPI/876488106/KINDLE EBOOK PURCHASE@ybl,732.28,Entertainment,ent_ott_books,True
+2024-12-18,Dental checkup clinic fee,4399.22,Health,health_clinic,True
+2024-09-06,lpg gas cylinder refill,1451.54,Utilities,util_water_gas,True
+2024-10-07,Flipkart order shopping,1262.69,Shopping,shop_flipkart,True
+2024-11-08,inox multiplex movie,725.54,Entertainment,ent_cinema,True
+2024-05-01,UPI/166148204/DENTAL CHECKUP CLINIC FEE@ybl,955.32,Health,health_clinic,True
+2024-06-09,AUTOPAY ACH Kindle ebook purchase REF#6587,1064.3,Entertainment,ent_ott_books,True
+2024-11-28,UPI/846342659/INOX MULTIPLEX MOVIE@okicici,1252.23,Entertainment,ent_cinema,True
+2024-10-22,AUTOPAY ACH Jio prepaid mobile plan REF#9254,1015.27,Utilities,util_telecom,True
+2024-02-12,UPI/419696050/POS BIG BAZAAR FRESH VEGETABLES@ybl,1596.48,Food,food_bigbazaar,True
+2024-11-20,Steam game purchase,2444.74,Entertainment,ent_gaming,True
+2024-01-16,Uber airport taxi ride - TxnID 858153605,442.89,Travel,travel_uber,True
+2024-04-29,PlayStation Store game,700.63,Entertainment,ent_gaming,True
+2024-09-22,AUTOPAY ACH Metro card recharge REF#8543,1069.97,Travel,travel_metro,True
+2024-11-12,Physiotherapy health session,2465.23,Health,health_clinic,True
+2024-11-06,nintendo eshop digital game,3281.53,Entertainment,ent_gaming,True
+2024-10-23,AUTOPAY ACH Shell fuel pump petrol REF#3775,2298.67,Travel,travel_fuel,True
+2024-07-31,POS XXXX8652 HATHWAY WIFI INTERNET BILL 11/04,1148.38,Utilities,util_broadband,True
+2024-03-16,broadband internet bill,601.77,Utilities,util_broadband,True
+2025-01-05,Apple accessories retail,1639.45,Shopping,shop_electronics,True
+2024-10-04,POS XXXX7452 FASTAG HIGHWAY TOLL RECHARGE 02/09,474.84,Travel,travel_metro,True
+2024-02-19,Swiggy lunch order - TxnID 957677644,658.62,Food,food_swiggy,True
+2024-09-16,POS XXXX8446 BROADBAND INTERNET BILL 12/12,2043.23,Utilities,util_broadband,True
+2025-02-15,UPI/757066795/SWIMMING CLUB HEALTH PASS@okicici,1447.19,Health,health_gym,True
+2025-01-20,AUTOPAY ACH SonyLIV streaming subscription REF#7049,1531.22,Entertainment,ent_ott_books,True
+2024-02-19,Tata 1mg pharmacy order,856.57,Health,health_medplus,True
+2024-11-30,INOX multiplex movie,841.53,Entertainment,ent_cinema,True
+2024-06-15,Spotify premium music - TxnID 565295201,685.21,Entertainment,ent_streaming,True
+2024-12-31,CultFit fitness membership,1577.71,Health,health_gym,True
+2024-05-15,Water bill municipal utility - TxnID 250669316,1154.95,Utilities,util_water_gas,True
+2025-01-25,UPI/659109859/FLIPKART HOUSEHOLD ITEM@okicici,5100.3,Shopping,shop_flipkart,True
+2025-02-07,POS XXXX2409 TANGEDCO ELECTRICITY BOARD BILL 05/01,1546.59,Utilities,util_electricity,True
+2025-01-16,Ola airport cab trip - TxnID 531157927,244.34,Travel,travel_ola,True
+2024-03-01,Rapido bike taxi ride,2858.02,Travel,travel_fuel,True
+2024-11-25,AUTOPAY ACH Airtel postpaid phone bill REF#4602,908.14,Utilities,util_telecom,True
+2024-02-10,POS UBER INDIA CAB,707.0,Travel,travel_uber,True
+2024-01-22,Society maintenance utility fee,1962.84,Utilities,util_broadband,True
+2024-07-02,UPI/885107188/UPI-ZOMATO-RESTAURANT-BILL@ybl,957.53,Food,food_zomato,True
+2024-01-19,MSEDCL monthly power bill,1537.02,Utilities,util_electricity,True
+2024-10-05,Flipkart order shopping - TxnID 315829489,4109.77,Shopping,shop_flipkart,True
+2024-05-29,Akasa Air travel ticket,9093.46,Travel,travel_air,True
+2024-12-07,AUTOPAY ACH TANGEDCO electricity board bill REF#8007,2416.09,Utilities,util_electricity,True
+2024-01-14,rapido bike taxi ride,2979.51,Travel,travel_fuel,True
+2024-07-24,POS XXXX7761 DENTAL CHECKUP CLINIC FEE 03/10,1690.59,Health,health_clinic,True
+2024-02-25,hathway wifi internet bill,1461.28,Utilities,util_broadband,True
+2024-08-01,POS XXXX7460 INDIAN RAILWAYS EXPRESS TICKET 17/10,2892.99,Travel,travel_rail,True
+2024-10-29,BWSSB water supply bill - TxnID 842779340,1389.63,Utilities,util_water_gas,True
+2024-06-18,Third Wave coffee dining,196.88,Food,food_cafe,True
+2024-04-24,UPI/968809409/APOLLO DIAGNOSTICS BLOOD TEST@okicici,545.92,Health,health_apollo,True
+2024-01-09,Ola cab ride,103.73,Travel,travel_ola,True
+2025-01-01,Indian Railways express ticket,1385.65,Travel,travel_rail,True
+2024-11-08,UPI/694710058/MEDPLUS MEDICINES STORE@oksbi,2095.48,Health,health_medplus,True
+2024-04-17,IndiGo flight ticket,3628.24,Travel,travel_air,True
+2024-05-25,Namma Metro smartcard topup,880.06,Travel,travel_metro,True
+2024-12-30,UPI/745579645/PANTALOONS APPAREL SHOPPING@ybl,679.53,Shopping,shop_fashion,True
+2024-01-15,POS XXXX3914 DR LAL PATHLABS DIAGNOSTIC TEST 27/02,499.56,Health,health_clinic,True
+2024-07-19,Apollo medical prescription,198.54,Health,health_apollo,True
+2024-06-06,FASTag highway toll recharge,710.53,Travel,travel_metro,True
+2024-06-13,Akasa Air travel ticket,5138.3,Travel,travel_air,True
+2025-02-09,POS XXXX6618 METRO CARD RECHARGE 05/07,612.3,Travel,travel_metro,True
+2024-07-09,UPI/OLA/AUTO RIDE,274.94,Travel,travel_ola,True
+2024-06-05,Vi postpaid telecom bill,648.26,Utilities,util_telecom,True
+2024-04-12,Ola outstation cab - TxnID 351979917,152.94,Travel,travel_ola,True
+2024-10-25,Akasa Air travel ticket,6244.72,Travel,travel_air,True
+2024-03-14,POS XXXX2737 REDBUS INTERCITY BUS TICKET 04/02,1536.87,Travel,travel_rail,True
+2025-02-17,AUTOPAY ACH Jio prepaid mobile plan REF#5075,461.59,Utilities,util_telecom,True
+2024-10-27,POS XXXX4154 DMRC METRO COMMUTE PASS 12/01,299.6,Travel,travel_metro,True
+2024-10-29,BESCOM power utility bill - TxnID 685571564,1890.67,Utilities,util_electricity,True
+2024-12-11,UPI/402770019/LPG GAS CYLINDER REFILL@okicici,1008.62,Utilities,util_water_gas,True
+2024-11-26,Broadband internet bill - TxnID 222193613,893.22,Utilities,util_broadband,True
+2024-07-10,Dr Lal PathLabs diagnostic test,2680.83,Health,health_clinic,True
+2024-12-29,Pharmeasy medical supplies,1266.67,Health,health_medplus,True
+2025-02-04,Westside garments purchase - TxnID 765881538,3423.34,Shopping,shop_fashion,True
+2024-01-05,BWSSB water supply bill,927.81,Utilities,util_water_gas,True
+2024-08-07,AUTOPAY ACH McDonalds burger meal REF#9304,381.12,Food,food_dominos,True
+2024-08-06,AUTOPAY ACH Local chemist pharmacy bill REF#5602,1259.05,Health,health_medplus,True
+2024-04-09,UPI/792404249/KFC FOOD TAKEAWAY@okhdfcbank,644.71,Food,food_dominos,True
+2024-09-14,UPI/566967661/SHOPPERS STOP DEPARTMENT STORE@oksbi,3265.07,Shopping,shop_retail_mart,True
+2024-11-03,Ola mini cab commute,937.28,Travel,travel_ola,True
+2024-01-10,Decathlon sports gear shopping,7079.5,Shopping,shop_electronics,True
+2024-09-01,Swiggy food order,1035.07,Food,food_swiggy,True
+2024-06-05,Ikea home decor purchase,4051.08,Shopping,shop_retail_mart,True
+2025-01-29,big bazaar groc,3733.61,Food,food_bigbazaar,True
+2024-06-30,POS XXXX8542 LENSKART EYEWEAR RETAIL 14/07,991.34,Shopping,shop_retail_mart,True
+2025-01-02,UPI/723332121/UPI/APOLLO/PHARMACY BILL@oksbi,1310.03,Health,health_apollo,True
+2024-06-01,Indane cooking gas booking,480.61,Utilities,util_water_gas,True
+2024-03-31,Airport domestic flight fare,7903.52,Travel,travel_air,True
+2024-01-15,POS XXXX6580 BIG BAZAAR MONTHLY GROCERIES 18/08,406.86,Food,food_bigbazaar,True
+2024-03-24,AUTOPAY ACH Audible audiobook subscription REF#6871,1078.18,Entertainment,ent_ott_books,True
+2024-05-20,UPI/768312154/AMAZON ELECTRONICS ACCESSORY@okicici,5097.52,Shopping,shop_amazon,True
+2024-12-05,UPI/697549307/DOMINOS PIZZA ORDER@ybl,1254.31,Food,food_dominos,True
+2024-02-03,Metro card recharge,891.98,Travel,travel_metro,True
+2024-10-31,Gym membership renewal - TxnID 117981931,3437.68,Health,health_gym,True
+2024-05-16,POS XXXX4463 EYE HOSPITAL CONSULTATION 22/02,2645.0,Health,health_clinic,True
+2024-08-05,POS XXXX5966 BWSSB WATER SUPPLY BILL 24/03,525.4,Utilities,util_water_gas,True
+2024-05-02,IndiGo flight ticket - TxnID 587304963,8454.99,Travel,travel_air,True
+2024-03-07,POS XXXX9940 PHYSIOTHERAPY HEALTH SESSION 17/06,4428.13,Health,health_clinic,True
+2024-09-15,Vi postpaid telecom bill - TxnID 287937040,342.29,Utilities,util_telecom,True
+2024-12-13,decathlon sports gear shopping,5948.9,Shopping,shop_electronics,True
+2024-07-07,xbox game pass subs,3025.45,Entertainment,ent_gaming,True
+2024-03-03,UPI/763412501/ZOMATO LUNCH ORDER@ybl,603.99,Food,food_zomato,True
+2024-07-20,POS XXXX3969 YOGA STUDIO MONTHLY PASS 13/06,823.4,Health,health_gym,True
+2025-02-20,Gym membership renewal,3485.12,Health,health_gym,True
+2024-05-19,Biryani house food order - TxnID 246993953,775.01,Food,food_mess_dining,True
+2024-12-04,Swimming club health pass,2632.61,Health,health_gym,True
+2024-06-25,POS XXXX3892 BESCOM POWER UTILITY BILL 28/05,1626.78,Utilities,util_electricity,True
+2025-02-17,Rapido bike taxi ride - TxnID 881649542,1292.73,Travel,travel_fuel,True
+2024-11-08,POS XXXX6375 RELIANCE DIGITAL ELECTRONICS 02/08,2875.09,Shopping,shop_electronics,True
+2024-03-15,UPI/545942206/CULTFIT FITNESS MEMBERSHIP@ybl,3308.39,Health,health_gym,True
+2024-07-20,BWSSB water supply bill,949.94,Utilities,util_water_gas,True
+2025-01-24,POS XXXX3787 APOLLO MEDICAL PRESCRIPTION 26/10,2978.98,Health,health_apollo,True
+2025-01-25,UPI/806162336/POS AMAZON SHOPPING ORDER@ybl,5499.59,Shopping,shop_amazon,True
+2024-05-18,UPI/567233727/WATER BILL MUNICIPAL UTILITY@okicici,624.33,Utilities,util_water_gas,True
+2024-02-12,Netmeds prescription medicine,453.1,Health,health_medplus,True
+2024-05-10,AUTOPAY ACH Doctor consultation clinic REF#6089,975.0,Health,health_clinic,True
+2024-01-31,Google Play game topup - TxnID 544727481,430.6,Entertainment,ent_gaming,True
+2024-10-16,AUTOPAY ACH Apollo pharmacy medicines REF#6529,705.39,Health,health_apollo,True
+2024-03-10,POS XXXX4670 AIRTEL MOBILE RECHARGE 21/06,1072.39,Utilities,util_telecom,True
+2024-12-16,UPI-ZOMATO-RESTAURANT-BILL,519.77,Food,food_zomato,True
+2024-06-28,POS XXXX9104 OFFICE CANTEEN LUNCH 16/02,695.57,Food,food_mess_dining,True
+2024-08-13,UPI-FLIPKART-RETAIL-ORDER,5234.96,Shopping,shop_flipkart,True
+2024-12-28,POS XXXX3245 UPI-FLIPKART-RETAIL-ORDER 07/06,1848.63,Shopping,shop_flipkart,True
+2024-07-15,POS XXXX2166 SHOPPERS STOP DEPARTMENT STORE 27/07,390.72,Shopping,shop_retail_mart,True
+2024-10-02,UPI/999536658/DR LAL PATHLABS DIAGNOSTIC TEST@okhdfcbank,2904.23,Health,health_clinic,True
+2024-05-09,POS XXXX1825 NETFLIX SUBSCRIPTION 10/09,712.47,Entertainment,ent_streaming,True
+2024-01-11,POS XXXX5765 GOOGLE PLAY GAME TOPUP 28/09,2373.68,Entertainment,ent_gaming,True
+2024-04-06,flipkart fashion footwear,1983.73,Shopping,shop_flipkart,True
+2024-06-26,POS XXXX2096 YOUTUBE PREMIUM SUBSCRIPTION 09/07,642.95,Entertainment,ent_streaming,True
+2024-07-29,UPI/456453049/MYNTRA CLOTHES SHOPPING@oksbi,1910.24,Shopping,shop_fashion,True
+2024-10-05,Xbox Game Pass subscription,2637.86,Entertainment,ent_gaming,True
+2024-12-04,UPI/166638418/AIRTEL MOBILE RECHARGE@okhdfcbank,1009.72,Utilities,util_telecom,True
+2024-06-05,Zomato lunch order,446.43,Food,food_zomato,True
+2024-04-01,UPI/432399196/DISNEY HOTSTAR ANNUAL PLAN@ybl,782.42,Entertainment,ent_streaming,True
+2024-05-14,Biryani house food order - TxnID 933921971,1101.39,Food,food_mess_dining,True
+2024-11-30,POS XXXX9134 SWIGGY MEAL DELIVERY 08/10,1124.91,Food,food_swiggy,True
+2024-04-19,UPI/911692249/BIGBASKET DAILY VEGETABLES@ybl,591.26,Food,food_quickcommerce,True
+2024-07-09,UPI/637552782/INDANE COOKING GAS BOOKING@oksbi,759.14,Utilities,util_water_gas,True
+2024-02-13,Myntra clothes shopping,1264.3,Shopping,shop_fashion,True
+2025-01-03,UPI/988880617/FLIPKART ORDER SHOPPING@oksbi,2350.95,Shopping,shop_flipkart,True
+2025-02-05,UPI/773352832/POS UBER INDIA CAB@okhdfcbank,120.92,Travel,travel_uber,True
+2024-08-26,POS XXXX8795 DENTAL CHECKUP CLINIC FEE 14/12,1251.92,Health,health_clinic,True
+2025-02-20,Zudio clothing store - TxnID 769464452,1041.52,Shopping,shop_fashion,True
+2024-10-29,BPCL petrol refill,1945.88,Travel,travel_fuel,True
+2024-01-06,POS XXXX5733 STARBUCKS COFFEE BEVERAGE 28/05,428.11,Food,food_cafe,True
+2024-09-21,POS XXXX8745 AUTOPAY NETFLIX STREAMING 26/02,229.83,Entertainment,ent_streaming,True
+2024-01-25,Google Play game topup,1204.18,Entertainment,ent_gaming,True
+2024-05-26,UPI/864098316/AMAZON APPAREL ORDER@oksbi,4615.92,Shopping,shop_amazon,True
+2024-09-18,nykaa cosmetics shopping,1263.77,Shopping,shop_retail_mart,True
+2024-09-20,UPI/676298913/BAKERY SNACKS & TEA@okicici,549.84,Food,food_cafe,True
+2024-11-08,Big Bazaar monthly groceries,3315.49,Food,food_bigbazaar,True
+2024-01-31,UPI/127049120/BOWLING ARCADE LEISURE OUTING@oksbi,1172.61,Entertainment,ent_ott_books,True
+2025-02-27,doctor consult clinic,2232.73,Health,health_clinic,True
+2024-06-28,POS XXXX6180 YOUTUBE PREMIUM SUBSCRIPTION 05/02,574.65,Entertainment,ent_streaming,True
+2024-12-29,AUTOPAY ACH Dental checkup clinic fee REF#2123,3890.9,Health,health_clinic,True
+2024-09-29,AUTOPAY ACH Flipkart gadget purchase REF#6468,623.43,Shopping,shop_flipkart,True
+2025-01-22,POS XXXX1642 GOLD GYM FITNESS SUBSCRIPTION 15/06,4069.14,Health,health_gym,True
+2024-03-12,UPI/252650632/GROCERY STORE FOOD STAPLES@oksbi,1080.61,Food,food_bigbazaar,True
+2024-05-18,Dental checkup clinic fee,1456.67,Health,health_clinic,True
+2024-06-15,Amazon Prime Video membership,1402.6,Entertainment,ent_ott_books,True
+2024-05-27,POS XXXX9952 FLIPKART FASHION FOOTWEAR 08/12,2197.0,Shopping,shop_flipkart,True
+2025-01-10,UPI/587947623/REDBUS INTERCITY BUS TICKET@ybl,590.07,Travel,travel_rail,True
+2024-09-05,UPI/340495446/TATKAL TRAIN TICKET BOOKING@oksbi,2925.18,Travel,travel_rail,True
+2024-08-30,Zomato food delivery,353.31,Food,food_zomato,True
+2025-02-15,POS XXXX1887 TANGEDCO ELECTRICITY BOARD BILL 20/02,1482.25,Utilities,util_electricity,True
+2024-10-27,Physiotherapy health session - TxnID 755971004,3402.11,Health,health_clinic,True
+2024-05-01,pvr cinemas movie show,350.11,Entertainment,ent_cinema,True
+2024-09-29,UPI/331574188/AMAZON APPAREL ORDER@okicici,1313.28,Shopping,shop_amazon,True
+2024-11-15,AUTOPAY ACH BookMyShow movie ticket REF#3938,1407.67,Entertainment,ent_cinema,True
+2024-08-06,UPI/340906771/CINEPOLIS WEEKEND FILM TICKET@oksbi,237.21,Entertainment,ent_cinema,True
+2024-07-24,society maintenance utility fee,767.53,Utilities,util_broadband,True
+2024-08-27,Local chemist pharmacy bill,1091.04,Health,health_medplus,True
+2024-11-11,Third Wave coffee dining - TxnID 150134470,316.15,Food,food_cafe,True
+2024-09-16,UPI/972703238/GYM MEMBERSHIP RENEWAL@oksbi,1896.14,Health,health_gym,True
+2024-02-08,POS XXXX5024 ELECTRICITY BILL PAYMENT 20/05,3317.2,Utilities,util_electricity,True
+2024-04-23,AUTOPAY ACH Shoppers Stop department store REF#1245,2113.0,Shopping,shop_retail_mart,True
+2024-03-07,South Indian breakfast dining,536.55,Food,food_mess_dining,True
+2024-05-28,UPI/156479893/IRCTC TRAIN TICKET@okhdfcbank,1256.04,Travel,travel_rail,True
+2024-10-23,Flipkart household item,2167.6,Shopping,shop_flipkart,True
+2024-01-14,POS AMAZON SHOPPING ORDER - TxnID 394956707,4278.78,Shopping,shop_amazon,True
+2024-11-29,Uber ride trip - TxnID 182323211,1024.7,Travel,travel_uber,True
+2024-06-28,UPI/744578987/AIRTEL POSTPAID PHONE BILL@oksbi,1170.79,Utilities,util_telecom,True
+2024-05-16,Lenskart eyewear retail,2355.39,Shopping,shop_retail_mart,True
+2024-08-17,POS XXXX9784 PVR CINEMAS MOVIE SHOW 15/05,252.05,Entertainment,ent_cinema,True
+2025-01-13,AUTOPAY ACH PlayStation Store game REF#9723,3145.08,Entertainment,ent_gaming,True
+2024-07-09,UPI/496894264/EYE HOSPITAL CONSULTATION@okhdfcbank,4035.47,Health,health_clinic,True
+2024-06-16,POS XXXX9198 BLINKIT GROCERY DELIVERY 26/03,436.38,Food,food_quickcommerce,True
+2025-02-21,HPCL fuel station diesel - TxnID 423350510,409.4,Travel,travel_fuel,True
+2024-12-19,UPI/290130525/VISTARA AIRLINE FLIGHT BOOKING@okicici,7814.52,Travel,travel_air,True
+2024-08-26,Mahanagar piped gas bill,1089.82,Utilities,util_water_gas,True
+2024-01-22,Namma Metro smartcard topup - TxnID 917237404,1000.67,Travel,travel_metro,True
+2024-02-09,Kindle ebook purchase,644.2,Entertainment,ent_ott_books,True
+2024-11-20,Uber moto trip,748.37,Travel,travel_uber,True
+2024-07-19,Pharmeasy medical supplies,1772.14,Health,health_medplus,True
+2024-11-26,DMart Ready grocery basket,2390.38,Food,food_quickcommerce,True
+2024-02-04,POS XXXX7873 POS UBER INDIA CAB 10/09,654.07,Travel,travel_uber,True
+2024-07-25,UPI/864691481/APOLLO CLINIC DOCTOR VISIT@oksbi,2584.24,Health,health_apollo,True
+2024-07-07,UPI/867144085/BOOKMYSHOW MOVIE TICKET@oksbi,1595.41,Entertainment,ent_cinema,True
+2024-04-01,UPI/815421353/BOOKMYSHOW MOVIE TICKET@oksbi,783.77,Entertainment,ent_cinema,True
+2025-01-20,UPI-ZOMATO-RESTAURANT-BILL - TxnID 360486736,509.14,Food,food_zomato,True
+2024-05-08,Apollo pharmacy medicines,3187.73,Health,health_apollo,True
+2024-06-24,POS XXXX6528 CAFE COFFEE DAY ESPRESSO 09/05,161.72,Food,food_cafe,True
+2024-06-16,UPI/920895087/UBER AUTO COMMUTE@oksbi,643.42,Travel,travel_uber,True
+2025-01-01,Nintendo eShop digital game - TxnID 954775860,3063.11,Entertainment,ent_gaming,True
+2024-03-26,AUTOPAY ACH Apollo pharmacy medicines REF#2324,1718.31,Health,health_apollo,True
+2024-11-09,AUTOPAY ACH AUTOPAY NETFLIX STREAMING REF#9721,530.96,Entertainment,ent_streaming,True
+2024-01-15,UPI/481902785/GOLD GYM FITNESS SUBSCRIPTION@oksbi,4330.79,Health,health_gym,True
+2024-01-16,UPI/138998577/TANGEDCO ELECTRICITY BOARD BILL@okicici,1037.58,Utilities,util_electricity,True
+2024-04-27,UPI/931427990/IKEA HOME DECOR PURCHASE@okhdfcbank,785.33,Shopping,shop_retail_mart,True
+2024-10-18,TANGEDCO electricity board bill - TxnID 833292958,2559.09,Utilities,util_electricity,True
+2024-11-06,eye hospital consult,3758.85,Health,health_clinic,True
+2024-09-04,Uber ride trip,359.64,Travel,travel_uber,True
+2024-12-20,UPI/734313107/LPG GAS CYLINDER REFILL@okicici,1503.76,Utilities,util_water_gas,True
+2025-02-24,Third Wave coffee dining,627.82,Food,food_cafe,True
+2024-10-14,Electricity bill payment,3860.97,Utilities,util_electricity,True
+2024-06-14,UPI/923624562/GOLD GYM FITNESS SUBSCRIPTION@okhdfcbank,3683.62,Health,health_gym,True
+2024-03-11,Zudio clothing store,2406.16,Shopping,shop_fashion,True
+2024-10-16,Live concert event ticket,1490.52,Entertainment,ent_cinema,True
+2024-12-17,Amazon India purchase - TxnID 720442407,3770.35,Shopping,shop_amazon,True
+2024-05-15,Physiotherapy health session,1055.46,Health,health_clinic,True
+2024-03-03,Shell fuel pump petrol - TxnID 286167125,1024.34,Travel,travel_fuel,True
+2024-10-23,Jio prepaid mobile plan - TxnID 884175876,1218.06,Utilities,util_telecom,True
+2024-06-14,POS SWIGGY INSTAMART GROCERIES,749.31,Food,food_swiggy,True
+2024-02-26,AUTOPAY ACH Westside garments purchase REF#8152,2312.46,Shopping,shop_fashion,True
+2024-04-09,UPI/244548470/HALDIRAMS RESTAURANT LUNCH@oksbi,297.66,Food,food_mess_dining,True
+2024-05-16,UPI/275147560/TANGEDCO ELECTRICITY BOARD BILL@okhdfcbank,1195.59,Utilities,util_electricity,True
+2024-10-02,Apollo pharmacy medicines,1646.61,Health,health_apollo,True
+2024-08-12,Dr Lal PathLabs diagnostic test - TxnID 194307127,4271.49,Health,health_clinic,True
+2024-08-27,YouTube Premium subscription,780.94,Entertainment,ent_streaming,True
+2024-03-27,UPI/171328162/PVR CINEMAS MOVIE SHOW@ybl,642.22,Entertainment,ent_cinema,True
+2025-02-14,IndianOil petrol pump fuel,3289.15,Travel,travel_fuel,True
+2024-07-17,AUTOPAY ACH Blinkit grocery delivery REF#5996,2002.44,Food,food_quickcommerce,True
+2024-04-01,POS XXXX3362 LENSKART EYEWEAR RETAIL 20/08,3575.17,Shopping,shop_retail_mart,True
+2024-06-03,Netflix subscription,632.28,Entertainment,ent_streaming,True
+2024-09-10,UPI/408388130/AMAZON INDIA PURCHASE@ybl,1647.15,Shopping,shop_amazon,True
+2024-07-29,POS XXXX4777 REDBUS INTERCITY BUS TICKET 21/07,2513.06,Travel,travel_rail,True
+2024-10-19,UPI-ZOMATO-RESTAURANT-BILL,536.9,Food,food_zomato,True
+2024-01-29,POS XXXX5038 MEDPLUS MEDICINES STORE 21/03,920.39,Health,health_medplus,True
+2024-08-14,UPI/612920837/INDIAN RAILWAYS EXPRESS TICKET@oksbi,2401.41,Travel,travel_rail,True
+2024-10-22,society maintenance utility fee,724.72,Utilities,util_broadband,True
+2024-05-10,Zomato lunch order,1080.02,Food,food_zomato,True
+2024-04-04,Local chemist pharmacy bill,824.22,Health,health_medplus,True
+2024-05-02,UPI/895849557/OLA CAB RIDE@okhdfcbank,560.78,Travel,travel_ola,True
+2024-09-12,Vi postpaid telecom bill,730.5,Utilities,util_telecom,True
+2024-02-13,UPI/635691555/NINTENDO ESHOP DIGITAL GAME@oksbi,686.69,Entertainment,ent_gaming,True
+2024-12-01,ACT Fibernet monthly bill - TxnID 594852815,1908.57,Utilities,util_broadband,True
+2024-10-17,Dr Lal PathLabs diagnostic test,3357.08,Health,health_clinic,True
+2024-02-02,Reliance Digital electronics,1979.22,Shopping,shop_electronics,True
+2024-02-25,UPI/205046704/CITY BUS TRANSIT PASS@okicici,357.15,Travel,travel_metro,True
+2024-10-28,Amazon Prime Video membership,345.85,Entertainment,ent_ott_books,True
+2024-07-06,Ola airport cab trip,466.04,Travel,travel_ola,True
+2024-12-13,Big Bazaar monthly groceries,1551.55,Food,food_bigbazaar,True
+2025-02-09,Vistara airline flight booking - TxnID 324570381,5131.1,Travel,travel_air,True
+2024-11-17,UPI/153284326/SUPERMARKET DAIRY AND FRUITS@ybl,2594.36,Food,food_quickcommerce,True
+2024-04-11,bookmyshow movie ticket,1355.16,Entertainment,ent_cinema,True
+2024-12-07,AUTOPAY ACH Mahanagar piped gas bill REF#6846,1566.84,Utilities,util_water_gas,True
+2024-10-18,Ikea home decor purchase,714.25,Shopping,shop_retail_mart,True
+2025-02-17,POS XXXX3638 TANGEDCO ELECTRICITY BOARD BILL 13/02,4599.88,Utilities,util_electricity,True
+2024-06-24,POS XXXX8203 AMAZON APPAREL ORDER 22/11,2265.85,Shopping,shop_amazon,True
+2024-11-01,Amazon apparel order,1085.5,Shopping,shop_amazon,True
+2024-04-13,Namma Metro smartcard topup,729.75,Travel,travel_metro,True
+2025-02-27,Apollo medical prescription,955.88,Health,health_apollo,True
+2024-03-18,Uber auto commute,781.68,Travel,travel_uber,True
+2025-02-12,UPI-FLIPKART-RETAIL-ORDER,4935.04,Shopping,shop_flipkart,True

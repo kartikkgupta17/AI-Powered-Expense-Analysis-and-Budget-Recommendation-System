@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Private user-uploaded financial datasets
+data/uploads/
+data/private_*
+uploads/
+*.private.csv
+
+# Frontend dependencies & build cache
+frontend/node_modules/
+frontend/dist/
+
+
+.streamlit/secrets.toml

@@ -1,0 +1,246 @@
+{
+  "selected_model": "Complement Naive Bayes",
+  "selection_criterion": "Highest inner CV Macro F1-score (zero test-set leakage)",
+  "training_timestamp_utc": "2026-12-09T10:50:02.276777+00:00",
+  "random_seed": 42,
+  "package_versions": {
+    "python": "3.14.7",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "joblib": "1.6.0"
+  },
+  "dataset": {
+    "name": "synthetic_transactions_benchmark.csv",
+    "is_synthetic": true,
+    "total_rows": 1800,
+    "train_rows": 1422,
+    "test_rows": 378,
+    "num_categories": 6,
+    "categories": [
+      "Entertainment",
+      "Food",
+      "Health",
+      "Shopping",
+      "Travel",
+      "Utilities"
+    ],
+    "train_class_distribution": {
+      "Food": 257,
+      "Travel": 250,
+      "Shopping": 240,
+      "Entertainment": 225,
+      "Utilities": 225,
+      "Health": 225
+    },
+    "test_class_distribution": {
+      "Utilities": 75,
+      "Health": 75,
+      "Entertainment": 75,
+      "Shopping": 60,
+      "Travel": 50,
+      "Food": 43
+    },
+    "unique_merchant_groups": 30,
+    "train_merchant_groups": 24,
+    "test_merchant_groups": 6
+  },
+  "evaluation_methodology": "StratifiedGroupKFold (5-fold outer holdout by merchant_group; 3-fold StratifiedGroupKFold inner CV on training partition)",
+  "cv_metrics": {
+    "macro_f1_mean": 0.6371,
+    "macro_f1_std": 0.0623,
+    "accuracy_mean": 0.6583,
+    "accuracy_std": 0.0737
+  },
+  "test_metrics": {
+    "accuracy": 0.8122,
+    "macro_precision": 0.8631,
+    "macro_recall": 0.8257,
+    "macro_f1": 0.781,
+    "weighted_f1": 0.7752
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Entertainment",
+      "Food",
+      "Health",
+      "Shopping",
+      "Travel",
+      "Utilities"
+    ],
+    "matrix": [
+      [
+        14,
+        0,
+        0,
+        21,
+        40,
+        0
+      ],
+      [
+        0,
+        33,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        75,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        60,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        50,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        75
+      ]
+    ]
+  },
+  "classification_report": {
+    "Entertainment": {
+      "precision": 1.0,
+      "recall": 0.18666666666666668,
+      "f1-score": 0.3146067415730337,
+      "support": 75.0
+    },
+    "Food": {
+      "precision": 1.0,
+      "recall": 0.7674418604651163,
+      "f1-score": 0.868421052631579,
+      "support": 43.0
+    },
+    "Health": {
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1-score": 0.9375,
+      "support": 75.0
+    },
+    "Shopping": {
+      "precision": 0.7407407407407407,
+      "recall": 1.0,
+      "f1-score": 0.851063829787234,
+      "support": 60.0
+    },
+    "Travel": {
+      "precision": 0.5555555555555556,
+      "recall": 1.0,
+      "f1-score": 0.7142857142857143,
+      "support": 50.0
+    },
+    "Utilities": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 75.0
+    },
+    "accuracy": 0.8121693121693122,
+    "macro avg": {
+      "precision": 0.8631082062454611,
+      "recall": 0.8256847545219639,
+      "f1-score": 0.7809795563795935,
+      "support": 378.0
+    },
+    "weighted avg": {
+      "precision": 0.8767161185461839,
+      "recall": 0.8121693121693122,
+      "f1-score": 0.7752069481022624,
+      "support": 378.0
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "Complement Naive Bayes",
+      "cv_macro_f1_mean": 0.6371,
+      "cv_macro_f1_std": 0.0623,
+      "cv_accuracy_mean": 0.6583,
+      "cv_accuracy_std": 0.0737,
+      "test_accuracy": 0.8122,
+      "test_macro_f1": 0.781,
+      "best_params": {
+        "clf__alpha": "1.0"
+      }
+    },
+    {
+      "model": "Calibrated LinearSVC",
+      "cv_macro_f1_mean": 0.6311,
+      "cv_macro_f1_std": 0.1062,
+      "cv_accuracy_mean": 0.6572,
+      "cv_accuracy_std": 0.1137,
+      "test_accuracy": 0.7407,
+      "test_macro_f1": 0.6807,
+      "best_params": {
+        "clf__estimator__C": "0.5"
+      }
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "cv_macro_f1_mean": 0.6271,
+      "cv_macro_f1_std": 0.0655,
+      "cv_accuracy_mean": 0.6484,
+      "cv_accuracy_std": 0.0799,
+      "test_accuracy": 0.7698,
+      "test_macro_f1": 0.7018,
+      "best_params": {
+        "clf__alpha": "0.5"
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_macro_f1_mean": 0.6221,
+      "cv_macro_f1_std": 0.0959,
+      "cv_accuracy_mean": 0.6475,
+      "cv_accuracy_std": 0.1003,
+      "test_accuracy": 0.7063,
+      "test_macro_f1": 0.6649,
+      "best_params": {
+        "clf__C": "5.0"
+      }
+    },
+    {
+      "model": "Random Forest",
+      "cv_macro_f1_mean": 0.444,
+      "cv_macro_f1_std": 0.0392,
+      "cv_accuracy_mean": 0.4612,
+      "cv_accuracy_std": 0.0278,
+      "test_accuracy": 0.4021,
+      "test_macro_f1": 0.3482,
+      "best_params": {
+        "clf__max_depth": "None"
+      }
+    }
+  ],
+  "legacy_model_comparison_on_same_test_set": {
+    "model_name": "Legacy LogisticRegression (trained on 29-template sample_data.csv)",
+    "test_accuracy": 0.545,
+    "test_macro_f1": 0.5006,
+    "test_weighted_f1": 0.4815
+  },
+  "limitations": [
+    "Trained and evaluated on a synthetic benchmark dataset with simulated UPI/POS/card formatting noise; does not represent real banking distributions.",
+    "Grouping by merchant_group prevents brand leakage across splits, so accuracy reflects generalization to unseen merchant brands via shared contextual and character n-gram cues.",
+    "Ambiguous descriptions lacking category context (e.g., generic person-to-person transfers) cannot be reliably inferred from text alone and are flagged for manual review."
+  ]
+}
